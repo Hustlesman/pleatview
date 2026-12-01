@@ -29,8 +29,8 @@ android {
         applicationId = "com.hustlesman.pleatview"
         minSdk = 24
         targetSdk = 36
-        versionCode = 28
-        versionName = "1.1.5"
+        versionCode = 29
+        versionName = "1.1.6"
         buildConfigField("String", "DONATE_URL", "\"$donateUrl\"")
         buildConfigField("String", "CONTROLLER", "\"$builtInController\"")
     }
