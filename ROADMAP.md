@@ -48,12 +48,12 @@ Progress is tracked in [GitHub milestones](https://github.com/Hustlesman/pleatvi
 Bugs and features for the current milestone are [issues](https://github.com/Hustlesman/pleatview/issues);
 each later milestone gets its issues when it starts.
 
-**Want to help?** Tell us about a device that works or doesn't, report a bug, or join the
-Google TV beta ([#9](https://github.com/Hustlesman/pleatview/issues/9)).
+**Want to help?** Tell us about a device that works or doesn't, report a bug, or try new
+versions early in the closed test ([#9](https://github.com/Hustlesman/pleatview/issues/9)).
 
 Done so far: the latest release is published as a signed release with build attestations
-(each milestone ends with the next minor release). PleatView is on the Amazon Appstore for
-Fire TV and in a Google Play beta. One command (`tools/e2e/run.py`) tests the Android app and
+(each milestone ends with the next minor release). PleatView is on Google Play
+and on the Amazon Appstore for Fire TV. One command (`tools/e2e/run.py`) tests the Android app and
 the Home Assistant integration together, on an Android TV emulator or a real TV: the demo,
 pairing, automatic sign-in, kiosk mode, casting, cameras, notifications, sign-ins, page
 steps, standby, updates, and recovery from a Home Assistant restart and from a frozen page.
@@ -299,10 +299,9 @@ requires.
       portrait layouts, wording, battery and charging sensors, Play builds for every form
       factor, cards, the menu and the now-playing bar on 360 dp phones, and phone and tablet
       emulators passing every check. Still to do: a real phone, tablet and Chromebook.
-- [ ] Google Play beta: 12 or more testers on Google TV, Android phones, tablets or
-      Chromebooks who stay in for 14 days, which Google requires before PleatView can go
-      public. Sign up in
-      [#9](https://github.com/Hustlesman/pleatview/issues/9)
+- [x] Google Play beta: 12 or more testers on Google TV, Android phones, tablets or
+      Chromebooks who stay in for 14 days, which Google requires before an app can go
+      public
 - [ ] P1 bugs fixed within 48 hours; a beta build every week
 - [x] Device compatibility table on the website, filled from tester reports (its footer asks
       for device reports)
@@ -340,7 +339,8 @@ store on Google TV and Fire TV.
       phones, tablets and Chromebooks) and the Amazon Appstore
 - [ ] Releases go to Google Play automatically from the release workflow
 - [ ] Checked against Google's TV app quality guidelines
-- [ ] Public on Google Play once the beta has run its 14 days
+- [x] Public on Google Play, at
+      https://play.google.com/store/apps/details?id=com.hustlesman.pleatview
 - [x] On the Amazon Appstore for Fire TV and Fire tablets (Fire OS devices only): live, at
       https://www.amazon.com.au/dp/B0HR2T6VWM
 - [ ] **In cars, with Amazon Automotive (Fire TV for Auto):** the rear-seat screens of the
