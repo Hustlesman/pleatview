@@ -64,8 +64,6 @@ Three steps, and no computer needed for the TV.
   or [open it on Amazon](https://www.amazon.com.au/dp/B0HR2T6VWM).
 - **Google TV, Android TV, phones and tablets:** from Google Play. Search for *PleatView* on the
   TV, or [open it on Google Play](https://play.google.com/store/apps/details?id=com.hustlesman.pleatview).
-  Google Play doesn't offer it in the European Economic Area or the United Kingdom yet; there,
-  use the download below.
 - **No store, or a TV the stores don't offer it on:** install the free **Downloader** app,
   open it, enter **`pleatview.hustlesman.com/apk`** and choose *Install*. Android asks once
   to allow installs from Downloader.

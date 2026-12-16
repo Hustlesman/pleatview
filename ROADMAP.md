@@ -341,7 +341,6 @@ store on Google TV and Fire TV.
 - [ ] Checked against Google's TV app quality guidelines
 - [x] Public on Google Play, at
       https://play.google.com/store/apps/details?id=com.hustlesman.pleatview
-- [ ] On Google Play in the European Economic Area and the United Kingdom too
 - [x] On the Amazon Appstore for Fire TV and Fire tablets (Fire OS devices only): live, at
       https://www.amazon.com.au/dp/B0HR2T6VWM
 - [ ] **In cars, with Amazon Automotive (Fire TV for Auto):** the rear-seat screens of the
