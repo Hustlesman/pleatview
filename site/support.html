@@ -11,23 +11,31 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
-    <nav class="site-nav" aria-label="Main">
-      <a href="/#console">For business</a>
-      <a href="/#pricing">Pricing</a>
-      <a href="/#home-assistant">Home Assistant</a>
-      <a href="/#tested">Tested on</a>
-      <a href="support.html">Support</a>
-      <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
-      <a class="button primary small" href="/#install">Get PleatView</a>
-      <a class="button quiet small console-link" href="console.html">Console</a>
-    </nav>
-  </div>
+<body class="shell">
+<header class="topbar">
+  <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
+  <span class="crumb">Support</span>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/#console">For business</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="/#home-assistant">Home Assistant</a>
+    <a href="/#tested">Tested on</a>
+    <a href="support.html">Support</a>
+    <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+    <a class="button primary small" href="/#install">Get PleatView</a>
+    <a class="button quiet small console-link" href="console.html">Console</a>
+  </nav>
 </header>
-<main class="wrap prose">
+<nav class="rail" aria-label="Pages">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg><span>Home</span></a>
+  <a href="console.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg><span>Console</span></a>
+  <a href="support.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 17h.01"/></svg><span>Support</span></a>
+  <a href="privacy.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg><span>Privacy</span></a>
+  <a href="terms.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span>Terms</span></a>
+  <a class="end" href="https://github.com/Hustlesman/pleatview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>GitHub</span></a>
+</nav>
+<main>
+<div class="prose">
 <!-- Keep the contact address readable without JavaScript (Cloudflare email obfuscation). -->
 <!--email_off-->
   <h1>Support</h1>
@@ -108,6 +116,7 @@ sudo apt install /tmp/pleatview.deb</code></pre>
   </ul>
 
 <!--/email_off-->
+</div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
