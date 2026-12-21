@@ -1,0 +1,12 @@
+# How GitHub sorts the generated list in each release's notes (the release workflow passes
+# --generate-notes). Website pull requests carry the "site" label.
+changelog:
+  categories:
+    - title: Apps and integration
+      labels: ["*"]
+      exclude:
+        labels: [dependencies, site]
+    - title: Website
+      labels: [site]
+    - title: Build tools and dependencies
+      labels: [dependencies]

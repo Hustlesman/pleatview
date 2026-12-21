@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PleatView support</title>
-<meta name="theme-color" content="#0a0e11">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link rel="preload" href="fonts/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/" aria-label="PleatView home"><img src="img/logo.svg" width="135" height="26" alt="PleatView"></a>
+    <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
     <nav class="site-nav" aria-label="Main">
       <a href="/#console">For business</a>
       <a href="/#pricing">Pricing</a>
@@ -55,12 +55,13 @@
 
   <h3>Does it work on a Raspberry Pi or a Linux PC?</h3>
   <p>Yes, in beta. PleatView for Linux runs on a Raspberry Pi 4 or 5 with the 64-bit Raspberry Pi OS, and on Ubuntu mini PCs with an Intel or AMD processor. Home Assistant pairs and controls it like a TV. To install it, run these two lines in a terminal on it:</p>
-  <p><code style="overflow-wrap:anywhere">wget -O /tmp/pleatview.deb https://github.com/Hustlesman/pleatview/releases/latest/download/pleatview_$(dpkg --print-architecture).deb</code><br><code>sudo apt install /tmp/pleatview.deb</code></p>
+  <pre><code>wget -O /tmp/pleatview.deb https://github.com/Hustlesman/pleatview/releases/latest/download/pleatview_$(dpkg --print-architecture).deb
+sudo apt install /tmp/pleatview.deb</code></pre>
   <p>The <a href="/#linux">install section</a> and the <a href="https://github.com/Hustlesman/pleatview/tree/main/linux#readme">Linux guide</a> cover starting it with the computer. Sign-ins for dashboards behind a password aren't in the Linux app yet.</p>
 
   <h3>How do I know the app is genuine?</h3>
   <p>Every PleatView release is signed with the same key, and Android checks it on every update, so only a genuine PleatView can update the one you installed. The key's SHA-256 fingerprint is:</p>
-  <p><code style="overflow-wrap:anywhere">27:7B:CC:FA:72:E6:00:CE:D2:58:EF:9B:C4:DE:43:C6:FA:2F:27:53:8A:98:59:B2:C6:F2:EC:7C:34:3A:E3:73</code></p>
+  <pre><code>27:7B:CC:FA:72:E6:00:CE:D2:58:EF:9B:C4:DE:43:C6:FA:2F:27:53:8A:98:59:B2:C6:F2:EC:7C:34:3A:E3:73</code></pre>
   <p>To check a downloaded APK yourself, run <code>apksigner verify --print-certs pleatview.apk</code>. The same fingerprint is published in <a href="/.well-known/assetlinks.json">assetlinks.json</a>, which ties this website to the app. From version 1.0.1, every release file also carries a signed build attestation from GitHub, which proves it was built from PleatView's public code. Check it with <code>gh attestation verify pleatview.apk --repo Hustlesman/pleatview</code>.</p>
 
   <h3>Home Assistant doesn't find the TV</h3>
@@ -71,7 +72,7 @@
 
   <h3 id="over-other-apps">Home Assistant can't bring PleatView to the front, or notifications and cameras only show while it's open</h3>
   <p>Android only allows this for apps that may display over other apps. Open PleatView's menu (press Back on the home dashboard) and choose <em>Allow display over other apps</em>. If your TV has no such setting, which is common on Google TV, grant it once from a computer:</p>
-  <p><code>adb shell appops set com.hustlesman.pleatview SYSTEM_ALERT_WINDOW allow</code></p>
+  <pre><code>adb shell appops set com.hustlesman.pleatview SYSTEM_ALERT_WINDOW allow</code></pre>
 
   <h3>The screen still goes dark or the screensaver starts</h3>
   <p>PleatView keeps the screen on while a dashboard is showing. The TV's own sleep timer and energy-saving settings can still switch the panel off; set them to never for a permanent display.</p>

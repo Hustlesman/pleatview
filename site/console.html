@@ -9,15 +9,15 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>PleatView Console for business: every screen at every site, from a browser</title>
 <meta name="description" content="The PleatView Console runs the screens at every site of a business, school or clinic from a browser, with no Home Assistant. See how it keeps data, how people sign in, the plans and prices, and ask for early access.">
-<meta name="theme-color" content="#0a0e11">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="PleatView Console for business">
 <meta property="og:description" content="Every screen at every site, from a browser. How the Console keeps data, how people sign in, plans and prices.">
 <meta property="og:image" content="https://pleatview.hustlesman.com/img/play/feature-graphic.png">
 <meta property="og:url" content="https://pleatview.hustlesman.com/console.html">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link rel="preload" href="fonts/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script src="enquiry.js" defer></script>
 <script src="prices.js" defer></script>
@@ -25,7 +25,7 @@
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/" aria-label="PleatView home"><img src="img/logo.svg" width="135" height="26" alt="PleatView"></a>
+    <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
     <nav class="site-nav" aria-label="Main">
       <a href="/#console">For business</a>
       <a href="/#pricing">Pricing</a>
@@ -95,32 +95,32 @@
       </div>
       <div class="cards">
         <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           <h3>Screens connect out</h3>
           <p>Each screen connects out to the Console on port 443 and signs in with its own key. No port is opened at a site.</p>
         </article>
         <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/></svg></span>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/></svg></span>
           <h3>Each organisation kept apart</h3>
           <p>Each organisation's data is stored apart, with its own encryption key. Nothing is shared between organisations.</p>
         </article>
         <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg></span>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg></span>
           <h3>Secrets and passwords</h3>
           <p>Secrets you give the Console, such as a single sign-on client secret or a saved sign-in, are encrypted with your organisation's key. Passwords are kept only as hashes. The Console keeps no card details.</p>
         </article>
         <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7h11M9 12h11M9 17h11M4 7h.01M4 12h.01M4 17h.01"/></svg></span>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7h11M9 12h11M9 17h11M4 7h.01M4 12h.01M4 17h.01"/></svg></span>
           <h3>A tamper-evident activity log</h3>
           <p>Every sign-in, change and command is in your activity log. Each entry is chained to the one before, so an entry edited or removed shows. You choose how long it is kept, from 30 days to 10 years.</p>
         </article>
         <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>
           <h3>Records you can take and check</h3>
           <p>Owners can export the organisation's setup and its activity log. Proof of play is chained too, and anyone with an export can check it. On Enterprise, the activity log streams to your SIEM as it is written.</p>
         </article>
         <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
           <h3>Support access is yours to open</h3>
           <p>Our support staff sign in to your organisation only while one of your owners has opened support access, for a set time, as a viewer or an operator. It closes by itself, and it is in your activity log.</p>
         </article>
@@ -422,7 +422,7 @@
           </form>
 
           <div class="sent" role="status" tabindex="-1" hidden>
-            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
             <h3 class="for-early when-soon">Thank you. You are on the list.</h3>
             <h3 class="for-early when-live">Thank you. We have your request.</h3>
             <h3 class="for-talk">Thank you. We have your message.</h3>
