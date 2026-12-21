@@ -23,6 +23,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { needsDisplay } from "./command.js";
 import { isFrontendPath, pathOf } from "./config.js";
+import { parseJson } from "./json.js";
 import { displayPower } from "./power.js";
 import { Question } from "./question.js";
 import { rotateDisplay } from "./rotation.js";
@@ -339,7 +340,7 @@ export class Display {
     if (!frame || frame !== this.dashboard.webContents.mainFrame || !config.isHaUrl(frame.url)) return;
     let message;
     try {
-      message = JSON.parse(raw);
+      message = parseJson(String(raw));
     } catch {
       return;
     }
