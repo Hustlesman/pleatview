@@ -200,6 +200,10 @@ body:has(#faq:target) .rail a[href="#faq"], body:has(#enquiry :target) .rail a[h
 .tv-stand::before { content: ""; width: 7%; height: clamp(10px, 1.4vw, 18px); background: linear-gradient(#1a252b, #0f1518); box-shadow: 0 0 0 1px rgb(255 255 255 / .06); }
 .tv-stand::after { content: ""; width: 34%; height: clamp(6px, 0.8vw, 9px); border-radius: 999px; background: linear-gradient(#22313a, #11181c); box-shadow: 0 0 0 1px rgb(255 255 255 / .06); }
 .tv figcaption { margin-top: 12px; text-align: center; font-size: 12px; color: var(--muted); }
+/* A picture of the Console on its page, framed like the TV: a panel, the picture's own edge, a caption. */
+.console-shot { margin: 12px 0 0; padding: 12px; }
+.console-shot img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 0 0 1px var(--line); }
+.console-shot figcaption { margin-top: 10px; text-align: center; font-size: 12px; color: var(--muted); }
 /* On wide windows the TV stops growing, so its panel stays as tall as the list beside it. */
 .tv > .tv-bezel, .tv > .tv-stand { width: 100%; max-width: 820px; margin-inline: auto; }
 @media (prefers-reduced-motion: no-preference) {
