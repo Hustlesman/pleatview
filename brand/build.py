@@ -158,6 +158,9 @@ def main() -> None:
     write("site/favicon.svg", icon)
     body, width = lockup(0, 0, 200, WHITE)
     write("site/img/logo.svg", document(round(width, 1), 200, body))
+    # The same logo for light pages: "Pleat" in ink (the pages pick by the device's theme).
+    body, width = lockup(0, 0, 200, INK)
+    write("site/img/logo-on-light.svg", document(round(width, 1), 200, body))
     render("site/img/pleatview-icon-512.png", icon, 512, 512)
     full_bleed = document(180, 180, MARK, "-24 -24 560 560", background=INK)  # iOS rounds the corners itself
     render("site/img/apple-touch-icon.png", full_bleed, 180, 180, opaque=True)

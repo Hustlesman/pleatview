@@ -6,12 +6,19 @@
   </picture>
 </h1>
 
-A lightweight app for Google TV, Android TV and Fire TV, plus a Home Assistant
-integration, that turns a TV into an always-on Home Assistant display you can cast to.
-It also runs on Android phones and tablets, and in beta on Linux mini PCs and the
-Raspberry Pi ([PleatView for Linux](linux/README.md)). Made by Hustlesman.
+<p align="center">
+  <a href="https://pleatview.hustlesman.com">Website</a> ·
+  <a href="#install">Install</a> ·
+  <a href="ROADMAP.md">Roadmap</a> ·
+  <a href="https://pleatview.hustlesman.com/support.html">Support</a>
+</p>
 
-**Website:** [pleatview.hustlesman.com](https://pleatview.hustlesman.com) ·
+PleatView turns TVs, tablets, Raspberry Pis and computers into screens that stay on and
+show what you choose. This repository holds the apps (Google TV, Android TV, Fire TV,
+Android phones and tablets, and in beta Linux mini PCs and the Raspberry Pi:
+[PleatView for Linux](linux/README.md)) and the Home Assistant integration that controls
+them. Free and open source. Made by Hustlesman.
+
 **Status:** released on Google Play and the Amazon Appstore; the [roadmap](ROADMAP.md) has what comes next.
 
 ![A Home Assistant dashboard on a TV with PleatView](site/img/screens/dashboard.webp)
