@@ -3,7 +3,7 @@ contact_links:
   - name: Report a security problem
     url: https://github.com/Hustlesman/pleatview/security/policy
     about: Privately, please, not in a public issue.
-  - name: Join the Google TV beta
+  - name: Join the closed test
     url: https://github.com/Hustlesman/pleatview/issues/9
     about: Test new versions from Google Play before everyone else.
   - name: Install guides and answers

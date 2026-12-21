@@ -12,7 +12,7 @@ It also runs on Android phones and tablets, and in beta on Linux mini PCs and th
 Raspberry Pi ([PleatView for Linux](linux/README.md)). Made by Hustlesman.
 
 **Website:** [pleatview.hustlesman.com](https://pleatview.hustlesman.com) ·
-**Status:** beta, see the [roadmap](ROADMAP.md) for validation and store releases.
+**Status:** released on Google Play and the Amazon Appstore; the [roadmap](ROADMAP.md) has what comes next.
 
 ![A Home Assistant dashboard on a TV with PleatView](site/img/screens/dashboard.webp)
 
@@ -58,13 +58,12 @@ Three steps, and no computer needed for the TV.
 ### 1. TV app
 
 <a href="https://www.amazon.com.au/dp/B0HR2T6VWM"><img src="site/img/badges/amazon-appstore.png" alt="Available at Amazon Appstore" height="44" align="middle"></a>
-<a href="https://play.google.com/apps/testing/com.hustlesman.pleatview"><img src="site/img/badges/google-play.png" alt="Get it on Google Play" height="65" align="middle"></a>
+<a href="https://play.google.com/store/apps/details?id=com.hustlesman.pleatview"><img src="site/img/badges/google-play.png" alt="Get it on Google Play" height="65" align="middle"></a>
 
 - **Fire TV and Fire tablets:** from the Amazon Appstore. Search for *PleatView* on the TV,
   or [open it on Amazon](https://www.amazon.com.au/dp/B0HR2T6VWM).
-- **Google TV, Android TV, phones and tablets:** Google Play has a beta until it goes public.
-  Join [the testers' group](https://groups.google.com/g/pleatview-testers), then [the test](https://play.google.com/apps/testing/com.hustlesman.pleatview), and install PleatView from
-  Google Play.
+- **Google TV, Android TV, phones and tablets:** from Google Play. Search for *PleatView* on the
+  TV, or [open it on Google Play](https://play.google.com/store/apps/details?id=com.hustlesman.pleatview).
 - **No store, or a TV the stores don't offer it on:** install the free **Downloader** app,
   open it, enter **`pleatview.hustlesman.com/apk`** and choose *Install*. Android asks once
   to allow installs from Downloader.
