@@ -21,7 +21,7 @@
 </style>
 <script src="prices.js" defer></script>
 </head>
-<body>
+<body class="shell">
 <svg class="sprite" aria-hidden="true" focusable="false">
   <symbol id="i-googletv" viewBox="0 0 24 24"><path d="M3.11 3.245A3.117 3.117 0 0 0 0 6.355V13.7a1.87 1.87 0 0 0 1.878 1.878h2.588V5.124c0-.73.313-1.399.814-1.879zm3.944 0a1.87 1.87 0 0 0-1.879 1.879V7.71h16.947v.021c.73 0 1.398.313 1.878.814v-2.19a3.117 3.117 0 0 0-3.11-3.11zm12.48 5.176v10.455c0 .73-.313 1.399-.814 1.879h2.17a3.117 3.117 0 0 0 3.11-3.11V10.3a1.87 1.87 0 0 0-1.878-1.878zM0 15.475v2.17a3.117 3.117 0 0 0 3.11 3.11h13.836a1.87 1.87 0 0 0 1.878-1.879V16.29H1.878c-.73 0-1.398-.314-1.878-.814"/></symbol>
   <symbol id="i-android" viewBox="0 0 24 24"><path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/></symbol>
@@ -33,100 +33,110 @@
   <symbol id="i-tv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
   <symbol id="i-handheld" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="13" height="18" rx="2"/><rect x="13" y="8" width="8" height="13" rx="1.5"/></symbol>
 </svg>
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
-    <nav class="site-nav" aria-label="Main">
-      <a href="#console">For business</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#home-assistant">Home Assistant</a>
-      <a href="#tested">Tested on</a>
-      <a href="support.html">Support</a>
-      <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
-      <a class="button primary small" href="#install">Get PleatView</a>
-      <a class="button quiet small console-link" href="console.html">Console</a>
-    </nav>
-  </div>
+<header class="topbar">
+  <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
+  <span class="crumb">Home</span>
+  <nav class="site-nav" aria-label="Main">
+    <a href="#console">For business</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#home-assistant">Home Assistant</a>
+    <a href="#tested">Tested on</a>
+    <a href="support.html">Support</a>
+    <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+    <a class="button primary small" href="#install">Get PleatView</a>
+    <a class="button quiet small console-link" href="console.html">Console</a>
+  </nav>
 </header>
+<nav class="rail" aria-label="On this page">
+  <a href="#uses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg><span>Where it goes</span></a>
+  <a href="#ways"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 9c0 4-6 3-6 7v5M12 9c0 4 6 3 6 7v5"/></svg><span>Two ways to run it</span></a>
+  <a href="#console"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg><span>For business</span></a>
+  <a href="#pricing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5V4h7.5L21 14.5 14.5 21z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg><span>Pricing</span></a>
+  <a href="#compare"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/></svg><span>Compare</span></a>
+  <a href="#home-assistant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg><span>Home Assistant</span></a>
+  <a href="#ideas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 18h5M10.5 21h3M12 3a6 6 0 0 0-3.8 10.6c.8.7 1.3 1.5 1.3 2.4h5c0-.9.5-1.7 1.3-2.4A6 6 0 0 0 12 3z"/></svg><span>Ideas</span></a>
+  <a href="#install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Install</span></a>
+  <a href="#tested"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><span>Tested on</span></a>
+  <a href="#trust"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>Made by Hustlesman</span></a>
+  <a class="end" href="#support"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg><span>Donate</span></a>
+</nav>
 
 <main>
   <section class="hero">
-    <div class="wrap">
-      <div class="hero-copy">
-        <span class="eyebrow"><b data-release="version">v1.0.18</b><span>Released <time data-release="date" datetime="2026-11-12">12 November 2026</time></span></span>
-        <h1>Any screen, <em>always on</em>, from one place.</h1>
-        <p class="lead">PleatView turns TVs, tablets, Raspberry Pis and computers into screens that stay on and show what you choose. Run it free with Home Assistant, or manage the screens at every site from the PleatView Console<span class="when-soon">, coming soon</span>.</p>
-        <div class="actions">
-          <a class="button primary" href="#install">Get PleatView free</a>
-          <a class="button quiet when-soon" href="#pricing">See Console plans</a>
-        </div>
-        <p class="facts"><span>Free with Home Assistant</span><span>Apps and integration open source under the MIT License</span><span>Made by Hustlesman</span></p>
-      </div>
-
-      <figure class="tv unfold">
-        <div class="tv-bezel">
-          <div class="tv-screen">
-            <div class="pleat" aria-hidden="true"></div><div class="pleat" aria-hidden="true"></div><div class="pleat" aria-hidden="true"></div>
-            <img src="img/screens/dashboard.webp" width="1920" height="1080" alt="A Home Assistant dashboard full screen on a TV: a thermostat, light switches with brightness sliders, a weather forecast and the alarm and locks">
-          </div>
-        </div>
-        <div class="tv-stand" aria-hidden="true"></div>
-        <figcaption>A real screenshot: a Home Assistant dashboard, full screen on a TV running PleatView.</figcaption>
-      </figure>
-
-      <div class="platforms" aria-label="Runs on">
-        <span><svg class="platform-icon" aria-hidden="true"><use href="#i-googletv"/></svg><strong>Google TV</strong></span>
-        <span><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><strong>Android TV</strong> 7.0 and later</span>
-        <span><svg class="platform-icon" aria-hidden="true"><use href="#i-tv"/></svg><strong>Fire TV</strong></span>
-        <span><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><strong>Android</strong> phones, tablets and Chromebooks</span>
-        <span><svg class="platform-icon" aria-hidden="true"><use href="#i-linux"/></svg><strong>Linux</strong> mini PCs <em class="tag">Beta</em></span>
-        <span><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><strong>Raspberry Pi</strong> 4 and 5 <em class="tag">Beta</em></span>
-      </div>
+    <div class="hero-copy">
+      <span class="release"><b data-release="version">v1.0.18</b><span>Released <time data-release="date" datetime="2026-11-12">12 November 2026</time></span></span>
+      <h1>Any screen, <em>always on</em>, from one place.</h1>
+      <p class="lead">PleatView turns TVs, tablets, Raspberry Pis and computers into screens that stay on and show what you choose. Run it free with Home Assistant, or manage the screens at every site from the PleatView Console<span class="when-soon">, coming soon</span>.</p>
+      <p class="facts"><span>Free with Home Assistant</span><span>Apps and integration open source under the MIT License</span><span>Made by Hustlesman</span></p>
+    </div>
+    <div class="actions">
+      <a class="button primary" href="#install">Get PleatView free</a>
+      <a class="button quiet when-soon" href="#pricing">See Console plans</a>
     </div>
   </section>
 
-  <!-- 2. Where it goes -->
-  <section class="section" id="uses">
-    <div class="wrap">
+  <div class="board">
+    <figure class="tv unfold panel">
+      <div class="tv-bezel">
+        <div class="tv-screen">
+          <div class="pleat" aria-hidden="true"></div><div class="pleat" aria-hidden="true"></div><div class="pleat" aria-hidden="true"></div>
+          <img src="img/screens/dashboard.webp" width="1920" height="1080" alt="A Home Assistant dashboard full screen on a TV: a thermostat, light switches with brightness sliders, a weather forecast and the alarm and locks">
+        </div>
+      </div>
+      <div class="tv-stand" aria-hidden="true"></div>
+      <figcaption>A real screenshot: a Home Assistant dashboard, full screen on a TV running PleatView.</figcaption>
+    </figure>
+
+    <!-- 2. Where it goes -->
+    <section class="panel" id="uses">
       <div class="section-head">
-        <span class="kicker">Where it goes</span>
-        <h2>One screen at home, or hundreds across your sites</h2>
-        <p>The same apps run every screen. What changes is what you put on them.</p>
-      </div>
-      <div class="cards">
-        <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg></span>
-          <h3>Receptions and offices</h3>
-          <p>Welcome visitors, show today's meetings and keep the team's numbers on the wall.</p>
-        </article>
-        <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M9 20v-6h6v6"/></svg></span>
-          <h3>Shops and cafes</h3>
-          <p>Menus, prices and offers that change with the time of day, at one shop or all of them.</p>
-        </article>
-        <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10l10-5 10 5-10 5zM6 12.5V17c2 2 10 2 12 0v-4.5M22 10v6"/></svg></span>
-          <h3>Schools</h3>
-          <p>Notices, timetables and events in every corridor, and one emergency message on every screen at once.</p>
-        </article>
-        <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span>
-          <h3>Clinics and waiting rooms</h3>
-          <p>Opening hours, health notices and directions, kept up to date from the front desk.</p>
-        </article>
-        <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 16v-5M11 16V6M16 16v-8M21 16v-3"/></svg></span>
-          <h3>Workshops and control rooms</h3>
-          <p>Dashboards, cameras and live figures that stay up for weeks and recover by themselves.</p>
-        </article>
-        <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg></span>
-          <h3>Homes</h3>
-          <p>The family calendar in the kitchen, the door camera on the TV and energy use at a glance.</p>
-        </article>
-      </div>
+      <span class="kicker">Where it goes</span>
+      <h2>One screen at home, or hundreds across your sites</h2>
+      <p>The same apps run every screen. What changes is what you put on them.</p>
     </div>
-  </section>
+      <div class="cards stack">
+      <article class="feature">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg></span>
+        <h3>Receptions and offices</h3>
+        <p>Welcome visitors, show today's meetings and keep the team's numbers on the wall.</p>
+      </article>
+      <article class="feature">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M9 20v-6h6v6"/></svg></span>
+        <h3>Shops and cafes</h3>
+        <p>Menus, prices and offers that change with the time of day, at one shop or all of them.</p>
+      </article>
+      <article class="feature">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10l10-5 10 5-10 5zM6 12.5V17c2 2 10 2 12 0v-4.5M22 10v6"/></svg></span>
+        <h3>Schools</h3>
+        <p>Notices, timetables and events in every corridor, and one emergency message on every screen at once.</p>
+      </article>
+      <article class="feature">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span>
+        <h3>Clinics and waiting rooms</h3>
+        <p>Opening hours, health notices and directions, kept up to date from the front desk.</p>
+      </article>
+      <article class="feature">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 16v-5M11 16V6M16 16v-8M21 16v-3"/></svg></span>
+        <h3>Workshops and control rooms</h3>
+        <p>Dashboards, cameras and live figures that stay up for weeks and recover by themselves.</p>
+      </article>
+      <article class="feature">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg></span>
+        <h3>Homes</h3>
+        <p>The family calendar in the kitchen, the door camera on the TV and energy use at a glance.</p>
+      </article>
+    </div>
+    </section>
+
+    <div class="platforms panel" aria-label="Runs on">
+      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-googletv"/></svg><strong>Google TV</strong></span>
+      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><strong>Android TV</strong> 7.0 and later</span>
+      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-tv"/></svg><strong>Fire TV</strong></span>
+      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><strong>Android</strong> phones, tablets and Chromebooks</span>
+      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-linux"/></svg><strong>Linux</strong> mini PCs <em class="tag">Beta</em></span>
+      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><strong>Raspberry Pi</strong> 4 and 5 <em class="tag">Beta</em></span>
+    </div>
+  </div>
 
   <!-- 3. Two ways to run it -->
   <section class="section" id="ways">
@@ -183,7 +193,7 @@
         <h2>Run every screen at every site from a browser</h2>
         <p>The Console is a web app for a computer, tablet or phone. It needs no Home Assistant. Screens connect out to it, so each site's network needs nothing opened.</p>
       </div>
-      <div class="cards">
+      <div class="cards plain">
         <article class="feature"><h3>Content library and playlists</h3><p>Upload pictures, video, PDFs and presentations in the format you have. The Console converts them for each screen. Tag them and build playlists.</p></article>
         <article class="feature"><h3>Layouts and a page builder</h3><p>Split a screen into zones, or build a page with a clock, notices and feeds. Add buttons to make a touch page for a kiosk.</p></article>
         <article class="feature"><h3>Schedules</h3><p>Set what plays by hour, day and date, for one screen, a group or a whole site. Screens keep to it for weeks if the connection drops.</p></article>
@@ -234,12 +244,14 @@
         <p>Console prices are per screen, per month, in <span data-currency-name>US dollars</span>, excluding GST and VAT<span class="when-soon">, and apply when the Console opens</span>.</p>
       </div>
 
+      <div class="toolbar">
       <fieldset class="billing">
         <legend class="vh">Billing</legend>
         <input type="radio" name="bill" id="bill-yearly" checked><label for="bill-yearly">Billed yearly <small>save 15% or more</small></label>
         <input type="radio" name="bill" id="bill-monthly"><label for="bill-monthly">Billed monthly</label>
       </fieldset>
       <label class="currency-pick" hidden>Prices in <select data-currency-pick aria-label="Currency"><option value="usd">US dollars (USD)</option><option value="nzd">New Zealand dollars (NZD)</option><option value="aud">Australian dollars (AUD)</option><option value="gbp">Pounds (GBP)</option><option value="eur">Euros (EUR)</option></select></label>
+      </div>
 
       <div class="plans">
         <article class="feature plan">
@@ -398,27 +410,27 @@
         <h2>Home Assistant, always on your TV</h2>
         <p>PleatView began here, and this part stays free and open source. The screen joins Home Assistant as a media player and a notifier, ready for your automations.</p>
       </div>
-      <div class="platforms after-head" aria-label="Works with">
+      <div class="platforms after-head panel" aria-label="Works with">
         <span><svg class="platform-icon" aria-hidden="true"><use href="#i-homeassistant"/></svg><strong>Home Assistant</strong> 2025.1 and later</span>
         <span><svg class="platform-icon" aria-hidden="true"><use href="#i-hacs"/></svg>From the <strong>Marketplace</strong> or <strong>HACS</strong></span>
       </div>
       <div class="features" id="features">
-        <article class="feature wide">
+        <article class="feature shot-tile">
           <h3>Dashboards that stay up</h3>
           <p>Any dashboard, full screen, for weeks on end. PleatView signs in by itself, rotates between dashboards, and recovers from Wi‑Fi drops, Home Assistant restarts and browser crashes.</p>
           <div class="shot"><img src="img/screens/menu.webp" width="1920" height="1080" loading="lazy" alt="PleatView's menu over a dashboard, listing the dashboards to switch to"></div>
         </article>
-        <article class="feature wide">
+        <article class="feature shot-tile">
           <h3>Sign in from your phone</h3>
           <p>A Grafana, NAS or router page asks for a password? The TV shows a code. Scan it, sign in on your phone with your password manager, and the TV remembers it, encrypted on the TV only.</p>
           <div class="shot"><img src="img/screens/sign-in.webp" width="1920" height="1080" loading="lazy" alt="The TV asks to sign in to the Energy monitor dashboard and shows a QR code to scan"></div>
         </article>
-        <article class="feature">
+        <article class="feature shot-tile">
           <h3>Video in a corner</h3>
           <p>Cast from Home Assistant's media browser, full screen or picture-in-picture. Pop up the door camera when the doorbell rings, even over a film in Plex or Netflix, which keeps playing with its sound.</p>
           <div class="shot"><img src="img/screens/picture-in-picture.webp" width="1920" height="1080" loading="lazy" alt="A video playing picture-in-picture over the dashboard"></div>
         </article>
-        <article class="feature">
+        <article class="feature shot-tile">
           <h3>Notifications</h3>
           <p><code>notify.send_message</code> puts a card on screen over whatever is on, with a picture or a camera snapshot if you like. A warning adds a short chime while the film plays on; an alert pauses it and sounds an alarm.</p>
           <div class="shot"><img src="img/screens/notification.webp" width="1920" height="1080" loading="lazy" alt="A notification card saying the washing machine has finished, over the dashboard"></div>
@@ -428,12 +440,12 @@
           <h3>Any web dashboard</h3>
           <p>Add a Webpage dashboard in Home Assistant, for Grafana, UniFi or OpenSearch. The TV opens the site itself and zooms it to fit, so sites that refuse frames still work. <a href="https://github.com/Hustlesman/pleatview/blob/main/docs/page-steps.md">Steps in its address</a> press buttons once it loads, found by their text or a CSS selector, to clear a cookie banner or close a pop-up, then drag a map or scroll.</p>
         </article>
-        <article class="feature wide">
+        <article class="feature">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>
           <h3>Announcements</h3>
           <p><code>tts.speak</code> plays over whatever is on and turns it down meanwhile, so "the front door is open" interrupts the film, not the other way round.</p>
         </article>
-        <article class="feature wide">
+        <article class="feature">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="5"/><circle cx="12" cy="8" r="2"/><path d="M12 13v.01M12 16.5v.01"/></svg></span>
           <h3>Made for the remote</h3>
           <p>Channel up and down switch dashboards, Back closes pop-ups, and the menu needs no keyboard. Setup ends at a six-digit PIN, and PleatView speaks 11 languages.</p>
@@ -475,7 +487,7 @@ actions:
           </div>
           <div class="shot"><picture><source srcset="img/screens/usecase-kitchen-still.webp" media="(prefers-reduced-motion: reduce)"><img src="img/screens/usecase-kitchen.webp" width="1920" height="1080" loading="lazy" alt="A kitchen screen showing photos, a weekly calendar, the weather, tips for the washing and the lawn, and a guest Wi-Fi QR code, then switching to a full-screen photo slideshow when nobody is there, and back"></picture></div>
         </article>
-        <article class="feature wide">
+        <article class="feature">
           <h3>Who's at the door?</h3>
           <p>When the doorbell rings, the door camera opens in a corner of the TV and a card shows who's there. Over a film in Plex, Netflix or any other app, both show on top, live, while the film keeps playing with its sound.</p>
           <div class="shot"><img src="img/screens/usecase-doorbell.webp" width="1920" height="1080" loading="lazy" alt="A dashboard on the TV with the front door camera in the corner and a card saying someone is at the door"></div>
@@ -499,7 +511,7 @@ actions:
       position: bottom-left
       duration: 60</code></pre></details>
         </article>
-        <article class="feature wide">
+        <article class="feature">
           <h3>The washing machine is done</h3>
           <p>A smart plug sees the machine stop, and a card says so over whatever you're watching. Any automation can send one with <code>notify.send_message</code>.</p>
           <div class="shot"><img src="img/screens/usecase-laundry.webp" width="1920" height="1080" loading="lazy" alt="A card saying the washing machine has finished, over a film playing on the TV"></div>
@@ -516,7 +528,7 @@ actions:
       title: Laundry
       message: The washing machine has finished.</code></pre></details>
         </article>
-        <article class="feature wide">
+        <article class="feature">
           <h3>A family board in the morning</h3>
           <p>Today's calendar, the weather and the shopping list from 7 to 9, then back to your usual dashboard. Custom cards work too: the TV runs Home Assistant's full frontend.</p>
           <div class="shot"><img src="img/screens/usecase-morning.webp" width="1920" height="1080" loading="lazy" alt="A Good morning dashboard with the weather forecast, this week's calendar and the shopping list"></div>
@@ -531,7 +543,7 @@ actions:
       path: /dashboard-morning
       duration: 7200</code></pre></details>
         </article>
-        <article class="feature wide">
+        <article class="feature">
           <h3>A camera wall</h3>
           <p>Your cameras on a dashboard of their own, on a spare TV all day, or on the main one when there's motion outside at night.</p>
           <div class="shot"><img src="img/screens/usecase-cameras.webp" width="1920" height="1080" loading="lazy" alt="Four cameras around the house in a grid, full screen on the TV"></div>
@@ -550,13 +562,13 @@ actions:
       path: /dashboard-cameras
       duration: 120</code></pre></details>
         </article>
-        <article class="feature wide">
+        <article class="feature">
           <h3>A wall of live streams</h3>
           <p>YouTube live streams on one TV, muted, all day: station cams, a city skyline, the space station, the news. One address holds them. For nine at once on a streaming stick, Home Assistant can render the wall and send the TV a single video of it.</p>
           <div class="shot"><img src="img/screens/usecase-streams.webp" width="1920" height="1080" loading="lazy" alt="Four videos playing in a grid, full screen on the TV"></div>
           <p><a href="https://github.com/Hustlesman/pleatview/blob/main/docs/ideas/live-streams.md">The address and the steps</a></p>
         </article>
-        <article class="feature wide">
+        <article class="feature">
           <h3>A wall tablet that wakes up for you</h3>
           <p>An Android tablet on the wall turns its screen on when someone walks up and off when they leave. Its battery sensor can also switch a smart plug, so it charges only between 20 and 80 %.</p>
           <details><summary>The automation</summary><pre><code>triggers:
@@ -574,7 +586,7 @@ actions:
     target:
       entity_id: media_player.hallway_tablet</code></pre></details>
         </article>
-        <article class="feature wide">
+        <article class="feature">
           <h3>Energy at a glance</h3>
           <p>Solar production by day and what each circuit uses at night, on a TV in the kitchen or office. Two automations at sunrise and sunset switch the dashboard.</p>
           <details><summary>The automation</summary><pre><code>triggers:
