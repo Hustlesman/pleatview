@@ -3,6 +3,7 @@
 import { createServer } from "node:http";
 import { isIP } from "node:net";
 import { BadCommand, parseCommand } from "./command.js";
+import { parseJson } from "./json.js";
 
 export const API_VERSION = 1;
 const MAX_BODY_BYTES = 256 * 1024;
@@ -351,7 +352,7 @@ async function body(req) {
   if (size === 0) return {};
   let value;
   try {
-    value = JSON.parse(Buffer.concat(chunks).toString("utf8"));
+    value = parseJson(Buffer.concat(chunks).toString("utf8"));
   } catch {
     throw new HttpError(400, "invalid JSON");
   }

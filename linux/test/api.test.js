@@ -134,6 +134,9 @@ test("bodies need a Content-Length and stay small", async () => {
   const token = await paired();
   const big = await call("POST", "/api/command", { command: "notify", message: "x".repeat(300 * 1024) }, token);
   assert.equal(big.status, 413);
+  const deep = await fetch(`${base}/api/command`, { method: "POST", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+    body: "[".repeat(5000) });
+  assert.deepEqual([deep.status, await deep.json()], [400, { error: "invalid JSON" }]);
 });
 
 test("pairing approved on the screen", async () => {

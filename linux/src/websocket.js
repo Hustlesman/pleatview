@@ -5,6 +5,7 @@
 import { createHash, randomBytes } from "node:crypto";
 import { EventEmitter } from "node:events";
 import { connect as tlsConnect } from "node:tls";
+import { parseJson } from "./json.js";
 
 export const MAX_MESSAGE = 1 << 20;
 const GUID = "258EAFA5-E914-47DA-95CA-C5AB0DC85B11";
@@ -129,7 +130,7 @@ export class WebSocket extends EventEmitter {
     this.parts = [];
     let message;
     try {
-      message = JSON.parse(text);
+      message = parseJson(text);
     } catch {
       message = null;
     }
