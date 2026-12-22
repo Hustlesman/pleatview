@@ -119,14 +119,15 @@ svg { flex: none; }
 /* The rail names each place beside it on hover and on focus. */
 .rail a span { position: absolute; left: calc(100% + 10px); top: 50%; transform: translate(-4px, -50%); padding: 4px 9px; border-radius: 6px; background: var(--text); color: var(--bg); font-size: 12px; font-weight: 600; opacity: 0; pointer-events: none; }
 .rail a:hover span, .rail a:focus-visible span { opacity: 1; transform: translate(0, -50%); }
-/* The place last jumped to is the current one. */
-body:has(#uses:target) .rail a[href="#uses"], body:has(#ways:target) .rail a[href="#ways"], body:has(#console:target) .rail a[href="#console"],
-body:has(#pricing:target) .rail a[href="#pricing"], body:has(#compare:target) .rail a[href="#compare"], body:has(#home-assistant:target) .rail a[href="#home-assistant"],
-body:has(#ideas:target) .rail a[href="#ideas"], body:has(#install:target) .rail a[href="#install"], body:has(#tested:target) .rail a[href="#tested"],
-body:has(#trust:target) .rail a[href="#trust"], body:has(#support:target) .rail a[href="#support"],
-body:has(#what:target) .rail a[href="#what"], body:has(#security:target) .rail a[href="#security"], body:has(#access:target) .rail a[href="#access"],
-body:has(#who:target) .rail a[href="#who"], body:has(#hosting:target) .rail a[href="#hosting"], body:has(#plans:target) .rail a[href="#plans"],
-body:has(#faq:target) .rail a[href="#faq"], body:has(#enquiry :target) .rail a[href="#enquiry"], body:has(#enquiry:target) .rail a[href="#enquiry"] { color: var(--accent); background: var(--accent-soft); }
+/* The section being read is the current one (rail.js); without the script, the one last jumped to. */
+.rail a[aria-current="location"],
+html:not(.rail-follows) body:has(#uses:target) .rail a[href="#uses"], html:not(.rail-follows) body:has(#ways:target) .rail a[href="#ways"], html:not(.rail-follows) body:has(#console:target) .rail a[href="#console"],
+html:not(.rail-follows) body:has(#pricing:target) .rail a[href="#pricing"], html:not(.rail-follows) body:has(#compare:target) .rail a[href="#compare"], html:not(.rail-follows) body:has(#home-assistant:target) .rail a[href="#home-assistant"],
+html:not(.rail-follows) body:has(#ideas:target) .rail a[href="#ideas"], html:not(.rail-follows) body:has(#install:target) .rail a[href="#install"], html:not(.rail-follows) body:has(#tested:target) .rail a[href="#tested"],
+html:not(.rail-follows) body:has(#trust:target) .rail a[href="#trust"], html:not(.rail-follows) body:has(#support:target) .rail a[href="#support"],
+html:not(.rail-follows) body:has(#what:target) .rail a[href="#what"], html:not(.rail-follows) body:has(#security:target) .rail a[href="#security"], html:not(.rail-follows) body:has(#access:target) .rail a[href="#access"],
+html:not(.rail-follows) body:has(#who:target) .rail a[href="#who"], html:not(.rail-follows) body:has(#hosting:target) .rail a[href="#hosting"], html:not(.rail-follows) body:has(#plans:target) .rail a[href="#plans"],
+html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.rail-follows) body:has(#enquiry :target) .rail a[href="#enquiry"], html:not(.rail-follows) body:has(#enquiry:target) .rail a[href="#enquiry"] { color: var(--accent); background: var(--accent-soft); }
 
 .shell > main { grid-column: 2; min-width: 0; width: 100%; padding: 20px 24px 40px; }
 .wrap { width: auto; margin: 0; }
