@@ -30,7 +30,7 @@
   "overrides": {
     "minimatch@^9.0.0": "^11.0.10",
     "minimatch@^10.0.0": "^11.0.10",
-    "tar": "^8.1.5"
+    "tar": "^8.1.9"
   },
   "build": {
     "appId": "com.hustlesman.pleatview",
