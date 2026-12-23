@@ -693,7 +693,7 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
   .step, .trust .feature { border-right: 0; border-bottom: 1px solid var(--line); }
   .step:last-child, .trust .feature:last-child { border-bottom: 0; }
   .features .feature, .features .feature.shot-tile { grid-column: 1 / -1; }
-  .features.ideas .feature, .features.ideas .feature.full { grid-template-columns: 1fr; }
+  .features.ideas .feature, .features.ideas .feature.full { grid-template-columns: minmax(0, 1fr); } /* (a long line of code scrolls in its own box, not the page) */
   .features.ideas .feature > *, .features.ideas .feature > .shot { grid-column: 1; grid-row: auto; }
   .plans, .plans.three, .plans.two { grid-template-columns: 1fr; }
   .plan-strip { grid-template-columns: 1fr; }
@@ -723,6 +723,7 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
   .section-head h2 { font-size: 17px; }
 }
 @media (max-width: 480px) {
+  .billing label { padding-inline: 6px; }
   .topbar { gap: 6px; }
   .plan-strip .ticks { grid-template-columns: 1fr; }
   .plan-strip .ticks li:nth-last-child(2) { border-bottom: 1px solid var(--line); }
