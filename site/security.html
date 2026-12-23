@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PleatView security: how the Console protects your screens, and its limits</title>
+<meta name="description" content="In plain words: how screens connect to the PleatView Console, how it converts uploads, what it can send to a screen, sign-in, copies and restore, and what we do not have yet.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="PleatView security, in plain words">
+<meta property="og:description" content="How screens connect, how uploads are converted, what the Console can send to a screen, sign-in, copies and restore, and the limits.">
+<meta property="og:image" content="https://pleatview.hustlesman.com/img/play/feature-graphic.png">
+<meta property="og:url" content="https://pleatview.hustlesman.com/security.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="rail.js" defer></script>
+</head>
+<body class="shell">
+<header class="topbar">
+  <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
+  <span class="crumb">Security</span>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/#console">For business</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="technical.html#home-assistant">Home Assistant</a>
+    <a href="technical.html">Technical</a>
+    <a href="support.html">Support</a>
+    <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+    <a class="button primary small" href="/#start">Get PleatView</a>
+    <a class="button quiet small console-link" href="console.html">Console</a>
+  </nav>
+</header>
+<nav class="rail" aria-label="On this page">
+  <a href="#connect"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Connections</span></a>
+  <a href="#uploads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span>Uploads</span></a>
+  <a href="#commands"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8-7.5 9.5-4.4-1.5-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Commands</span></a>
+  <a href="#access"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="M11.5 11.5L20 3M16 7l3 3"/></svg><span>Sign-in</span></a>
+  <a href="#copies"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Copies and restore</span></a>
+  <a href="#tests"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><span>Tests and limits</span></a>
+</nav>
+
+<main>
+  <!-- 1. The lead -->
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="kicker">Security</span>
+      <h1>How the Console protects your screens, <em>and its limits</em>.</h1>
+      <p class="lead">This page is for the person who decides. It tells you in plain words how the PleatView Console protects your screens and your data. It also tells you what we do not have yet.</p>
+    </div>
+    <div class="actions">
+      <a class="button primary" href="console.html#talk">Ask us a question</a>
+      <a class="button quiet" href="technical.html#security">See the technical detail</a>
+    </div>
+  </section>
+  <nav class="jump" aria-label="On this page">
+    <a href="#connect">Connections</a>
+    <a href="#uploads">Uploads</a>
+    <a href="#commands">Commands</a>
+    <a href="#access">Sign-in</a>
+    <a href="#copies">Copies and restore</a>
+    <a href="#tests">Tests and limits</a>
+  </nav>
+
+  <!-- 2. Connections -->
+  <section class="section" id="connect">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Connections</span>
+        <h2>Each screen connects out</h2>
+        <p>Each connection starts at the screen. You open no port at a site.</p>
+      </div>
+      <figure class="flow panel">
+        <div class="node"><strong>Screens at your sites</strong><span>The PleatView app. Each screen has its own key.</span></div>
+        <div class="link"><span>Out, TLS, port 443</span></div>
+        <div class="node main"><strong>PleatView Console</strong><span>Content, schedules, people and records.</span></div>
+        <div class="link back"><span>HTTPS</span></div>
+        <div class="node"><strong>Your people</strong><span>A browser on a computer, a tablet or a phone.</span></div>
+        <figcaption class="vh">Screens connect out to the Console on port 443 with TLS. Your people use the Console from a browser with HTTPS.</figcaption>
+      </figure>
+      <div class="band">
+        <div>
+          <h3>What this means for you</h3>
+          <p>You open nothing on the network at a site.</p>
+        </div>
+        <ul class="ticks">
+          <li>Each screen connects out to the Console on port 443</li>
+          <li>Each screen signs in with its own key</li>
+          <li>The key of one screen gives no access to a different screen</li>
+          <li>A screen follows its schedule for weeks without a connection</li>
+        </ul>
+      </div>
+      <div class="section-foot">
+        <a class="detail" href="technical.html#connect">In detail: how the screens connect</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Uploads -->
+  <section class="section" id="uploads">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Uploads</span>
+        <h2>Separate services convert your files</h2>
+        <p>The Console converts each uploaded file for each screen. The converters work apart from your data.</p>
+      </div>
+      <div class="cards two stack">
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
+          <h3>Separate users, no keys</h3>
+          <p>The converters run as separate users on the server. These users have no access to customer data or to encryption keys. The Console gives them no secrets.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="9" cy="9" r="1.2"/></svg></span>
+          <h3>Pictures and video</h3>
+          <p>An uploaded media file cannot make the converter open other files or addresses.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg></span>
+          <h3>Documents</h3>
+          <p>The Console converts documents with no network connection. Macros stay off.</p>
+        </article>
+        <!-- HOLD: live after release 2026.12.22 -->
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M6 6l12 12"/></svg></span>
+          <h3>If a converter is not available</h3>
+          <p>The Console refuses the file. It does not convert the file in a different way.</p>
+        </article>
+        <!-- HOLD: live after release 2026.12.22 -->
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.5 20h19zM12 10v4.5M12 17.3v.01"/></svg></span>
+          <h3>SVG files</h3>
+          <p>The Console does not read uploaded SVG files.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Commands -->
+  <section class="section" id="commands">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Commands</span>
+        <h2>What the Console can send to a screen, and what it cannot</h2>
+        <p>These statements apply to each person who uses the Console, administrators included.</p>
+      </div>
+      <div class="cards two stack">
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7h11M9 12h11M9 17h11M4 7h.01M4 12h.01M4 17h.01"/></svg></span>
+          <h3>Commands from a fixed list</h3>
+          <p>The Console sends commands from a fixed list. It can restart a screen and ask it to update.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8-7.5 9.5-4.4-1.5-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+          <h3>No shell commands, no unsigned software</h3>
+          <p>The Console cannot run shell commands on a screen, and it cannot install unsigned software.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>
+          <h3>Updates</h3>
+          <p>An update comes from one fixed place, and the screen checks its signature.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></span>
+          <h3>Open source screen apps</h3>
+          <p>The screen apps are open source. Thus you can check the statements about the screens.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.5 20h19zM12 10v4.5M12 17.3v.01"/></svg></span>
+          <h3>The limit</h3>
+          <p>The Console controls the content of its screens, web pages included. Thus a person who gets control of a Console controls that content. Give the owner role to few people, and make two-factor sign-in mandatory.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>
+          <h3>A Console that you host</h3>
+          <p>A Console that you host controls only your own screens. We supply this on request only. <a href="console.html#self-hosting">Ask about self-hosting</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Sign-in -->
+  <section class="section" id="access">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Sign-in</span>
+        <h2>Sign-in, single sign-on and stored secrets</h2>
+        <p>Use the sign-in of the Console with two-factor, or use your identity provider.</p>
+      </div>
+      <div class="band first">
+        <div>
+          <h3>Sign-in</h3>
+          <p>Owners set the rules for their organisation.</p>
+          <p><a class="detail" href="technical.html#access">In detail: OpenID Connect, SAML 2.0 and SCIM</a></p>
+        </div>
+        <ul class="ticks">
+          <li>Two-factor sign-in with a passkey or an authenticator app</li>
+          <li>Owners can make two-factor sign-in mandatory for each member</li>
+          <li>Sign-in with your company accounts (single sign-on) <em class="tag plan">Pro</em></li>
+          <li>Your directory adds and removes people <em class="tag plan">Pro</em></li>
+        </ul>
+      </div>
+      <div class="cards two stack spaced">
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg></span>
+          <h3>Passwords</h3>
+          <p>Passwords are stored only as hashes.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+          <h3>Passwords for dashboards</h3>
+          <p>Passwords for dashboards do not go to the screens.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4.5"/><path d="M11.5 11.5L20 3M16 7l3 3"/></svg></span>
+          <h3>Stored secrets</h3>
+          <p>Each organisation has its own encryption key. That key encrypts these stored secrets: single sign-on client secrets, saved sign-in passwords, cloud folder tokens and the Home Assistant token.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a3 3 0 0 1 3-3h3l2 2h5a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z"/></svg></span>
+          <h3>Cloud folders</h3>
+          <p>A cloud folder uses an app registration that your organisation owns. The access is read-only. You can stop the access at your provider at any time.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Copies and restore -->
+  <section class="section" id="copies">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Copies and restore</span>
+        <h2>An encrypted copy each hour</h2>
+        <p>We make copies so that we can restore the service.</p>
+      </div>
+      <div class="band first">
+        <div>
+          <h3>The copies</h3>
+          <p>We give no restore time yet.</p>
+        </div>
+        <ul class="ticks">
+          <li>Each hour, we make an encrypted copy of settings, schedules, people and activity</li>
+          <li>We keep the key for the copies offline</li>
+          <li>On 3 December 2026, a test restore from a copy passed</li>
+        </ul>
+      </div>
+      <p class="note">Uploaded files are not in the copies yet. Keep your original files.</p>
+    </div>
+  </section>
+
+
+  <!-- 7. Tests and limits -->
+  <section class="section" id="tests">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Tests and limits</span>
+        <h2>Our own tests, and what we do not have yet</h2>
+        <p>No online service is free of risk. This page gives the controls that we have. It does not tell you that an attack is impossible.</p>
+      </div>
+      <div class="pair first">
+        <article class="feature">
+          <h3>Our own tests</h3>
+          <p>We use AI to attack our own software before attackers do. Then we repair what it finds. These tests are our own work.</p>
+          <div class="actions"><a class="detail" href="technical.html#ai-tests">In detail: the AI security tests</a></div>
+        </article>
+        <article class="feature">
+          <h3>What we do not have yet</h3>
+          <ul class="ticks plain">
+            <li>An outside company has not tested the Console</li>
+            <li>Uploaded files are not in the copies yet</li>
+            <li>We give no restore time yet</li>
+          </ul>
+        </article>
+      </div>
+      <div class="section-foot">
+        <a class="button primary small" href="console.html#early-access">Ask for early access</a>
+        <a class="button quiet small" href="switching.html">Move from a different product</a>
+        <a class="detail" href="technical.html#security">In detail: security and data</a>
+        <a class="detail" href="https://github.com/Hustlesman/pleatview/security/policy">Report a security problem</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p class="made">PleatView is made by Hustlesman.</p>
+      <p>PleatView with Home Assistant is free and open source under the MIT License.</p>
+      <p>Latest release <span data-release="version">v1.0.18</span>, <time data-release="date" datetime="2026-11-12">12 November 2026</time>.</p>
+      <p class="legal">Google Play and the Google Play logo are trademarks of Google LLC. Amazon, Amazon Appstore and their logos are trademarks of Amazon.com, Inc. or its affiliates.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/#pricing">Pricing</a>
+      <a href="console.html">For business</a>
+      <a href="technical.html">Technical</a>
+      <a href="security.html">Security</a>
+      <a href="switching.html">Switching</a>
+      <a href="technical.html#compare">Compare</a>
+      <a href="technical.html#install">Install</a>
+      <a href="technical.html#ideas">Ideas</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://github.com/Hustlesman/pleatview/blob/main/ROADMAP.md">Roadmap</a>
+      <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+      <a href="https://donate.stripe.com/cNifZg4Wudug46O4X38Ra00">Donate</a>
+    </nav>
+    <p class="fine">© 2026 Hustlesman. PleatView is not affiliated with Home Assistant, Nabu Casa, Google, Amazon, Raspberry Pi, Canonical, LG or Samsung. Their names and logos are trademarks of their owners, shown only to say what PleatView runs on. Linux® is the registered trademark of Linus Torvalds. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. The videos in the screenshots are Blender Foundation open movies: <a href="https://caminandes.com">Caminandes: Gran Dillama</a> (© 2013), Big Buck Bunny (© 2008) and Sintel (© 2010), CC BY 3.0, and Spring (© 2019), CC BY 4.0.</p>
+  </div>
+</footer>
+</body>
+</html>

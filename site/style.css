@@ -91,6 +91,10 @@ svg { flex: none; }
 
 /* Before and after the paid product opens: a soon-or-live switch on the html element. */
 [data-console="soon"] .when-live, [data-console="live"] .when-soon { display: none !important; }
+/* Sign-up (signup.html): closed unless the html element says open. Closed, the form is not shown and signup.js does nothing. */
+html:not([data-signup="open"]) .when-open, [data-signup="open"] .when-closed { display: none !important; }
+/* Paid plans: trials can open first. Closed unless the html element says data-plans="open". */
+html:not([data-plans="open"]) .plans-open, [data-plans="open"] .plans-closed { display: none !important; }
 
 /* ---- The shell: a bar along the top, an icon rail down the side ---------------------- */
 
@@ -125,8 +129,11 @@ html:not(.rail-follows) body:has(#uses:target) .rail a[href="#uses"], html:not(.
 html:not(.rail-follows) body:has(#pricing:target) .rail a[href="#pricing"], html:not(.rail-follows) body:has(#compare:target) .rail a[href="#compare"], html:not(.rail-follows) body:has(#home-assistant:target) .rail a[href="#home-assistant"],
 html:not(.rail-follows) body:has(#ideas:target) .rail a[href="#ideas"], html:not(.rail-follows) body:has(#install:target) .rail a[href="#install"], html:not(.rail-follows) body:has(#tested:target) .rail a[href="#tested"],
 html:not(.rail-follows) body:has(#trust:target) .rail a[href="#trust"], html:not(.rail-follows) body:has(#support:target) .rail a[href="#support"],
+html:not(.rail-follows) body:has(#start:target) .rail a[href="#start"], html:not(.rail-follows) body:has(#it:target) .rail a[href="#it"], html:not(.rail-follows) body:has(#platforms:target) .rail a[href="#platforms"],
+html:not(.rail-follows) body:has(#connect:target) .rail a[href="#connect"], html:not(.rail-follows) body:has(#formats:target) .rail a[href="#formats"], html:not(.rail-follows) body:has(#open-source:target) .rail a[href="#open-source"],
 html:not(.rail-follows) body:has(#what:target) .rail a[href="#what"], html:not(.rail-follows) body:has(#security:target) .rail a[href="#security"], html:not(.rail-follows) body:has(#access:target) .rail a[href="#access"],
 html:not(.rail-follows) body:has(#who:target) .rail a[href="#who"], html:not(.rail-follows) body:has(#hosting:target) .rail a[href="#hosting"], html:not(.rail-follows) body:has(#plans:target) .rail a[href="#plans"],
+html:not(.rail-follows) body:has(#uploads:target) .rail a[href="#uploads"], html:not(.rail-follows) body:has(#commands:target) .rail a[href="#commands"], html:not(.rail-follows) body:has(#copies:target) .rail a[href="#copies"], html:not(.rail-follows) body:has(#tell:target) .rail a[href="#tell"], html:not(.rail-follows) body:has(#tests:target) .rail a[href="#tests"], html:not(.rail-follows) body:has(#trial:target) .rail a[href="#trial"], html:not(.rail-follows) body:has(#moves:target) .rail a[href="#moves"], html:not(.rail-follows) body:has(#help:target) .rail a[href="#help"], html:not(.rail-follows) body:has(#time:target) .rail a[href="#time"],
 html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.rail-follows) body:has(#enquiry :target) .rail a[href="#enquiry"], html:not(.rail-follows) body:has(#enquiry:target) .rail a[href="#enquiry"] { color: var(--accent); background: var(--accent-soft); }
 
 .shell > main { grid-column: 2; min-width: 0; width: 100%; padding: 20px 24px 40px; }
@@ -165,6 +172,10 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 .section-head p { flex: 0 0 100%; padding-right: max(0px, 100% - 110ch); color: var(--muted); font-size: 13px; }
 .section-foot { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; color: var(--muted); font-size: 13px; }
 .matrix-foot { margin-top: 12px; color: var(--muted); font-size: 13px; max-width: 120ch; }
+/* The way to the same subject on the technical page: a quiet link with an arrow. */
+.detail { display: inline-flex; align-items: center; gap: 6px; min-height: 30px; font-size: 13px; font-weight: 600; text-decoration: none; }
+.detail::after { content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 1.7px 1.7px 0 0; transform: rotate(45deg); }
+.detail:hover { text-decoration: underline; }
 
 /* The page's lead: where things stand, the headline, a sentence, on the pleat. */
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 16px 24px; padding: 22px 24px; border-radius: var(--radius); background: var(--pleat), var(--panel); box-shadow: var(--card-shadow); }
@@ -180,6 +191,16 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 .facts { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 6px; font-size: 12px; font-weight: 600; color: var(--muted); }
 .facts span { display: inline-flex; align-items: center; gap: 7px; }
 .facts span::before { content: ""; width: 8px; height: 8px; border-radius: 3px; background: var(--good); }
+/* One thing to know, in the lead: an icon, a headline, a line, and the way to its detail. */
+.hero-item { grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 8px 14px; margin-top: 4px; padding-top: 16px; border-top: 1px solid var(--line-strong); }
+.hero-item .icon { width: 38px; height: 38px; border-radius: 11px; background: var(--accent); color: var(--on-accent); }
+.hero-item .icon svg { width: 22px; height: 22px; }
+.hero-item h2 { font-size: 17px; font-weight: 700; }
+.hero-item p { color: var(--muted); font-size: 13px; max-width: 90ch; }
+/* The home page's lead speaks first to the people who decide: a size up. */
+.home .hero { padding: 28px; }
+.home .hero h1 { font-size: 32px; }
+.home .lead { font-size: 15px; max-width: 78ch; }
 
 /* Under the lead: the screen, where it goes and what it runs on, as one board of panels. */
 .board { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
@@ -232,6 +253,8 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 .platforms > span .platform-icon { display: inline-block; vertical-align: -4px; margin-right: 6px; }
 .platforms > span strong { color: var(--text); font-size: 13px; font-weight: 600; margin-right: 3px; }
 .platforms > span .tag { vertical-align: 1px; margin-left: 2px; }
+.platforms > .more { display: flex; align-items: center; background: none; }
+.platforms > .more a { font-size: 13px; font-weight: 600; }
 .platforms.after-head { display: grid; grid-template-columns: auto repeat(2, max-content); margin-bottom: 12px; width: fit-content; max-width: 100%; }
 
 /* ---- Lists: rows in a panel, each a tile, a name and what it does --------------------- */
@@ -250,7 +273,7 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 .cards.plain .feature p { grid-column: 2; }
 .cards.plain .feature .tag, .cards.plain .feature .actions { grid-column: 3; justify-self: end; }
 /* Name over words, for a narrow panel or two columns of rows. */
-.cards.stack .feature { grid-template-columns: 30px minmax(0, 1fr); }
+.cards.stack .feature { grid-template-columns: 30px minmax(0, 1fr); align-content: start; }  /* (beside a taller one: its text stays under its heading) */
 .cards.stack .feature h3, .cards.stack .feature p { grid-column: 2; }
 .cards.two { grid-template-columns: 1fr 1fr; column-gap: 12px; }
 .cards.two .feature:nth-last-child(2):nth-child(odd) { border-bottom: 0; }
@@ -268,6 +291,8 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 .ticks li:last-child { border-bottom: 0; }
 .ticks li::before { content: ""; position: absolute; left: 3px; top: 13px; width: 10px; height: 5px; border: solid var(--chip-online-text); border-width: 0 0 1.7px 1.7px; transform: rotate(-45deg); }
 .ticks .tag { margin-left: 6px; vertical-align: 1px; }
+/* A list of items that we do not have: a dash, not a tick. */
+.ticks.plain li::before { top: 16px; width: 9px; height: 0; border-width: 0 0 1.7px 0; border-color: var(--muted); transform: none; }
 
 /* Two ways: two panels, each a title with its badge at the end of the row. */
 .ways { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
@@ -276,6 +301,12 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 .way h3 { font-size: 15px; padding-right: 9rem; }
 .way p { color: var(--muted); font-size: 13px; }
 .way .actions { margin-top: auto; padding-top: 8px; }
+/* What to do, in order: numbered discs, as the install steps. */
+.todo { list-style: none; margin: 4px 0; padding: 0; counter-reset: todo; font-size: 13px; color: var(--muted); }
+.todo li { position: relative; padding: 8px 0 8px 34px; border-bottom: 1px solid var(--line); }
+.todo li:last-child { border-bottom: 0; }
+.todo li::before { counter-increment: todo; content: counter(todo); position: absolute; left: 0; top: 7px; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font: 700 12px/1 var(--body); }
+.todo strong { color: var(--text); font-weight: 600; }
 
 /* A settings row: what it is on the left, its lines on the right. */
 .band { margin-top: 12px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 12px 32px; padding: 16px 18px; border-radius: var(--radius); background: var(--panel); box-shadow: var(--card-shadow); }
@@ -289,6 +320,31 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 .pair .feature p { color: var(--muted); font-size: 13px; }
 .pair .feature .ticks { align-self: stretch; }
 .pair .actions, .push-down { margin-top: auto; padding-top: 8px; }
+.band.first, .pair.first { margin-top: 0; }
+.cards.spaced { margin-top: 12px; }
+/* What you get: six tiles, each an icon, a name and two sentences. */
+.features.outcomes .feature { padding: 16px 18px; gap: 8px; }
+.features.outcomes .feature h3 { font-size: 15px; }
+.section > .wrap > .console-shot { margin-top: 12px; }
+/* A page to pass on: what it is, what is on it, and the way there, on the pleat. */
+.pass-on { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 2fr) auto; align-items: center; gap: 12px 32px; padding: 18px 24px; border-radius: var(--radius); background: var(--pleat), var(--panel); box-shadow: var(--card-shadow); }
+.pass-on h2 { font-size: 18px; }
+.pass-on p { margin-top: 4px; color: var(--muted); font-size: 13px; }
+.pass-on .address { font-family: var(--mono); font-size: 12px; overflow-wrap: anywhere; }
+.pass-on .ticks { columns: 2; column-gap: 28px; }
+.pass-on .ticks li { break-inside: avoid; }
+.pass-on .ticks a { font-weight: 600; text-decoration: none; }
+.pass-on .ticks a:hover { text-decoration: underline; }
+/* Who connects to what: three boxes and the two connections between them. */
+.flow { margin: 0 0 12px; display: flex; align-items: stretch; gap: 10px; }
+.flow .node { flex: 1 1 0; min-width: 0; display: grid; gap: 2px; align-content: center; padding: 12px 14px; border-radius: 10px; background: var(--inset); font-size: 12px; color: var(--muted); }
+.flow .node strong { font-size: 14px; font-weight: 650; color: var(--text); }
+.flow .node.main { background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.flow .link { flex: 0 1 190px; min-width: 96px; position: relative; display: grid; align-content: center; justify-items: center; padding-bottom: 14px; font: 600 12px/1.3 var(--mono); color: var(--muted); text-align: center; }
+.flow .link::before { content: ""; position: absolute; left: 0; right: 2px; bottom: 12px; height: 2px; background: var(--muted); }
+.flow .link::after { content: ""; position: absolute; right: 2px; bottom: 8px; width: 8px; height: 8px; border: solid var(--muted); border-width: 2px 2px 0 0; transform: rotate(45deg); }
+.flow .link.back::before { left: 2px; right: 0; }
+.flow .link.back::after { right: auto; left: 2px; transform: rotate(-135deg); }
 
 /* ---- Pricing: a toolbar, then the plans as columns of one panel ----------------------- */
 
@@ -312,6 +368,7 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 
 .plans { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-radius: var(--radius); background: var(--panel); box-shadow: var(--card-shadow); overflow: hidden; }
 .plans.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.plans.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .plans > .plan { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px 18px; border-right: 1px solid var(--line); }
 .plans > .plan:last-child { border-right: 0; }
 /* The plan that leads carries the pleat and an accent line along its top. */
@@ -321,12 +378,18 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 .plan .price { color: var(--text); font: 650 30px/1.1 var(--body); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .plan .price small { font: 600 14px/1 var(--body); color: var(--muted); letter-spacing: 0; margin-right: 3px; }
 .plan .per { font-size: 12px; color: var(--muted); min-height: 4.5em; }
-.plans.three .per { min-height: 3em; }
+.plans.three .per, .plans.two .per { min-height: 3em; }
 .plan .alt { color: var(--text); white-space: nowrap; }
 .plan .ticks { margin-bottom: 8px; }
 .plan .button { margin-top: auto; }
 .plan-notes { margin: 12px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 12px; color: var(--muted); }
 .plan-notes li::before { content: ""; display: inline-block; width: 5px; height: 5px; margin-right: 7px; border-radius: 50%; background: var(--muted); vertical-align: 2px; }
+/* Enterprise has no listed price: its own strip under the plans, and a way to talk to us. */
+.plan-strip { margin-top: 12px; display: grid; grid-template-columns: minmax(11rem, 1fr) minmax(0, 2.4fr) auto; align-items: center; gap: 10px 28px; padding: 14px 18px; border-radius: var(--radius); background: var(--panel); box-shadow: var(--card-shadow); }
+.plan-strip h3 { font-size: 14px; }
+.plan-strip-head p { margin: 4px 0 0; font-size: 12px; color: var(--muted); }
+.plan-strip .ticks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+.plan-strip .ticks li:nth-last-child(-n+2) { border-bottom: 0; }
 /* A tinted strip: one thing to know, and its button. */
 .soon-strip { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding: 10px 14px; border-radius: var(--radius); background: var(--chip-standby); color: var(--text); font-size: 13px; }
 .note { margin-top: 12px; padding: 10px 14px; border-radius: 10px; background: var(--accent-soft); color: var(--text); font-size: 13px; }
@@ -426,6 +489,8 @@ pre code { background: none; border: 0; padding: 0; font: inherit; color: inheri
 .trust .feature .icon { grid-row: 1 / span 2; }
 .trust .feature h3 { font-size: 14px; line-height: 30px; }
 .trust .feature p { grid-column: 2; color: var(--muted); font-size: 13px; }
+.trust.six .feature:nth-child(-n+3) { border-bottom: 1px solid var(--line); }
+.trust.six .feature:nth-child(3n) { border-right: 0; }
 
 /* Support: it closes the page as the lead opened it, on the pleat. */
 .support { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; padding: 18px 24px; border-radius: var(--radius); background: var(--pleat), var(--panel); box-shadow: var(--card-shadow); }
@@ -434,7 +499,7 @@ pre code { background: none; border: 0; padding: 0; font: inherit; color: inheri
 
 /* Footer */
 .site-footer { grid-column: 2; min-width: 0; padding: 20px 24px 32px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
-.site-footer .wrap { display: grid; grid-template-columns: 1fr auto; gap: 12px 40px; }
+.site-footer .wrap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 40px; }
 .site-footer nav { display: flex; flex-wrap: wrap; align-content: start; gap: 4px 16px; font-size: 13px; }
 .site-footer nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
 .site-footer nav a:hover { color: var(--text); }
@@ -463,7 +528,11 @@ pre code { background: none; border: 0; padding: 0; font: inherit; color: inheri
 .jump a:hover { background: var(--secondary); color: var(--text); }
 body:has(#what:target) .jump a[href="#what"], body:has(#security:target) .jump a[href="#security"], body:has(#access:target) .jump a[href="#access"],
 body:has(#who:target) .jump a[href="#who"], body:has(#hosting:target) .jump a[href="#hosting"], body:has(#plans:target) .jump a[href="#plans"],
-body:has(#faq:target) .jump a[href="#faq"], body:has(#enquiry:target) .jump a[href="#enquiry"] { background: var(--panel); color: var(--text); box-shadow: var(--card-shadow); }
+body:has(#uploads:target) .jump a[href="#uploads"], body:has(#commands:target) .jump a[href="#commands"], body:has(#copies:target) .jump a[href="#copies"], body:has(#tell:target) .jump a[href="#tell"], body:has(#tests:target) .jump a[href="#tests"], body:has(#trial:target) .jump a[href="#trial"], body:has(#moves:target) .jump a[href="#moves"], body:has(#help:target) .jump a[href="#help"], body:has(#time:target) .jump a[href="#time"],
+body:has(#faq:target) .jump a[href="#faq"], body:has(#enquiry:target) .jump a[href="#enquiry"],
+body:has(#platforms:target) .jump a[href="#platforms"], body:has(#connect:target) .jump a[href="#connect"], body:has(#compare:target) .jump a[href="#compare"],
+body:has(#formats:target) .jump a[href="#formats"], body:has(#home-assistant:target) .jump a[href="#home-assistant"], body:has(#ideas:target) .jump a[href="#ideas"],
+body:has(#install:target) .jump a[href="#install"], body:has(#tested:target) .jump a[href="#tested"], body:has(#open-source:target) .jump a[href="#open-source"] { background: var(--panel); color: var(--text); box-shadow: var(--card-shadow); }
 
 /* Questions: one panel of rows that open in place. */
 .faq { border-radius: var(--radius); background: var(--panel); box-shadow: var(--card-shadow); max-width: 60rem; padding: 4px 6px; }
@@ -528,6 +597,15 @@ body:has(#faq:target) .jump a[href="#faq"], body:has(#enquiry:target) .jump a[hr
 .sent h3 { font-size: 16px; }
 .sent p { color: var(--muted); font-size: 13px; }
 .sent .actions { margin-top: 6px; }
+/* Sign-up: the enquiry form's two columns, the steps on the left. The country picks its line of help; for a
+   different country, the way to early access is shown and the send button is not. */
+.signup .next .todo { margin: 0; color: var(--text); }
+.signup .next .todo strong { font: 600 13px/1.5 var(--body); color: var(--text); }
+.signup[data-state="sent"] .next { display: grid; }
+.signup .for-au, .signup .for-other, .signup[data-country="au"] .for-nz, .signup[data-country="other"] .for-nz, .signup[data-country="other"] .send { display: none; }
+.signup[data-country="au"] .for-au, .signup[data-country="other"] span.for-other { display: inline; }
+.signup[data-country="other"] .soon-strip.for-other { display: flex; margin-top: 0; }
+button.link { background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; font: inherit; cursor: pointer; }
 
 /* ---- Narrower windows ------------------------------------------------------------------ */
 
@@ -537,12 +615,12 @@ body:has(#faq:target) .jump a[href="#faq"], body:has(#enquiry:target) .jump a[hr
   .platforms:not(.after-head)::before { grid-column: 1 / -1; }
 }
 @media (max-width: 1240px) {
-  .site-nav a[href$="#tested"], .site-nav a[href*="github.com"] { display: none; }
+  .site-nav a[href$="#home-assistant"], .site-nav a[href*="github.com"] { display: none; }
   .platforms::before { grid-column: 1 / -1; padding: 2px 4px; }
   .platforms.after-head { grid-template-columns: repeat(2, max-content); }
   .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .plans > .plan:nth-child(2n) { border-right: 0; }
-  .plans:not(.three) > .plan:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .plans:not(.three):not(.two) > .plan:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
   .plans.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .plans.three > .plan:nth-child(2n) { border-right: 1px solid var(--line); }
   .features .feature.shot-tile { grid-column: span 6; }
@@ -560,7 +638,8 @@ body:has(#faq:target) .jump a[href="#faq"], body:has(#enquiry:target) .jump a[hr
   .site-nav a:not(.button) { display: none; }
   .board > .tv, .board > #uses { grid-column: 1 / -1; }
   .board > #uses .cards { grid-template-columns: 1fr 1fr; column-gap: 12px; }
-  .band, .enquiry { grid-template-columns: 1fr; }
+  .band, .enquiry, .pass-on { grid-template-columns: 1fr; }
+  .pass-on .button { justify-self: start; }
   .linux-install { grid-template-columns: 1fr; }
 }
 /* Phones: the rail turns into a strip of named tabs under the bar; every control is tall enough
@@ -587,6 +666,20 @@ body:has(#faq:target) .jump a[href="#faq"], body:has(#enquiry:target) .jump a[hr
   .plan header { min-height: 0; }
   .hero { grid-template-columns: 1fr; padding: 16px; }
   .hero h1 { font-size: 22px; }
+  .home .hero { padding: 18px 16px; }
+  .home .hero h1 { font-size: 26px; }
+  .hero-item { grid-template-columns: auto minmax(0, 1fr); align-items: start; }
+  .hero-item .detail { grid-column: 1 / -1; }
+  .flow { flex-direction: column; }
+  .flow .link { flex: none; min-height: 44px; padding: 0 0 0 22px; justify-items: start; }
+  .flow .link::before { left: 6px; right: auto; top: 4px; bottom: 6px; width: 2px; height: auto; }
+  .flow .link::after { right: auto; left: 2px; bottom: 6px; transform: rotate(135deg); }
+  .flow .link.back::before { left: 6px; right: auto; }
+  .flow .link.back::after { left: 2px; bottom: auto; top: 4px; transform: rotate(-45deg); }
+  .pass-on { padding: 16px; }
+  .pass-on .ticks { columns: 1; }
+  .trust.six .feature:nth-child(n) { border-right: 0; }
+  .detail { min-height: 44px; }
   .board { grid-template-columns: minmax(0, 1fr); }
   .board > * { grid-column: 1 / -1; }
   .board > #uses .cards { grid-template-columns: 1fr; }
@@ -602,7 +695,9 @@ body:has(#faq:target) .jump a[href="#faq"], body:has(#enquiry:target) .jump a[hr
   .features .feature, .features .feature.shot-tile { grid-column: 1 / -1; }
   .features.ideas .feature, .features.ideas .feature.full { grid-template-columns: 1fr; }
   .features.ideas .feature > *, .features.ideas .feature > .shot { grid-column: 1; grid-row: auto; }
-  .plans, .plans.three { grid-template-columns: 1fr; }
+  .plans, .plans.three, .plans.two { grid-template-columns: 1fr; }
+  .plan-strip { grid-template-columns: 1fr; }
+  .plan-strip .button { justify-self: start; }
   .plans > .plan, .plans.three > .plan:nth-child(2n) { border-right: 0; border-bottom: 1px solid var(--line); }
   .plans > .plan:last-child { border-bottom: 0; }
   .plan .per { min-height: 0; }
@@ -629,6 +724,8 @@ body:has(#faq:target) .jump a[href="#faq"], body:has(#enquiry:target) .jump a[hr
 }
 @media (max-width: 480px) {
   .topbar { gap: 6px; }
+  .plan-strip .ticks { grid-template-columns: 1fr; }
+  .plan-strip .ticks li:nth-last-child(2) { border-bottom: 1px solid var(--line); }
   .crumb { display: none; }
   .logo img { width: 112px; height: auto; }
   .site-nav .button { margin-left: 0; }

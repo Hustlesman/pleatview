@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-console="soon">
+<html lang="en" data-console="soon" data-plans="closed">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://forms.hustlesman.com; form-action 'none'; base-uri 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>PleatView Console for business: every screen at every site, from a browser</title>
-<meta name="description" content="The PleatView Console runs the screens at every site of a business, school or clinic from a browser, with no Home Assistant. See how it keeps data, how people sign in, the plans and prices, and ask for early access.">
+<meta name="description" content="The PleatView Console manages the screens at every site of a business, school or clinic from a browser, with no Home Assistant. See how it keeps data, how people sign in, the plans and prices, and ask for early access.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
@@ -30,11 +30,11 @@
   <nav class="site-nav" aria-label="Main">
     <a href="/#console">For business</a>
     <a href="/#pricing">Pricing</a>
-    <a href="/#home-assistant">Home Assistant</a>
-    <a href="/#tested">Tested on</a>
+    <a href="technical.html#home-assistant">Home Assistant</a>
+    <a href="technical.html">Technical</a>
     <a href="support.html">Support</a>
     <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
-    <a class="button primary small" href="/#install">Get PleatView</a>
+    <a class="button primary small" href="/#start">Get PleatView</a>
     <a class="button quiet small console-link" href="console.html" aria-current="page">Console</a>
   </nav>
 </header>
@@ -42,11 +42,11 @@
   <a href="#what"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg><span>What it does</span></a>
   <a href="#security"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg><span>Security and data</span></a>
   <a href="#access"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="M11.5 11.5L20 3M16 7l3 3"/></svg><span>Sign-in and access</span></a>
-  <a href="#who"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></svg><span>Who it suits</span></a>
+  <a href="#who"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></svg><span>Who it is for</span></a>
   <a href="#hosting"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg><span>Hosting</span></a>
   <a href="#plans"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5V4h7.5L21 14.5 14.5 21z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg><span>Plans and prices</span></a>
   <a href="#faq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 17h.01"/></svg><span>Questions</span></a>
-  <a href="#enquiry"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg><span>Get in touch</span></a>
+  <a href="#enquiry"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg><span>Contact us</span></a>
 </nav>
 
 <main>
@@ -55,7 +55,7 @@
     <div class="hero-copy">
       <span class="kicker">PleatView Console <em class="tag when-soon">Coming soon</em></span>
       <h1>Every screen at every site, <em>from a browser</em>.</h1>
-      <p class="lead">The PleatView Console is a web app for businesses, schools and clinics. Upload content, schedule it, and see every screen at every site. It needs no Home Assistant, and screens connect out to it, so nothing is opened on a site's network.</p>
+      <p class="lead">The PleatView Console is a web app for businesses, schools and clinics. Upload your content, set the schedule and see every screen at every site. You need no Home Assistant. Each screen connects out to the Console, and you open nothing on the network at a site.</p>
     </div>
     <div class="actions">
       <a class="button primary when-soon" href="#early-access">Ask for early access</a>
@@ -67,18 +67,18 @@
     <a href="#what">What it does</a>
     <a href="#security">Security and data</a>
     <a href="#access">Sign-in and access</a>
-    <a href="#who">Who it suits</a>
+    <a href="#who">Who it is for</a>
     <a href="#hosting">Hosting</a>
     <a href="#plans">Plans and prices</a>
     <a href="#faq">Questions</a>
-    <a href="#enquiry">Get in touch</a>
+    <a href="#enquiry">Contact us</a>
   </nav>
   <figure class="console-shot panel">
     <picture>
       <source srcset="img/console-screens-dark.webp" media="(prefers-color-scheme: dark)">
-      <img src="img/console-screens-light.webp" width="1440" height="540" decoding="async" alt="The Console's Screens page: six screens, all online, each with its site, what it is showing, its health, model, PleatView version and network. One tablet's battery is low.">
+      <img src="img/console-screens-light.webp" width="1440" height="540" decoding="async" alt="The Screens page of the Console: six screens, all online, each with its site, its content, its health, model, PleatView version and network. The battery of one tablet is low.">
     </picture>
-    <figcaption>A real screenshot: the Console's Screens page, with a demo clinic's six screens.</figcaption>
+    <figcaption>A real screenshot: the Screens page of the Console, with the six screens of a demo clinic.</figcaption>
   </figure>
 
   <!-- 2. What it does -->
@@ -87,15 +87,15 @@
       <div class="section-head">
         <span class="kicker">What it does</span>
         <h2>One place for content, schedules and every screen</h2>
-        <p>The short version. The <a href="/#console">home page has the full list</a>.</p>
+        <p>This is a summary. The <a href="technical.html#compare">comparison table</a> has the full list.</p>
       </div>
       <div class="cards plain">
-        <article class="feature"><h3>Content and playlists</h3><p>Upload pictures, video, PDFs and presentations in the format you have. The Console converts them for each screen.</p></article>
-        <article class="feature"><h3>Layouts and schedules</h3><p>Split a screen into zones, and set what plays by hour, day and date, for one screen, a group or a whole site.</p></article>
-        <article class="feature"><h3>Plays on offline</h3><p>Screens keep to their schedule for weeks if the connection drops.</p></article>
-        <article class="feature"><h3>Emergency messages</h3><p>One message over every screen in the organisation, or at the sites you choose, until someone clears it.</p></article>
-        <article class="feature"><h3>Proof of play</h3><p>A record of what each screen showed, when and for how long.</p></article>
-        <article class="feature"><em class="tag plan">Pro</em><h3>Approval, video walls and your own tools</h3><p>Have changes wait for an approver, join screens into one picture, drive the Console with API tokens, and connect Home Assistant.</p></article>
+        <article class="feature"><h3>Content and playlists</h3><p>Upload pictures, video, PDF files and presentations in the format that you have. The Console converts each file for each screen.</p></article>
+        <article class="feature"><h3>Layouts and schedules</h3><p>Divide a screen into zones. Set the content by hour, day and date, for one screen, a group or a full site.</p></article>
+        <article class="feature"><h3>Content without a connection</h3><p>If the connection stops, each screen follows its schedule for weeks.</p></article>
+        <article class="feature"><h3>Emergency messages</h3><p>Send one message to every screen in the organisation, or to the sites you choose. The message stays until a person clears it.</p></article>
+        <article class="feature"><h3>Proof of play</h3><p>A record of the content that each screen showed, with the time and the duration.</p></article>
+        <article class="feature"><em class="tag plan">Pro</em><h3>Approval, video walls and your own tools</h3><p>Make changes wait for an approver. Join screens into one picture. Control the Console with API tokens, and connect Home Assistant.</p></article>
       </div>
     </div>
   </section>
@@ -105,40 +105,45 @@
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">Security and your data</span>
-        <h2>How the Console keeps what you give it</h2>
-        <p>What your IT team will ask first, in plain words.</p>
+        <h2>What the Console does with your data</h2>
+        <p>These are the first questions of an IT team, with answers in plain words.</p>
       </div>
       <div class="cards two stack">
         <article class="feature">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           <h3>Screens connect out</h3>
-          <p>Each screen connects out to the Console on port 443 and signs in with its own key. No port is opened at a site.</p>
+          <p>Each screen connects out to the Console on port 443 and signs in with its own key. You open no port at a site.</p>
         </article>
         <article class="feature">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/></svg></span>
-          <h3>Each organisation kept apart</h3>
-          <p>Each organisation's data is stored apart, with its own encryption key. Nothing is shared between organisations.</p>
+          <h3>A key for each organisation</h3>
+          <p>Each organisation has its own members, sites, screens and content. Each organisation also has its own encryption key for its stored secrets.</p>
         </article>
         <article class="feature">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg></span>
-          <h3>Secrets and passwords</h3>
-          <p>Secrets you give the Console, such as a single sign-on client secret or a saved sign-in, are encrypted with your organisation's key. Passwords are kept only as hashes. The Console keeps no card details.</p>
+          <h3>Stored secrets and passwords</h3>
+          <p>The key of your organisation encrypts these stored secrets: single sign-on client secrets, saved sign-in passwords, cloud folder tokens and the Home Assistant token. Passwords are stored only as hashes. The Console keeps no card details.</p>
         </article>
         <article class="feature">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7h11M9 12h11M9 17h11M4 7h.01M4 12h.01M4 17h.01"/></svg></span>
           <h3>A tamper-evident activity log</h3>
-          <p>Every sign-in, change and command is in your activity log. Each entry is chained to the one before, so an entry edited or removed shows. You choose how long it is kept, from 30 days to 10 years.</p>
+          <p>The activity log records sign-ins, changes and commands. The log chains each entry to the entry before it. Thus a changed entry or a removed entry shows. You set the retention time, from 30 days to 10 years.</p>
         </article>
         <article class="feature">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>
-          <h3>Records you can take and check</h3>
-          <p>Owners can export the organisation's setup and its activity log. Proof of play is chained too, and anyone with an export can check it. On Enterprise, the activity log streams to your SIEM as it is written.</p>
+          <h3>Records that you can export and check</h3>
+          <p>Owners can export the setup of the organisation and its activity log. The Console chains proof of play also, and a person with an export can check it. On Pro, the activity log streams to your SIEM.</p>
         </article>
         <article class="feature">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
-          <h3>Support access is yours to open</h3>
-          <p>Our support staff sign in to your organisation only while one of your owners has opened support access, for a set time, as a viewer or an operator. It closes by itself, and it is in your activity log.</p>
+          <h3>You control support access</h3>
+          <p>Our support staff can sign in to your organisation only while an owner keeps support access open. The owner sets the time and the role: viewer or operator. The access closes automatically, and the activity log records it.</p>
         </article>
+      </div>
+      <div class="section-foot">
+        <a class="detail" href="security.html">Security in plain words</a>
+        <a class="detail" href="technical.html#security">In detail: security and data</a>
+        <a class="detail" href="technical.html#connect">In detail: how the screens connect</a>
       </div>
     </div>
   </section>
@@ -147,65 +152,61 @@
   <section class="section" id="access">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Sign-in and access control</span>
+        <span class="kicker">Sign-in and access</span>
         <h2>Your sign-in, your roles, your rules</h2>
-        <p>Use the Console's own sign-in with two-factor, or the identity provider you already run.</p>
+        <p>Use the sign-in of the Console with two-factor, or use your identity provider.</p>
       </div>
-      <div class="band">
+      <div class="band first">
         <div>
-          <h3>Signing in</h3>
-          <p>Owners set the rules for their organisation. Where a line names a plan, it starts at that plan.</p>
+          <h3>Sign-in</h3>
+          <p>Owners set the rules for their organisation.</p>
+          <p><a class="detail" href="technical.html#access">In detail: OpenID Connect, SAML 2.0 and SCIM</a></p>
         </div>
         <ul class="ticks">
-          <li>Two-factor sign-in with a passkey, an authenticator app, or both</li>
-          <li>Owners can require two-factor sign-in for every member</li>
-          <li>Password rules your owners set: length, age and no reuse</li>
-          <li>Sessions that end by themselves, with limits your owners can shorten</li>
-          <li>Single sign-on with OpenID Connect <em class="tag plan">Pro</em></li>
-          <li>Single sign-on with SAML 2.0 <em class="tag plan">Enterprise</em></li>
-          <li>SCIM, so your directory adds and removes people <em class="tag plan">Enterprise</em></li>
-          <li>Access only from the networks you list <em class="tag plan">Enterprise</em></li>
+          <li>Two-factor sign-in with a passkey or an authenticator app</li>
+          <li>Owners can make two-factor sign-in mandatory for each member</li>
+          <li>Sign-in with your company accounts (single sign-on) <em class="tag plan">Pro</em></li>
+          <li>Your directory adds and removes people <em class="tag plan">Pro</em></li>
         </ul>
       </div>
       <div class="band">
         <div>
-          <h3>Who may do what</h3>
-          <p>Each person has a role in the organisation. The roles are made for common jobs, so nobody gets more than their work needs.</p>
+          <h3>Roles</h3>
+          <p>Each person has one role in the organisation. A role gives only the access that the work needs.</p>
         </div>
         <ul class="ticks">
-          <li><strong>Owner:</strong> members, sites and everything below</li>
+          <li><strong>Owner:</strong> members, sites and all the items below</li>
           <li><strong>Operator:</strong> screens, schedules, emergency messages and content</li>
-          <li><strong>Content manager:</strong> content and schedules, and approves others' changes</li>
+          <li><strong>Content manager:</strong> content and schedules, and approval of changes</li>
           <li><strong>Editor:</strong> content only</li>
-          <li><strong>Technician:</strong> pairs and looks after screens</li>
+          <li><strong>Technician:</strong> pairs and maintains screens</li>
           <li><strong>Safety officer:</strong> starts and clears emergency messages</li>
           <li><strong>Viewer:</strong> sees screens and logs</li>
-          <li>API tokens carry a role, never owner <em class="tag plan">Pro</em></li>
-          <li>Roles at one site only, for the people who work there <em class="tag plan">Enterprise</em></li>
+          <li>A role at one site only, for the people who work there <em class="tag plan">Pro</em></li>
         </ul>
       </div>
     </div>
   </section>
 
-  <!-- 5. Who it suits -->
+  <!-- 5. Who it is for -->
   <section class="section" id="who">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Who it suits</span>
+        <span class="kicker">Who it is for</span>
         <h2>One organisation, many sites, or many customers</h2>
       </div>
       <div class="cards plain">
         <article class="feature">
           <h3>Organisations</h3>
-          <p>A business, school or clinic with its own screens and no Home Assistant. Group screens by site, give each person a role, and keep a record of what was shown and who changed it.</p>
+          <p>A business, a school or a clinic that has its own screens and no Home Assistant. Put the screens into groups by site and give each person a role. Keep a record of the content shown and of each change.</p>
         </article>
         <article class="feature">
           <h3>Many sites</h3>
-          <p>Sites can sit inside sites, as regions and branches do. Settings apply to one screen, a group, a site or the whole organisation. On Enterprise, people can hold a role at their own site only.</p>
+          <p>A site can contain other sites, as a region contains branches. A setting applies to one screen, a group, a site or the full organisation. On Pro, a person can have a role at one site only.</p>
         </article>
         <article class="feature">
           <h3>Partners, resellers and white label</h3>
-          <p>Installers and resellers look after many customers from one sign-in, under their own name, colours, logo and domain, with their own help contact. Each customer decides whether its partner may reach its sites and screens.</p>
+          <p>Installers and resellers manage many customers from one sign-in. They use their own name, colours, logo, domain and help contact. Each customer decides if its partner can access its sites and screens.</p>
           <div class="actions push-down"><a class="button quiet small" href="#talk">Talk to us</a></div>
         </article>
       </div>
@@ -218,22 +219,22 @@
       <div class="section-head">
         <span class="kicker">Hosting</span>
         <h2>We host it</h2>
-        <p>There is no server to buy or look after.</p>
+        <p>You have no server to buy or maintain.</p>
       </div>
-      <div class="pair">
+      <div class="pair first">
         <article class="feature">
           <h3>Hosted by us</h3>
-          <p>We run the Console. Your people need a browser on a computer, tablet or phone. Each screen needs the PleatView app and a way out to the internet on port 443.</p>
+          <p>We operate the Console. Your people need a browser on a computer, a tablet or a phone. Each screen needs the PleatView app and an outgoing connection to the internet.</p>
           <ul class="ticks">
-            <li>Nothing to install but the app on each screen</li>
-            <li>No port opened at any site</li>
-            <li>The same plans and prices for one site or many</li>
+            <li>You install only the app on each screen</li>
+            <li>You open no port at a site</li>
+            <li>The same plans and prices for one site or many sites</li>
           </ul>
         </article>
         <article class="feature">
           <em class="tag">On request</em>
           <h3>Self-hosting</h3>
-          <p>Some organisations have to run the Console on their own server. We offer that on request only. Tell us where you would run it and why, and we will reply.</p>
+          <p>Some organisations must operate the Console on their own server. We supply this on request only. Tell us where you want to operate it and why. We reply by email.</p>
           <div class="actions"><a class="button quiet small" href="#self-hosting">Ask about self-hosting</a></div>
         </article>
       </div>
@@ -245,15 +246,15 @@
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">Plans and prices</span>
-        <h2>Per screen, per month</h2>
-        <p>Three plans, priced in <span data-currency-name>US dollars</span>, excluding GST and VAT<span class="when-soon">. The prices apply when the Console opens</span>.</p>
+        <h2>One price for each screen, each month</h2>
+        <p>Two plans, with prices in <span data-currency-name>US dollars</span>. The prices exclude GST and VAT<span class="when-soon">, and they apply when the Console opens</span>.<span class="when-live plans-closed"> You cannot buy a plan yet. Start with a trial.</span> For 250 screens or more, for partners and for your own server, talk to us about Enterprise.</p>
         <label class="currency-pick" hidden>Prices in <select data-currency-pick aria-label="Currency"><option value="usd">US dollars (USD)</option><option value="nzd">New Zealand dollars (NZD)</option><option value="aud">Australian dollars (AUD)</option><option value="gbp">Pounds (GBP)</option><option value="eur">Euros (EUR)</option></select></label>
       </div>
-      <div class="plans three">
+      <div class="plans two">
         <article class="feature plan">
           <header><h3>Standard</h3></header>
           <p class="price"><small data-sign>US$</small><span data-price="standard:yearly">5.50</span></p>
-          <p class="per">per screen a month, billed yearly. <span class="alt" data-price="standard:monthly" data-with-sign>US$6.50</span> billed monthly.</p>
+          <p class="per">for each screen for a month, billed yearly. <span class="alt" data-price="standard:monthly" data-with-sign>US$6.50</span> billed monthly.</p>
           <ul class="ticks">
             <li>Content, playlists, layouts and schedules</li>
             <li>Emergency messages and proof of play</li>
@@ -264,35 +265,36 @@
         <article class="feature plan pro">
           <header><em class="tag plan">30-day trial</em><h3>Pro</h3></header>
           <p class="price"><small data-sign>US$</small><span data-price="pro:yearly">9</span></p>
-          <p class="per">per screen a month, billed yearly. <span class="alt" data-price="pro:monthly" data-with-sign>US$11</span> billed monthly.</p>
+          <p class="per">for each screen for a month, billed yearly. <span class="alt" data-price="pro:monthly" data-with-sign>US$11</span> billed monthly.</p>
           <ul class="ticks">
-            <li>Everything in Standard</li>
+            <li>All of Standard</li>
             <li>Video walls and content approval</li>
-            <li>Single sign-on (OIDC)</li>
-            <li>API tokens and the Home Assistant connection</li>
-          </ul>
-        </article>
-        <article class="feature plan">
-          <header><h3>Enterprise</h3></header>
-          <p class="price"><small data-sign>US$</small><span data-price="enterprise:yearly">12</span></p>
-          <p class="per">per screen a month, billed yearly. <span class="alt" data-price="enterprise:monthly" data-with-sign>US$14.50</span> billed monthly.</p>
-          <ul class="ticks">
-            <li>Everything in Pro</li>
-            <li>SAML sign-in and SCIM</li>
-            <li>SIEM streaming</li>
+            <li>Single sign-on (OIDC and SAML) and SCIM</li>
             <li>Roles at each site, and access only from the networks you list</li>
+            <li>SIEM streaming, API tokens and the Home Assistant connection</li>
           </ul>
         </article>
       </div>
+
+      <div class="plan-strip" id="enterprise">
+        <div class="plan-strip-head"><h3>Enterprise</h3><p>All of Pro, on terms that we agree with you.</p></div>
+        <ul class="ticks">
+          <li>250 screens or more, with a price for the quantity</li>
+          <li>Partners and resellers: many customers, one sign-in</li>
+          <li>White label</li>
+          <li>The Console on your own server</li>
+        </ul>
+        <a class="button quiet" href="#talk">Talk to us</a>
+      </div>
       <ul class="plan-notes">
         <li>Try the Console free on 2 screens.</li>
-        <li>Each new organisation gets 30 days of Pro on up to 5 screens.</li>
-        <li>If a payment is late, your screens keep playing.</li>
-        <li>Prices are in <span data-currency-name>US dollars</span> and exclude GST and VAT, added where they apply.</li>
+        <li>Each new organisation gets 30 days of Pro on a maximum of 5 screens.</li>
+        <li>If a payment is late, your screens stay on.</li>
+        <li>The prices are in <span data-currency-name>US dollars</span> and exclude GST and VAT. We add them where they apply.</li>
       </ul>
       <div class="section-foot">
-        <a class="button quiet small" href="/#pricing">See what each plan includes</a>
-        <a class="button quiet small" href="/#compare">Compare the plans line by line</a>
+        <a class="button quiet small" href="/#pricing">See the contents of each plan</a>
+        <a class="button quiet small" href="technical.html#compare">Compare the plans line by line</a>
         <span>PleatView with Home Assistant stays free and open source.</span>
       </div>
     </div>
@@ -303,44 +305,52 @@
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">Questions</span>
-        <h2>Before you ask</h2>
+        <h2>Answers to the usual questions</h2>
       </div>
       <div class="faq">
         <details class="when-soon">
           <summary>When does the Console open?</summary>
-          <p>We have not set a date. Ask for early access and we will tell you when it opens.</p>
+          <p>We do not have a date yet. Ask for early access, and we tell you when it opens.</p>
         </details>
         <details>
           <summary>Do we need Home Assistant?</summary>
-          <p>No. The Console runs screens by itself. If you have Home Assistant, Pro and Enterprise can connect to it, and its dashboards can go on Console screens too.</p>
+          <p>No. The Console manages screens without it. If you have Home Assistant, Pro and Enterprise can connect to it. Then its dashboards can go on Console screens also.</p>
         </details>
         <details>
           <summary>What do the screens need?</summary>
-          <p>The PleatView app, on Google TV, Android TV, Fire TV, Android phones and tablets, or on Linux mini PCs and Raspberry Pi, which are in beta. Each screen connects out to the Console on port 443. No port is opened at the site.</p>
+          <p>Each screen needs the PleatView app. The app works on Google TV, Android TV, Fire TV, and Android phones and tablets. The apps for Linux mini PCs and Raspberry Pi are in beta. Each screen connects out to the Console on port 443, and you open no port at the site.</p>
         </details>
         <details>
-          <summary>What happens when a site loses its connection?</summary>
-          <p>Screens play on, and keep to their schedule for weeks. Proof of play waits on the screen and is sent when the connection returns.</p>
+          <summary>What happens if a site has no connection?</summary>
+          <p>The screens continue, and they follow their schedule for weeks. Proof of play stays on the screen until the connection returns.</p>
         </details>
         <details>
           <summary>Can we try it before we pay?</summary>
-          <p>Yes. <span class="when-soon">When the Console opens, each</span><span class="when-live">Each</span> new organisation gets 30 days of Pro on up to 5 screens. You can also try the Console free on 2 screens.</p>
+          <p>Yes. <span class="when-soon">When the Console opens, each</span><span class="when-live">Each</span> new organisation gets 30 days of Pro on a maximum of 5 screens. You can also try the Console free on 2 screens.</p>
         </details>
         <details>
           <summary>What happens if a payment is late?</summary>
-          <p>Your screens keep playing.</p>
+          <p>Your screens stay on.</p>
         </details>
         <details>
-          <summary>Can someone else look after our screens for us?</summary>
-          <p>Yes. An installer or reseller can manage your organisation as your partner. Your owners decide whether the partner may reach your sites and screens, for the whole organisation or site by site, and every change is in your activity log.</p>
+          <summary>Can a different company manage our screens for us?</summary>
+          <p>Yes. An installer or a reseller can manage your organisation as your partner. Your owners decide if the partner can access your sites and screens, for the full organisation or for each site. The activity log records each change.</p>
         </details>
         <details>
-          <summary>Can we run the Console on our own server?</summary>
-          <p>On request only. Choose <a href="#self-hosting">Self-hosting</a> in the form below and tell us where you would run it and why.</p>
+          <summary>Can we operate the Console on our own server?</summary>
+          <p>On request only. Select <a href="#self-hosting">Self-hosting</a> in the form below. Tell us where you want to operate it and why.</p>
+        </details>
+        <details>
+          <summary>Can we move from a different signage product?</summary>
+          <p>Yes. The <a href="switching.html">switching page</a> tells you how a trial starts, what moves and what we do for you.</p>
+        </details>
+        <details>
+          <summary>Is there a page for our IT team?</summary>
+          <p>Yes. The <a href="technical.html">technical page</a> gives the platforms, the connections, the security controls and the sign-in standards.</p>
         </details>
         <details>
           <summary>How is this different from PleatView with Home Assistant?</summary>
-          <p>PleatView with Home Assistant is free and open source, runs on your own network and is driven by your automations. It stays free. The Console is a paid web app for organisations without Home Assistant. The <a href="/#compare">comparison</a> shows both, line by line.</p>
+          <p>PleatView with Home Assistant is free and open source. It works on your own network, and your automations control it. It stays free. The Console is a paid web app for organisations without Home Assistant. The <a href="technical.html#compare">comparison</a> shows the two, line by line.</p>
         </details>
       </div>
     </div>
@@ -353,24 +363,24 @@
       <div class="enquiry" data-state="idle">
         <div>
           <div class="section-head">
-            <span class="kicker">Get in touch</span>
-            <h2>Tell us what you need</h2>
-            <p>One short form. Choose what it is about, and it goes to the people who can answer.</p>
+            <span class="kicker">Contact us</span>
+            <h2>Tell us your needs</h2>
+            <p>One short form. Select the subject, and the form goes to the correct people.</p>
           </div>
           <div class="next" aria-live="polite">
             <strong>What happens next</strong>
-            <p class="for-early when-soon">We email you when the Console opens. We keep your details for up to a year.</p>
-            <p class="for-early when-live">We reply by email with how to start. Each new organisation gets 30 days of Pro on up to 5 screens.</p>
-            <p class="for-talk">We read your message and reply by email. Use this for questions, Enterprise, and working with us as an installer or reseller.</p>
-            <p class="for-self">Self-hosting is by request only. We read where you would run it and why, and reply by email.</p>
+            <p class="for-early when-soon">We send you an email when the Console opens. We keep your details for a maximum of one year.</p>
+            <p class="for-early when-live">We reply by email and tell you how to start. Each new organisation gets 30 days of Pro on a maximum of 5 screens.</p>
+            <p class="for-talk">We read your message and reply by email. Use this for questions, for Enterprise, and for work with us as an installer or a reseller.</p>
+            <p class="for-self">Self-hosting is on request only. Tell us where you want to operate the Console and why. We reply by email.</p>
           </div>
         </div>
 
         <div class="form-card">
           <form id="enquiry-form" data-gate="https://forms.hustlesman.com">
             <fieldset class="choice">
-              <legend>What is this about?</legend>
-              <div><input type="radio" name="kind" id="kind-early" value="early_access" checked><label for="kind-early"><span class="when-soon">Early access</span><span class="when-live">Start a trial</span><small class="when-soon">Be told when the Console opens.</small><small class="when-live">30 days of Pro on up to 5 screens.</small></label></div>
+              <legend>What is the subject?</legend>
+              <div><input type="radio" name="kind" id="kind-early" value="early_access" checked><label for="kind-early"><span class="when-soon">Early access</span><span class="when-live">Start a trial</span><small class="when-soon">We tell you when the Console opens.</small><small class="when-live">30 days of Pro on a maximum of 5 screens.</small></label></div>
               <div><input type="radio" name="kind" id="kind-talk" value="talk"><label for="kind-talk">Talk to us<small>Questions, Enterprise and partners.</small></label></div>
               <div><input type="radio" name="kind" id="kind-self" value="self_host"><label for="kind-self">Self-hosting<small>The Console on your own server.</small></label></div>
             </fieldset>
@@ -400,15 +410,15 @@
               </div>
               <div class="field full">
                 <label for="f-message">
-                  <span class="for-early">Anything we should know <span class="opt">(optional)</span></span>
+                  <span class="for-early">More information for us <span class="opt">(optional)</span></span>
                   <span class="for-talk">Your question</span>
-                  <span class="for-self">Where you would run it, and why</span>
+                  <span class="for-self">Where you want to operate it, and why</span>
                 </label>
                 <textarea id="f-message" name="message" maxlength="4000" aria-describedby="f-message-help"></textarea>
                 <span class="help" id="f-message-help">
-                  <span class="for-early">For example, what the screens are for and how many sites you have.</span>
-                  <span class="for-talk">Tell us what you want to know, or what you need from Enterprise or as a partner.</span>
-                  <span class="for-self">For example, your own data centre or a cloud account you run, and what makes hosting it yourself necessary.</span>
+                  <span class="for-early">For example, the purpose of the screens and the number of sites.</span>
+                  <span class="for-talk">Tell us your question, or your needs for Enterprise or as a partner.</span>
+                  <span class="for-self">For example, your own data centre or your own cloud account. Tell us why self-hosting is necessary.</span>
                 </span>
               </div>
             </div>
@@ -420,7 +430,7 @@
             <input type="hidden" name="ticket" value="">
             <noscript><p class="form-error">This form needs JavaScript. It sends only to our own server.</p></noscript>
 
-            <p class="form-error" role="alert" hidden>We could not send that. Everything you typed is still here. Please try again later.</p>
+            <p class="form-error" role="alert" hidden>An error occurred. Your text is still here. Try again later.</p>
 
             <div class="send">
               <button class="button primary" type="submit">
@@ -432,7 +442,7 @@
                 </span>
                 <span class="label-sending">Sending…</span>
               </button>
-              <p class="privacy-note">We keep what you type here so that we can answer you. We do not share it or use it for marketing. <a href="privacy.html#enquiries">How we handle enquiries</a>.</p>
+              <p class="privacy-note">We keep your text to answer you. We do not share it, and we do not use it for marketing. <a href="privacy.html#enquiries">How we handle enquiries</a>.</p>
             </div>
           </form>
 
@@ -442,11 +452,11 @@
             <h3 class="for-early when-live">Thank you. We have your request.</h3>
             <h3 class="for-talk">Thank you. We have your message.</h3>
             <h3 class="for-self">Thank you. We have your request.</h3>
-            <p class="for-early when-soon">We will email you at the address you gave when the Console opens.</p>
-            <p class="for-early when-live">We will reply by email with how to start your trial.</p>
-            <p class="for-talk">We will reply by email at the address you gave.</p>
-            <p class="for-self">We will reply by email about running the Console on your own server.</p>
-            <div class="actions"><a class="button quiet small" href="/#pricing">See the plans</a><a class="button quiet small" href="/">Back to the home page</a></div>
+            <p class="for-early when-soon">We send an email to your address when the Console opens.</p>
+            <p class="for-early when-live">We reply by email and tell you how to start your trial.</p>
+            <p class="for-talk">We reply by email to your address.</p>
+            <p class="for-self">We reply by email about the Console on your own server.</p>
+            <div class="actions"><a class="button quiet small" href="/#pricing">See the plans</a><a class="button quiet small" href="/">Go to the home page</a></div>
           </div>
         </div>
       </div>
@@ -463,10 +473,14 @@
       <p class="legal">Google Play and the Google Play logo are trademarks of Google LLC. Amazon, Amazon Appstore and their logos are trademarks of Amazon.com, Inc. or its affiliates.</p>
     </div>
     <nav aria-label="Footer">
-      <a href="/#install">Install</a>
-      <a href="/#ideas">Ideas</a>
       <a href="/#pricing">Pricing</a>
-      <a href="/#compare">Compare</a>
+      <a href="console.html">For business</a>
+      <a href="technical.html">Technical</a>
+      <a href="security.html">Security</a>
+      <a href="switching.html">Switching</a>
+      <a href="technical.html#compare">Compare</a>
+      <a href="technical.html#install">Install</a>
+      <a href="technical.html#ideas">Ideas</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
       <a href="terms.html">Terms</a>
