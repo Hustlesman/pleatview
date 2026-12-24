@@ -308,6 +308,22 @@ class TheConnection(unittest.IsolatedAsyncioTestCase):
             await link.stop()
             self.assertEqual(self.controller.seen, [], pin)
 
+    async def test_stops_as_an_attempt_fails(self) -> None:
+        trying, attempt = asyncio.Event(), asyncio.get_running_loop().create_future()
+
+        async def connecting(*args: object, **kwargs: object) -> None:
+            trying.set()
+            await attempt
+        link = self.link()
+        with mock.patch.object(connect.aiohttp.ClientSession, "ws_connect", new=connecting):
+            link.start()
+            await asyncio.wait_for(trying.wait(), 5)
+            attempt.set_exception(ConnectionRefusedError("refused"))  # at the very moment it's told to stop
+            stopping = asyncio.create_task(link.stop())
+            done, _ = await asyncio.wait({stopping}, timeout=3)
+            stopping.cancel()
+        self.assertTrue(done, "it went on trying")
+
     async def test_another_controller_means_enrolling_again(self) -> None:
         (self.state / "controller.json").write_text(json.dumps({"url": "wss://old.example/api/pleatview/renderer", "enrolled": True}))
         link = self.link()

@@ -119,6 +119,7 @@ class Link:
         self.retry_after: int | None = None
         self._ws: aiohttp.ClientWebSocketResponse | None = None
         self._task: asyncio.Task | None = None
+        self._stopping = False
 
     # Keys and what the renderer keeps
 
@@ -164,9 +165,11 @@ class Link:
     # The connection
 
     def start(self) -> None:
+        self._stopping = False
         self._task = asyncio.create_task(self.run(), name="controller link")
 
     async def stop(self) -> None:
+        self._stopping = True  # (before Python 3.12, wait_for loses a cancellation that comes as the attempt ends)
         if self._task:
             self._task.cancel()
             try:
@@ -177,7 +180,7 @@ class Link:
     async def run(self) -> None:
         wait = FIRST_WAIT
         async with aiohttp.ClientSession() as session:
-            while not self.removed:
+            while not (self.removed or self._stopping):
                 try:
                     await self._connect(session)
                     wait = FIRST_WAIT
@@ -210,7 +213,7 @@ class Link:
                 finally:
                     self.online = False
                     self._ws = None
-                if self.removed:
+                if self.removed or self._stopping:
                     break
                 if self.retry_after:
                     pause = random.uniform(1, min(self.retry_after, LONGEST_RETRY))

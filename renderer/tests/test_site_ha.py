@@ -411,5 +411,24 @@ class TheCalls(unittest.IsolatedAsyncioTestCase):
             self.assertNotIn("h.cam-0", self.renderer.relays)
 
 
+
+class StoppingARelay(unittest.IsolatedAsyncioTestCase):
+    async def test_as_home_assistant_stops_answering(self) -> None:
+        trying, answer = asyncio.Event(), asyncio.get_running_loop().create_future()
+
+        async def asking() -> None:
+            trying.set()
+            await answer
+        ha = mock.Mock(stream_url=lambda entity: asyncio.wait_for(asking(), 10))
+        with tempfile.TemporaryDirectory() as folder:
+            relay = site_ha.Relay("h.cam", "camera.door", Path(folder) / "stream", ha, [])
+            relay.start()
+            await asyncio.wait_for(trying.wait(), 5)
+            answer.set_exception(ConnectionResetError("gone"))  # at the very moment it's told to stop
+            stopping = asyncio.create_task(relay.stop())
+            done, _ = await asyncio.wait({stopping}, timeout=3)
+            stopping.cancel()
+        self.assertTrue(done, "it went on trying")
+
 if __name__ == "__main__":
     unittest.main()

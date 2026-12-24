@@ -418,6 +418,7 @@ class Relay:
         self.last_access = time.monotonic()
         self.kind: str | None = None
         self._task: asyncio.Task | None = None
+        self._stopping = False
 
     @property
     def running(self) -> bool:
@@ -425,9 +426,11 @@ class Relay:
 
     def start(self) -> None:
         if not self.running:
+            self._stopping = False
             self._task = asyncio.create_task(self._run(), name=f"relay {self.key}")
 
     async def stop(self) -> None:
+        self._stopping = True  # (before Python 3.12, wait_for loses a cancellation that comes as its wait ends)
         if self._task:
             self._task.cancel()
             try:
@@ -438,7 +441,7 @@ class Relay:
 
     async def _run(self) -> None:
         delay = 1
-        while True:
+        while not self._stopping:
             started = time.monotonic()
             try:
                 why = await self._once()
@@ -449,6 +452,8 @@ class Relay:
                 raise
             except Exception as err:  # noqa: BLE001 - the stream comes back, whatever stopped it
                 _LOGGER.warning("%s: the camera's stream stopped (%s)", self.key, type(err).__name__)
+            if self._stopping:
+                return
             delay = 1 if time.monotonic() - started > 60 else min(delay * 2, 30)
             await asyncio.sleep(delay)
 
