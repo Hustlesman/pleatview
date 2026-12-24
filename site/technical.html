@@ -101,12 +101,12 @@
         <span><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><strong>Android TV</strong> 7.0 and later</span>
         <span><svg class="platform-icon" aria-hidden="true"><use href="#i-tv"/></svg><strong>Fire TV</strong></span>
         <span><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><strong>Android</strong> phones, tablets and Chromebooks</span>
-        <span><svg class="platform-icon" aria-hidden="true"><use href="#i-linux"/></svg><strong>Linux</strong> mini PCs <em class="tag">Beta</em></span>
-        <span><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><strong>Raspberry Pi</strong> 4 and 5 <em class="tag">Beta</em></span>
+        <span><svg class="platform-icon" aria-hidden="true"><use href="#i-linux"/></svg><strong>Linux</strong> mini PCs</span>
+        <span><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><strong>Raspberry Pi</strong> 4 and 5</span>
       </div>
       <div class="cards plain spaced">
         <article class="feature"><h3>Android, Google TV and Fire TV</h3><p>The app is in Google Play and in the Amazon Appstore. You can also install the APK file from this website.</p></article>
-        <article class="feature"><h3>Linux and Raspberry Pi</h3><p>PleatView for Linux works on a Raspberry Pi 4 or 5 with the 64-bit Raspberry Pi OS. It also works on Ubuntu with an Intel or AMD processor.</p><em class="tag">Beta</em></article>
+        <article class="feature"><h3>Linux and Raspberry Pi</h3><p>PleatView for Linux works on a Raspberry Pi 4 or 5 with the 64-bit Raspberry Pi OS. It also works on Ubuntu with an Intel or AMD processor.</p></article>
         <article class="feature"><h3>Small Raspberry Pi computers</h3><p><a href="https://github.com/Hustlesman/pleatview/blob/main/light/README.md">PleatView Light</a> works on a Raspberry Pi Zero 2 W. It shows media and the dashboards that Home Assistant renders. It has no browser.</p></article>
         <article class="feature"><h3>Home Assistant</h3><p>The integration works with Home Assistant 2025.1 and later. Install it from the Marketplace or from HACS.</p></article>
         <article class="feature"><h3>Samsung, LG, iPhone and iPad</h3><p>These platforms are on the <a href="https://github.com/Hustlesman/pleatview/blob/main/ROADMAP.md">roadmap</a>. PleatView does not work on them now.</p><em class="tag">Planned</em></article>
@@ -638,7 +638,7 @@ actions:
       </div>
       <div class="linux-install" id="linux">
         <div>
-          <h3 class="with-logo"><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><svg class="platform-icon" aria-hidden="true"><use href="#i-linux"/></svg>On a Raspberry Pi or a mini PC <em class="tag">Beta</em></h3>
+          <h3 class="with-logo"><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><svg class="platform-icon" aria-hidden="true"><use href="#i-linux"/></svg>On a Raspberry Pi or a mini PC</h3>
           <p>PleatView for Linux works on a Raspberry Pi 4 or 5 with the 64-bit Raspberry Pi OS. It also works on Ubuntu with an Intel or AMD processor. Open a terminal on the computer, or connect with SSH. Then paste these two lines. They get the correct package for the computer.</p>
         </div>
         <pre><code>wget -O /tmp/pleatview.deb https://github.com/Hustlesman/pleatview/releases/latest/download/pleatview_$(dpkg --print-architecture).deb
@@ -678,12 +678,12 @@ sudo apt install /tmp/pleatview.deb</code></pre>
           <table>
             <thead><tr><th>Device</th><th>Result</th></tr></thead>
             <tbody>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><div>Android phones and tablets<small>Android 11 and 16 emulators, Galaxy S23</small></div></div></td><td><span class="state pass">Compatible</span><small>From Google Play in the beta</small></td></tr>
+              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><div>Android phones and tablets<small>Android 11 and 16 emulators, Galaxy S23</small></div></div></td><td><span class="state pass">Compatible</span><small>From Google Play</small></td></tr>
               <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><div>Chromebook<small>The Android app on ChromeOS</small></div></div></td><td><span class="state testing">Testing</span></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><div>Raspberry Pi 5<small>Raspberry Pi OS 13, 64-bit, on a monitor and a Sony TV</small></div></div></td><td><span class="state pass">Compatible</span><small>Beta. Checked by hand, sound over HDMI</small></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><div>Raspberry Pi 4<small>Raspberry Pi OS, 64-bit, 2 GB or more</small></div></div></td><td><span class="state testing">Testing</span></td></tr>
+              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><div>Raspberry Pi 5<small>Raspberry Pi OS 13, 64-bit, on a monitor and a Sony TV</small></div></div></td><td><span class="state pass">Compatible</span><small>Checked by hand, sound over HDMI</small></td></tr>
+              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><div>Raspberry Pi 4<small>Raspberry Pi OS, 64-bit, 2 GB or more</small></div></div></td><td><span class="state pass">Compatible</span><small>Checked by hand</small></td></tr>
               <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><div>Raspberry Pi Zero 2 W<small><a href="https://github.com/Hustlesman/pleatview/blob/main/light/README.md">PleatView Light</a>, Raspberry Pi OS Lite: plays dashboards Home Assistant renders, 1080p</small></div></div></td><td><span class="state pass">Compatible</span><small>Checked by hand</small></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-ubuntu"/></svg><div>Ubuntu mini PC<small>Ubuntu 24.04, Intel or AMD (x86-64)</small></div></div></td><td><span class="state beta">Beta</span><small>Checked in a container</small></td></tr>
+              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-ubuntu"/></svg><div>Ubuntu mini PC<small>Ubuntu 24.04, Intel or AMD (x86-64)</small></div></div></td><td><span class="state pass">Compatible</span><small>Checked by hand</small></td></tr>
               <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-handheld"/></svg><div>iPhone and iPad<small>In Safari, then as an app</small></div></div></td><td><span class="state planned">On the roadmap</span></td></tr>
             </tbody>
           </table>
@@ -693,14 +693,15 @@ sudo apt install /tmp/pleatview.deb</code></pre>
           <table>
             <thead><tr><th>Version</th><th>Result</th></tr></thead>
             <tbody>
-              <tr><td>2026.11<small>Current release</small></td><td><span class="state pass">Compatible</span><small>Installs from the Marketplace</small></td></tr>
+              <tr><td>2026.12<small>Current release</small></td><td><span class="state pass">Compatible</span><small>Installs from the Marketplace</small></td></tr>
+              <tr><td>2026.11</td><td><span class="state pass">Compatible</span></td></tr>
               <tr><td>2026.10</td><td><span class="state pass">Compatible</span></td></tr>
               <tr><td>2025.1<small>Oldest supported</small></td><td><span class="state pass">Compatible</span></td></tr>
             </tbody>
           </table>
         </div>
       </div>
-      <p class="matrix-foot">The last test was on 12 November 2026 with Home Assistant 2026.11.1. The manual checks were on 6 November (Raspberry Pi 5) and on 12 November (Raspberry Pi Zero 2 W). The <a href="https://github.com/Hustlesman/pleatview/blob/main/docs/test-plan.md">test plan</a> lists all the checks. Do you use PleatView on a different device? <a href="https://github.com/Hustlesman/pleatview/issues/new?template=device_report.yml">Send a device report</a>, and we add the device to the table.</p>
+      <p class="matrix-foot">The last test was on 24 December 2026 with Home Assistant 2026.12.3. The manual checks were on 6 November (Raspberry Pi 5) and on 12 November (Raspberry Pi Zero 2 W). The <a href="https://github.com/Hustlesman/pleatview/blob/main/docs/test-plan.md">test plan</a> lists all the checks. Do you use PleatView on a different device? <a href="https://github.com/Hustlesman/pleatview/issues/new?template=device_report.yml">Send a device report</a>, and we add the device to the table.</p>
     </div>
   </section>
 
