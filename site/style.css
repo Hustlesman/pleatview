@@ -201,6 +201,25 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 .home .hero { padding: 28px; }
 .home .hero h1 { font-size: 32px; }
 .home .lead { font-size: 15px; max-width: 78ch; }
+/* Beside it, the clip: its still first, and a button to stop it. */
+.home .hero { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); grid-template-rows: 1fr auto auto 1fr auto; gap: 14px 32px; }
+.home .hero-copy { grid-row: 2; }
+.home .hero > .actions { grid-column: 1; grid-row: 3; }
+.home .hero-item { grid-row: 5; }
+.hero-clip { grid-column: 2; grid-row: 1 / span 4; margin: 0; }
+.clip { position: relative; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.clip video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.clip button { position: absolute; right: 10px; top: 10px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: rgb(12 14 60 / .72); color: #fff; cursor: pointer; }
+.clip button[hidden] { display: none; }
+.clip button:hover { background: rgb(12 14 60 / .92); }
+.clip button:focus-visible { outline: 3px solid #fff; outline-offset: -5px; }
+.clip button svg { width: 22px; height: 22px; fill: currentColor; }
+.clip button .to-pause, .clip button.playing .to-play { display: none; }
+.clip button.playing .to-pause { display: block; }
+.hero-clip figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
+.hero-clip figcaption strong { color: var(--text); }
+.hero-clip figcaption .detail { min-height: 0; }
+@media (min-width: 1366px) { .home .hero h1 { font-size: 42px; } .home .hero .lead { font-size: 16px; } }
 
 /* Under the lead: the screen, where it goes and what it runs on, as one board of panels. */
 .board { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
@@ -666,7 +685,8 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
   .plan header { min-height: 0; }
   .hero { grid-template-columns: 1fr; padding: 16px; }
   .hero h1 { font-size: 22px; }
-  .home .hero { padding: 18px 16px; }
+  .home .hero { padding: 18px 16px; grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+  .home .hero > * { grid-column: 1; grid-row: auto; }
   .home .hero h1 { font-size: 26px; }
   .hero-item { grid-template-columns: auto minmax(0, 1fr); align-items: start; }
   .hero-item .detail { grid-column: 1 / -1; }
