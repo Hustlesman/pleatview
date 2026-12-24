@@ -469,10 +469,22 @@ Help, common questions and contact details are on the
 [support page](https://pleatview.hustlesman.com/support.html). Report security problems
 privately as described in [SECURITY.md](SECURITY.md).
 
+## Donations
+
 PleatView is free and open source, and every feature stays free for everyone. If it's
-useful to you, you can [chip in](https://donate.stripe.com/cNifZg4Wudug46O4X38Ra00) towards test devices and app-store fees
-(payments go through Stripe and appear as Hustlesman). Bug reports and ideas help just as
-much. The app has the same link as a QR code under *Support PleatView* in its menu.
+useful to you, you can [chip in](https://donate.stripe.com/cNifZg4Wudug46O4X38Ra00) towards test devices and app-store fees.
+Bug reports and ideas help just as much. The app leads here from a QR code under
+*Support PleatView* in its menu.
+
+- **Donations are voluntary gifts.** They don't buy features, priority support or anything else.
+- **Stripe processes them,** under its own terms and privacy policy. They appear as
+  **Hustlesman** on your card statement.
+- **Donated by mistake, or the wrong amount?** Email privacy@hustlesman.com within 30 days
+  for a full refund.
+- **What we receive:** your email address, the amount, and your name or message if you give
+  them. We use this only to send receipts, reply to you and keep the records the law
+  requires. We never see your full card details. To have your record deleted, except what
+  we're required to keep, email privacy@hustlesman.com.
 
 ## License
 

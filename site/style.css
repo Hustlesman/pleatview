@@ -128,9 +128,9 @@ html:not([data-plans="open"]) .plans-open, [data-plans="open"] .plans-closed { d
 html:not(.rail-follows) body:has(#uses:target) .rail a[href="#uses"], html:not(.rail-follows) body:has(#ways:target) .rail a[href="#ways"], html:not(.rail-follows) body:has(#console:target) .rail a[href="#console"],
 html:not(.rail-follows) body:has(#pricing:target) .rail a[href="#pricing"], html:not(.rail-follows) body:has(#compare:target) .rail a[href="#compare"], html:not(.rail-follows) body:has(#home-assistant:target) .rail a[href="#home-assistant"],
 html:not(.rail-follows) body:has(#ideas:target) .rail a[href="#ideas"], html:not(.rail-follows) body:has(#install:target) .rail a[href="#install"], html:not(.rail-follows) body:has(#tested:target) .rail a[href="#tested"],
-html:not(.rail-follows) body:has(#trust:target) .rail a[href="#trust"], html:not(.rail-follows) body:has(#support:target) .rail a[href="#support"],
+html:not(.rail-follows) body:has(#trust:target) .rail a[href="#trust"],
 html:not(.rail-follows) body:has(#start:target) .rail a[href="#start"], html:not(.rail-follows) body:has(#it:target) .rail a[href="#it"], html:not(.rail-follows) body:has(#platforms:target) .rail a[href="#platforms"],
-html:not(.rail-follows) body:has(#connect:target) .rail a[href="#connect"], html:not(.rail-follows) body:has(#formats:target) .rail a[href="#formats"], html:not(.rail-follows) body:has(#open-source:target) .rail a[href="#open-source"],
+html:not(.rail-follows) body:has(#connect:target) .rail a[href="#connect"], html:not(.rail-follows) body:has(#formats:target) .rail a[href="#formats"], html:not(.rail-follows) body:has(#releases:target) .rail a[href="#releases"],
 html:not(.rail-follows) body:has(#what:target) .rail a[href="#what"], html:not(.rail-follows) body:has(#security:target) .rail a[href="#security"], html:not(.rail-follows) body:has(#access:target) .rail a[href="#access"],
 html:not(.rail-follows) body:has(#who:target) .rail a[href="#who"], html:not(.rail-follows) body:has(#hosting:target) .rail a[href="#hosting"], html:not(.rail-follows) body:has(#plans:target) .rail a[href="#plans"],
 html:not(.rail-follows) body:has(#uploads:target) .rail a[href="#uploads"], html:not(.rail-follows) body:has(#commands:target) .rail a[href="#commands"], html:not(.rail-follows) body:has(#copies:target) .rail a[href="#copies"], html:not(.rail-follows) body:has(#tell:target) .rail a[href="#tell"], html:not(.rail-follows) body:has(#tests:target) .rail a[href="#tests"], html:not(.rail-follows) body:has(#trial:target) .rail a[href="#trial"], html:not(.rail-follows) body:has(#moves:target) .rail a[href="#moves"], html:not(.rail-follows) body:has(#help:target) .rail a[href="#help"], html:not(.rail-follows) body:has(#time:target) .rail a[href="#time"],
@@ -296,6 +296,7 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 .cards.stack .feature h3, .cards.stack .feature p { grid-column: 2; }
 .cards.two { grid-template-columns: 1fr 1fr; column-gap: 12px; }
 .cards.two .feature:nth-last-child(2):nth-child(odd) { border-bottom: 0; }
+.cards.two .feature:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .icon { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 9px; background: var(--accent-soft); color: var(--accent); }
 .icon svg { width: 17px; height: 17px; }
 /* Inside a panel of its own (the board's list): no second card. */
@@ -333,6 +334,8 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 .band p { color: var(--muted); font-size: 13px; }
 .band .ticks { columns: 2; column-gap: 32px; }
 .band .ticks li { break-inside: avoid; }
+.band.brief { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: center; }
+.band.brief .ticks { columns: 1; }
 .pair { margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .pair .feature { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 16px 18px; border-radius: var(--radius); background: var(--panel); box-shadow: var(--card-shadow); }
 .pair .feature h3 { font-size: 14px; }
@@ -512,9 +515,6 @@ pre code { background: none; border: 0; padding: 0; font: inherit; color: inheri
 .trust.six .feature:nth-child(3n) { border-right: 0; }
 
 /* Support: it closes the page as the lead opened it, on the pleat. */
-.support { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; padding: 18px 24px; border-radius: var(--radius); background: var(--pleat), var(--panel); box-shadow: var(--card-shadow); }
-.support h2 { font-size: 18px; }
-.support p { color: var(--muted); font-size: 13px; max-width: 100ch; margin-top: 4px; }
 
 /* Footer */
 .site-footer { grid-column: 2; min-width: 0; padding: 20px 24px 32px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
@@ -551,7 +551,7 @@ body:has(#uploads:target) .jump a[href="#uploads"], body:has(#commands:target) .
 body:has(#faq:target) .jump a[href="#faq"], body:has(#enquiry:target) .jump a[href="#enquiry"],
 body:has(#platforms:target) .jump a[href="#platforms"], body:has(#connect:target) .jump a[href="#connect"], body:has(#compare:target) .jump a[href="#compare"],
 body:has(#formats:target) .jump a[href="#formats"], body:has(#home-assistant:target) .jump a[href="#home-assistant"], body:has(#ideas:target) .jump a[href="#ideas"],
-body:has(#install:target) .jump a[href="#install"], body:has(#tested:target) .jump a[href="#tested"], body:has(#open-source:target) .jump a[href="#open-source"] { background: var(--panel); color: var(--text); box-shadow: var(--card-shadow); }
+body:has(#install:target) .jump a[href="#install"], body:has(#tested:target) .jump a[href="#tested"], body:has(#releases:target) .jump a[href="#releases"] { background: var(--panel); color: var(--text); box-shadow: var(--card-shadow); }
 
 /* Questions: one panel of rows that open in place. */
 .faq { border-radius: var(--radius); background: var(--panel); box-shadow: var(--card-shadow); max-width: 60rem; padding: 4px 6px; }
