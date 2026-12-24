@@ -3,7 +3,7 @@
      data-signup="open" shows the form. Any other value, or no value, is closed.
      The switch for paid plans, here and on index.html and console.html: data-plans="open" shows plans to choose.
      Any other value, or no value, says that nobody can buy a plan yet. -->
-<html lang="en" data-signup="closed" data-plans="closed">
+<html lang="en" data-signup="open" data-plans="closed">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -91,7 +91,7 @@
               <li><strong>Send this form.</strong> We send an email with a link to your address.</li>
               <li><strong>Open the link.</strong> Make your account with a password and a passkey.</li>
               <li><strong>Let your bank check your card.</strong> First you accept the terms. Then Stripe shows the card page. We charge nothing.</li>
-              <li><strong>Add your first screen.</strong> Install PleatView on a screen and select <strong>Connect to a controller</strong>. Then type the code from the screen into the Console.</li>
+              <li><strong>Add your first screen.</strong> Install PleatView on a screen and select <strong>Connect to a controller</strong>. Then type the code from the screen into the Console. <a href="get-started.html">See it in an animation</a>.</li>
             </ol>
           </div>
         </div>
@@ -120,13 +120,13 @@
                   <option value="AU">Australia</option>
                   <option value="other">A different country</option>
                 </select>
-                <span class="help" id="f-country-help"><span class="for-nz">Your prices and invoices are in New Zealand dollars. The prices exclude GST.</span><span class="for-au">Your prices and invoices are in Australian dollars. For a paid plan, you must have an ABN and be registered for GST.</span><span class="for-other">Sign-up is open for organisations in New Zealand and Australia only.</span></span>
+                <span class="help" id="f-country-help"><span class="for-nz">Your prices and invoices are in New Zealand dollars, plus GST.</span><span class="for-au">Your prices and invoices are in Australian dollars. For a paid plan, you must have an ABN and be registered for GST.</span><span class="for-other">Sign-up is open for organisations in New Zealand and Australia only.</span></span>
               </div>
             </div>
 
             <div class="soon-strip for-other">
-              <p><strong>We do not send this form for a different country.</strong> Ask for early access, and tell us your country in the message.</p>
-              <a class="button primary small" href="console.html#early-access">Ask for early access</a>
+              <p><strong>We do not send this form for a different country.</strong> Write to us, and tell us your country in the message.</p>
+              <a class="button primary small" href="console.html#early-access">Write to us</a>
             </div>
 
             <div class="trap" aria-hidden="true">
@@ -138,10 +138,10 @@
             <!-- One sentence for each answer of the checking service. For "field", the script puts the service's own words. -->
             <p class="form-error" role="alert" hidden>
               <span data-code="field" hidden></span>
-              <span data-code="country" hidden>Sign-up is open for organisations in New Zealand and Australia only. For a different country, <a href="console.html#early-access">ask for early access</a>.</span>
+              <span data-code="country" hidden>Sign-up is open for organisations in New Zealand and Australia only. For a different country, <a href="console.html#early-access">write to us</a>.</span>
               <span data-code="wait" hidden>Your network sent this form too many times. Your text is still here. Try again later.</span>
               <span data-code="busy" hidden>We cannot accept more sign-ups today. Try again tomorrow, or <a href="console.html#talk">talk to us</a>.</span>
-              <span data-code="closed" hidden>Sign-up is closed at this time. <a href="console.html#early-access">Ask for early access</a>, and we tell you when it opens.</span>
+              <span data-code="closed" hidden>Sign-up is closed at this time. <a href="console.html#talk">Write to us</a>, and we tell you when it opens.</span>
               <span data-code="later" hidden>An error occurred. Your text is still here. Try again later.</span>
             </p>
 
@@ -187,6 +187,7 @@
           <li class="plans-closed">You cannot buy Standard or Pro yet. To keep Pro after the trial, <a href="console.html#talk">talk to us</a></li>
           <li class="plans-open">You choose Standard or Pro in the Console</li>
           <li>For Enterprise, <a href="console.html#talk">talk to us</a></li>
+          <li>The Help in the Console has guides with pictures. Support by email comes with Standard and Pro</li>
         </ul>
       </div>
     </div>
@@ -229,7 +230,7 @@
         <article class="feature">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></span>
           <h3>New Zealand and Australia only</h3>
-          <p>Sign-up is open for organisations in New Zealand and Australia. For a different country, <a href="console.html#early-access">ask for early access</a> and tell us your country.</p>
+          <p>Sign-up is open for organisations in New Zealand and Australia. For a different country, <a href="console.html#early-access">write to us</a> and tell us your country.</p>
         </article>
       </div>
       <div class="section-foot">
