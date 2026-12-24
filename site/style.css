@@ -216,6 +216,9 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 .clip button svg { width: 22px; height: 22px; fill: currentColor; }
 .clip button .to-pause, .clip button.playing .to-play { display: none; }
 .clip button.playing .to-pause { display: block; }
+/* A step of "Get started": its clip, and beside it the same in words. */
+.how { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: center; gap: 16px 28px; padding: 16px 18px; border-radius: var(--radius); background: var(--panel); box-shadow: var(--card-shadow); }
+.how-note { margin-top: 10px; font-size: 12px; color: var(--muted); }
 .hero-clip figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
 .hero-clip figcaption strong { color: var(--text); }
 .hero-clip figcaption .detail { min-height: 0; }
@@ -658,6 +661,7 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
   .board > .tv, .board > #uses { grid-column: 1 / -1; }
   .board > #uses .cards { grid-template-columns: 1fr 1fr; column-gap: 12px; }
   .band, .enquiry, .pass-on { grid-template-columns: 1fr; }
+  .how { grid-template-columns: minmax(0, 1fr); }
   .pass-on .button { justify-self: start; }
   .linux-install { grid-template-columns: 1fr; }
 }
@@ -743,6 +747,9 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
   .section-head h2 { font-size: 17px; }
 }
 @media (max-width: 480px) {
+  .clip button { right: 6px; top: 6px; width: 32px; height: 32px; } /* (reached over 44px) */
+  .clip button::after { content: ""; position: absolute; inset: -6px; }
+  .clip button svg { width: 17px; height: 17px; }
   .billing label { padding-inline: 6px; }
   .topbar { gap: 6px; }
   .plan-strip .ticks { grid-template-columns: 1fr; }

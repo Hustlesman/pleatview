@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get started with the PleatView Console</title>
+<meta name="description" content="Connect a screen, make what it shows, and show it: three short animations, with each step in words.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Get started with the PleatView Console">
+<meta property="og:description" content="Connect a screen, make what it shows, and show it: three short animations.">
+<meta property="og:image" content="https://pleatview.hustlesman.com/img/play/feature-graphic.png">
+<meta property="og:url" content="https://pleatview.hustlesman.com/get-started.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="rail.js" defer></script>
+<script src="clip.js" defer></script>
+</head>
+<body class="shell">
+<header class="topbar">
+  <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
+  <span class="crumb">Get started</span>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/#console">For business</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="technical.html#home-assistant">Home Assistant</a>
+    <a href="technical.html">Technical</a>
+    <a href="support.html">Support</a>
+    <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+    <a class="button primary small" href="/#start">Get PleatView</a>
+    <a class="button quiet small console-link" href="console.html">Console</a>
+  </nav>
+</header>
+<nav class="rail" aria-label="On this page">
+  <a href="#connect"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg><span>Connect</span></a>
+  <a href="#create"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg><span>Create</span></a>
+  <a href="#show"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 8l4-4 4 4M5 14v5h14v-5"/></svg><span>Show</span></a>
+  <a href="#stuck"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 17h.01"/></svg><span>Problems</span></a>
+  <a href="#next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span>Next</span></a>
+</nav>
+
+<main>
+  <!-- 1. The lead -->
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="kicker">Get started</span>
+      <h1>Your first screen, <em>in three steps</em>.</h1>
+      <p class="lead">Connect a screen, make what it shows, and show it. Each step has a short animation without sound, and the same steps in words.</p>
+    </div>
+    <div class="actions">
+      <a class="button primary" href="#connect">Start with step 1</a>
+      <a class="button quiet" href="switching.html#trial">How a trial starts</a>
+    </div>
+  </section>
+  <nav class="jump" aria-label="On this page">
+    <a href="#connect">Connect</a>
+    <a href="#create">Create</a>
+    <a href="#show">Show</a>
+    <a href="#stuck">If something stops you</a>
+    <a href="#next">What to do next</a>
+  </nav>
+  <ul class="plan-notes">
+    <li>You need an account on the Console. Your welcome email has its address.</li>
+    <li>You need the PleatView app, version 1.1.0 or later, on the screen. <a href="technical.html#install">Install the app</a></li>
+    <li>The screen needs the internet.</li>
+  </ul>
+
+  <!-- 2. Connect -->
+  <section class="section" id="connect">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Step 1</span>
+        <h2>Connect a screen</h2>
+        <p>The screen shows a code. You type the code in the Console.</p>
+      </div>
+      <div class="how">
+        <div class="clip">
+          <video src="img/how-connect.mp4" poster="img/how-connect.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="An animation. On a TV, PleatView opens and Connect to a controller is selected. A keyboard opens and closes again. Connect is selected with the address empty, and the TV shows a code. In the Console, the code is typed. The TV asks for permission, and OK is pressed. The TV is added."></video>
+          <button type="button" hidden aria-label="Play the animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="to-play" d="M8 5v14l11-7z"/><path class="to-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+        </div>
+        <div>
+          <ol class="todo">
+            <li>On the TV, open PleatView. Select <strong>Connect to a controller</strong>. Leave the address empty. If a keyboard opens, press <strong>Back</strong> on the remote to close it. Then select <strong>Connect</strong>. The TV shows a code.</li>
+            <li>In the Console, open <strong>Screens</strong> and select <strong>Add by code</strong>. Type the code and select <strong>Add</strong>.</li>
+            <li>The TV asks if your organisation can manage it. Press <strong>OK</strong> on the remote.</li>
+          </ol>
+          <p class="how-note">On a Raspberry Pi or a PC, run <code>pleatview-kiosk connect</code> to get the code. With PleatView Light, run <code>pleatview-light connect</code>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Create -->
+  <section class="section" id="create">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Step 2</span>
+        <h2>Make what it shows</h2>
+        <p>Start from one of 39 ready-made designs, and put your own content in it.</p>
+      </div>
+      <div class="how">
+        <div class="clip">
+          <video src="img/how-create.mp4" poster="img/how-create.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="An animation. In the Console, a ready-made design is selected from a gallery. A playlist is selected for its main area. The design is saved, and a screen shows it: a drink, its price and a countdown to happy hour."></video>
+          <button type="button" hidden aria-label="Play the animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="to-play" d="M8 5v14l11-7z"/><path class="to-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+        </div>
+        <div>
+          <ol class="todo">
+            <li>In the Console, open <strong>Content</strong>. Select <strong>Add</strong>, then <strong>A layout</strong>. Select a ready-made design. Its editor opens.</li>
+            <li>For each empty area, select what it shows: a playlist, a clock, the weather and more.</li>
+            <li>Select <strong>Save</strong>.</li>
+          </ol>
+          <p class="how-note">To use your own pictures and videos, add them first: in <strong>Content</strong>, select <strong>Upload</strong>. To show them one after the other, select <strong>Add</strong>, then <strong>A playlist</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Show -->
+  <section class="section" id="show">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Step 3</span>
+        <h2>Show it on your screens</h2>
+        <p>Send a picture from your phone, or give each screen its own page.</p>
+      </div>
+      <div class="how">
+        <div class="clip">
+          <video src="img/how-push.mp4" poster="img/how-push.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="An animation. On a phone, a picture is selected, four screens are ticked, and Show it is selected. The picture then shows on the four screens."></video>
+          <button type="button" hidden aria-label="Play the animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="to-play" d="M8 5v14l11-7z"/><path class="to-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+        </div>
+        <div>
+          <ol class="todo">
+            <li>On your phone, open the Console. Select your name, then <strong>Send to screens</strong>. Select a photo, a video or a document.</li>
+            <li>Tick the screens. Then select for how long they show it.</li>
+            <li>Select <strong>Show it</strong>. After that time, each screen goes back to its usual page.</li>
+          </ol>
+          <p class="how-note">To keep your design on a screen: open <strong>Screens</strong> and select the screen. Under <strong>Settings</strong>, select your design as its <strong>Home page</strong>. Then select <strong>Save</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. If something stops you -->
+  <section class="section" id="stuck">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Problems</span>
+        <h2>If something stops you</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>The TV does not show “Connect to a controller”</summary>
+          <p>The app is older than version 1.1.0. Update PleatView in the app store of your TV, or <a href="technical.html#install">install it from this site</a>. The version is at the bottom of the app's first page.</p>
+        </details>
+        <details>
+          <summary>The Console says that no screen shows this code</summary>
+          <p>A code is valid for ten minutes. Read the code on the screen again, because it can be a new one. If there is no code, select <strong>Connect to a controller</strong> on the screen again.</p>
+        </details>
+        <details>
+          <summary>The Console says “Waiting for OK on the screen”</summary>
+          <p>The screen asks if your organisation can manage it. Go to the screen and press OK. If nobody answers, the Console removes the screen, and you connect it again.</p>
+        </details>
+        <details>
+          <summary>The screen is added, but it still shows its first page</summary>
+          <p>This is correct. The screen waits until you choose what it shows. Do step 3.</p>
+        </details>
+        <details>
+          <summary>My video does not show immediately</summary>
+          <p>The Console first makes the video ready for each type of screen. A long video takes more time. The video is ready when its edge in <strong>Content</strong> is green.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Next -->
+  <section class="section" id="next">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Next</span>
+        <h2>What to do next</h2>
+        <p>The Help in the Console has a guide for each of these tasks, and more than 100 guides in total.</p>
+      </div>
+      <div class="cards plain">
+        <article class="feature"><h3>Show things at set times</h3><p>Use a schedule: the breakfast menu until eleven, and the lunch menu after that.</p></article>
+        <article class="feature"><h3>Control many screens at once</h3><p>Put your screens in groups and sites. Then change all of them together.</p></article>
+        <article class="feature"><h3>Invite your team</h3><p>Add people, and choose what each person can do.</p></article>
+      </div>
+      <div class="section-foot">
+        <a class="detail" href="technical.html#ideas">Ideas for your screens</a>
+        <a class="detail" href="/#pricing">Plans, and which plans have support by email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p class="made">PleatView is made by Hustlesman.</p>
+      <p>PleatView with Home Assistant is free and open source under the MIT License.</p>
+      <p>Latest release <span data-release="version">v1.0.18</span>, <time data-release="date" datetime="2026-11-12">12 November 2026</time>.</p>
+      <p class="legal">Google Play and the Google Play logo are trademarks of Google LLC. Amazon, Amazon Appstore and their logos are trademarks of Amazon.com, Inc. or its affiliates.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/#pricing">Pricing</a>
+      <a href="console.html">For business</a>
+      <a href="technical.html">Technical</a>
+      <a href="security.html">Security</a>
+      <a href="get-started.html">Get started</a>
+      <a href="switching.html">Switching</a>
+      <a href="technical.html#compare">Compare</a>
+      <a href="technical.html#install">Install</a>
+      <a href="technical.html#ideas">Ideas</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://github.com/Hustlesman/pleatview/blob/main/ROADMAP.md">Roadmap</a>
+      <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+      <a href="https://donate.stripe.com/cNifZg4Wudug46O4X38Ra00">Donate</a>
+    </nav>
+    <p class="fine">© 2026 Hustlesman. PleatView is not affiliated with Home Assistant, Nabu Casa, Google, Amazon, Raspberry Pi, Canonical, LG or Samsung. Their names and logos are trademarks of their owners, shown only to say what PleatView runs on. Linux® is the registered trademark of Linus Torvalds. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. The videos in the screenshots are Blender Foundation open movies: <a href="https://caminandes.com">Caminandes: Gran Dillama</a> (© 2013), Big Buck Bunny (© 2008) and Sintel (© 2010), CC BY 3.0, and Spring (© 2019), CC BY 4.0.</p>
+  </div>
+</footer>
+</body>
+</html>
