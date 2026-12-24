@@ -475,7 +475,7 @@ privately as described in [SECURITY.md](SECURITY.md).
 
 PleatView is free and open source, and every feature stays free for everyone. If it's
 useful to you, you can [chip in](https://donate.stripe.com/cNifZg4Wudug46O4X38Ra00) towards test devices and app-store fees.
-Bug reports and ideas help just as much. The app leads here from a QR code under
+Bug reports and ideas help just as much. The app has the same link as a QR code under
 *Support PleatView* in its menu.
 
 - **Donations are voluntary gifts.** They don't buy features, priority support or anything else.
