@@ -7,11 +7,11 @@
 (function () {
   "use strict";
   var TABLE = {
-    usd: { sign: "US$", name: "US dollars", standard: ["5.50", "6.50"], pro: ["9", "11"], enterprise: ["12", "14.50"] },
-    nzd: { sign: "NZ$", name: "New Zealand dollars", standard: ["9", "11"], pro: ["15", "18"], enterprise: ["20", "24"] },
-    aud: { sign: "A$", name: "Australian dollars", standard: ["8", "9.50"], pro: ["13", "15.50"], enterprise: ["17", "20.50"] },
-    gbp: { sign: "£", name: "pounds", standard: ["4", "5"], pro: ["7", "8.50"], enterprise: ["9", "11"] },
-    eur: { sign: "€", name: "euros", standard: ["5", "6"], pro: ["8", "9.50"], enterprise: ["11", "13"] }
+    usd: { sign: "US$", name: "US dollars", standard: ["5.50", "6.50"], pro: ["9", "11"] },
+    nzd: { sign: "NZ$", name: "New Zealand dollars", standard: ["9", "11"], pro: ["15", "18"] },
+    aud: { sign: "A$", name: "Australian dollars", standard: ["8", "9.50"], pro: ["13", "15.50"] },
+    gbp: { sign: "£", name: "pounds", standard: ["4", "5"], pro: ["7", "8.50"] },
+    eur: { sign: "€", name: "euros", standard: ["5", "6"], pro: ["8", "9.50"] }
   };
 
   function local() {

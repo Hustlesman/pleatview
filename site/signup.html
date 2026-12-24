@@ -1,0 +1,272 @@
+<!doctype html>
+<!-- The switch for sign-up: data-signup="closed" shows the "not open yet" state, and the page sends nothing.
+     data-signup="open" shows the form. Any other value, or no value, is closed.
+     The switch for paid plans, here and on index.html and console.html: data-plans="open" shows plans to choose.
+     Any other value, or no value, says that nobody can buy a plan yet. -->
+<html lang="en" data-signup="closed" data-plans="closed">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Scripts, styles and connections from this site only, and the form's checking service. Inline is allowed only for
+     what Cloudflare adds to each page it delivers (its bot check's script, a hidden link): it changes every time. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://forms.hustlesman.com; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Sign-up for the PleatView Console</title>
+<meta name="description" content="The sign-up page of the PleatView Console, for organisations in New Zealand and Australia.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Sign-up for the PleatView Console">
+<meta property="og:description" content="The sign-up page of the PleatView Console, for organisations in New Zealand and Australia.">
+<meta property="og:image" content="https://pleatview.hustlesman.com/img/play/feature-graphic.png">
+<meta property="og:url" content="https://pleatview.hustlesman.com/signup.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="signup.js" defer></script>
+</head>
+<body class="shell">
+<header class="topbar">
+  <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
+  <span class="crumb">Sign-up</span>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/#console">For business</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="technical.html#home-assistant">Home Assistant</a>
+    <a href="technical.html">Technical</a>
+    <a href="support.html">Support</a>
+    <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+    <a class="button primary small" href="/#start">Get PleatView</a>
+    <a class="button quiet small console-link" href="console.html">Console</a>
+  </nav>
+</header>
+<nav class="rail" aria-label="Pages">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg><span>Home</span></a>
+  <a href="console.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg><span>Console</span></a>
+  <a href="technical.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/><circle cx="18" cy="12" r="2"/></svg><span>Technical</span></a>
+  <a href="support.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 17h.01"/></svg><span>Support</span></a>
+  <a href="privacy.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg><span>Privacy</span></a>
+  <a href="terms.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span>Terms</span></a>
+  <a class="end" href="https://github.com/Hustlesman/pleatview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>GitHub</span></a>
+</nav>
+<main>
+  <!-- 1. The lead: one sentence for each state -->
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="kicker">Sign-up <em class="tag when-closed">Not open yet</em></span>
+      <h1><span class="when-closed">Sign-up is <em>not open yet</em>.</span><span class="when-open">Start a <em>30-day trial</em>.</span></h1>
+      <p class="lead when-closed">You cannot start a trial on this page yet. Ask for early access. We send you an email when the Console opens.</p>
+      <p class="lead when-open">Each new organisation gets 30 days of Pro on a maximum of 5 screens. Your bank checks a card. We charge nothing during the trial.</p>
+    </div>
+    <div class="actions">
+      <a class="button primary when-closed" href="console.html#early-access">Ask for early access</a>
+      <a class="button quiet" href="/#pricing">See the plans</a>
+    </div>
+  </section>
+
+  <!-- 2. Closed: the lead has the way to early access. Here, more to read. The page sends nothing in this state. -->
+  <section class="section when-closed" id="closed">
+    <div class="wrap">
+      <div class="section-foot">
+        <a class="detail" href="security.html">Security in plain words</a>
+        <a class="detail" href="switching.html">Move from a different product</a>
+        <a class="detail" href="console.html#talk">Ask us a question</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Open: the form, with the steps beside it -->
+  <section class="section when-open" id="form">
+    <div class="wrap">
+      <div class="enquiry signup" data-state="idle" data-country="nz">
+        <div>
+          <div class="section-head">
+            <span class="kicker">Sign up</span>
+            <h2>Tell us who you are</h2>
+            <p>One short form. Then four steps.</p>
+          </div>
+          <div class="next">
+            <strong>The steps</strong>
+            <ol class="todo">
+              <li><strong>Send this form.</strong> We send an email with a link to your address.</li>
+              <li><strong>Open the link.</strong> Make your account with a password and a passkey.</li>
+              <li><strong>Let your bank check your card.</strong> First you accept the terms. Then Stripe shows the card page. We charge nothing.</li>
+              <li><strong>Add your first screen.</strong> Install PleatView on a screen and select <strong>Connect to a controller</strong>. Then type the code from the screen into the Console.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <form id="signup-form" data-gate="https://forms.hustlesman.com">
+            <div class="fields">
+              <div class="field full">
+                <label for="f-name">Your name</label>
+                <input id="f-name" name="name" type="text" required maxlength="100" autocomplete="name">
+              </div>
+              <div class="field full">
+                <label for="f-email">Work email</label>
+                <input id="f-email" name="email" type="email" required maxlength="200" autocomplete="email" inputmode="email" aria-describedby="f-email-help">
+                <span class="help" id="f-email-help">We send the link to this address. This address becomes your sign-in.</span>
+              </div>
+              <div class="field full">
+                <label for="f-org">Organisation</label>
+                <input id="f-org" name="organisation" type="text" required maxlength="100" autocomplete="organization" aria-describedby="f-org-help">
+                <span class="help" id="f-org-help">Your business, school or clinic. You can change the name in a subsequent step.</span>
+              </div>
+              <div class="field full">
+                <label for="f-country">Country</label>
+                <select id="f-country" name="country" required aria-describedby="f-country-help">
+                  <option value="NZ">New Zealand</option>
+                  <option value="AU">Australia</option>
+                  <option value="other">A different country</option>
+                </select>
+                <span class="help" id="f-country-help"><span class="for-nz">Your prices and invoices are in New Zealand dollars. The prices exclude GST.</span><span class="for-au">Your prices and invoices are in Australian dollars. For a paid plan, you must have an ABN and be registered for GST.</span><span class="for-other">Sign-up is open for organisations in New Zealand and Australia only.</span></span>
+              </div>
+            </div>
+
+            <div class="soon-strip for-other">
+              <p><strong>We do not send this form for a different country.</strong> Ask for early access, and tell us your country in the message.</p>
+              <a class="button primary small" href="console.html#early-access">Ask for early access</a>
+            </div>
+
+            <div class="trap" aria-hidden="true">
+              <label for="f-website">Website</label>
+              <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <noscript><p class="form-error">This form needs JavaScript. It sends only to our own server.</p></noscript>
+
+            <!-- One sentence for each answer of the checking service. For "field", the script puts the service's own words. -->
+            <p class="form-error" role="alert" hidden>
+              <span data-code="field" hidden></span>
+              <span data-code="country" hidden>Sign-up is open for organisations in New Zealand and Australia only. For a different country, <a href="console.html#early-access">ask for early access</a>.</span>
+              <span data-code="wait" hidden>Your network sent this form too many times. Your text is still here. Try again later.</span>
+              <span data-code="busy" hidden>We cannot accept more sign-ups today. Try again tomorrow, or <a href="console.html#talk">talk to us</a>.</span>
+              <span data-code="closed" hidden>Sign-up is closed at this time. <a href="console.html#early-access">Ask for early access</a>, and we tell you when it opens.</span>
+              <span data-code="later" hidden>An error occurred. Your text is still here. Try again later.</span>
+            </p>
+
+            <div class="send">
+              <button class="button primary" type="submit">
+                <span class="label-idle">Send me the link</span>
+                <span class="label-sending">Sending…</span>
+              </button>
+              <p class="privacy-note">We use your data to make your account. <a href="privacy.html#sign-up">How we handle sign-ups</a>.</p>
+            </div>
+          </form>
+
+          <div class="sent" role="status" tabindex="-1" hidden>
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <h3>Look at your email</h3>
+            <p>If <strong class="sent-to"></strong> can start a trial, an email with a link is on its way. The email comes from Hustlesman, the maker of PleatView. It tells you how long the link is valid.</p>
+            <p>Is there no email? Look in your junk folder. Then wait 10 minutes and <button type="button" class="link again">send the form again</button>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Open: the trial -->
+  <section class="section when-open" id="trial">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">The trial</span>
+        <h2>30 days of Pro, then <span class="plans-closed">Free</span><span class="plans-open">your choice</span></h2>
+        <p>A trial is for one new organisation. It starts when the card check is complete.</p>
+      </div>
+      <div class="band first">
+        <div>
+          <h3>What you get</h3>
+          <p>The plans and their prices are on the home page.</p>
+          <p><a class="detail" href="/#pricing">See the plans</a></p>
+        </div>
+        <ul class="ticks">
+          <li>30 days of Pro</li>
+          <li>A maximum of 5 screens during the trial</li>
+          <li>No charge during the trial</li>
+          <li>After the trial: Free on 2 screens<span class="plans-open">, unless you choose a plan</span></li>
+          <li class="plans-closed">You cannot buy Standard or Pro yet. To keep Pro after the trial, <a href="console.html#talk">talk to us</a></li>
+          <li class="plans-open">You choose Standard or Pro in the Console</li>
+          <li>For Enterprise, <a href="console.html#talk">talk to us</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Open: the card check and the countries -->
+  <section class="section when-open" id="card">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">The card check</span>
+        <h2>Why we ask for a card, and which cards we accept</h2>
+        <p>The Console manages screens in public places. Thus a real person must be responsible for each organisation.</p>
+      </div>
+      <div class="cards two stack">
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
+          <h3>Your bank checks the card with you</h3>
+          <p>Your bank asks you to confirm that the card is yours. That check tells us that a real person started the organisation.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg></span>
+          <h3>Stripe has the card, not us</h3>
+          <p>You type the card on a page that Stripe operates. The card number does not come to us.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6.5 15h4"/></svg></span>
+          <h3>Which cards</h3>
+          <p>Use a credit card or a debit card from the country of your organisation. The billing address must be in the same country. Type the card number. We do not accept prepaid cards or cards from a digital wallet.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg></span>
+          <h3>One trial for each card</h3>
+          <p>Each card can start one trial. For a second organisation of the same business, <a href="console.html#talk">talk to us</a>.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5V4h7.5L21 14.5 14.5 21z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg></span>
+          <h3>When we charge the card</h3>
+          <p>We charge the card only if you choose a paid plan. <span class="plans-closed">You cannot choose one yet. </span>You can change or remove the card in the Console.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></span>
+          <h3>New Zealand and Australia only</h3>
+          <p>Sign-up is open for organisations in New Zealand and Australia. For a different country, <a href="console.html#early-access">ask for early access</a> and tell us your country.</p>
+        </article>
+      </div>
+      <div class="section-foot">
+        <a class="detail" href="security.html">Security in plain words</a>
+        <a class="detail" href="switching.html">Move from a different product</a>
+        <a class="detail" href="privacy.html#sign-up">How we handle sign-ups</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p class="made">PleatView is made by Hustlesman.</p>
+      <p>PleatView with Home Assistant is free and open source under the MIT License.</p>
+      <p>Latest release <span data-release="version">v1.0.18</span>, <time data-release="date" datetime="2026-11-12">12 November 2026</time>.</p>
+      <p class="legal">Google Play and the Google Play logo are trademarks of Google LLC. Amazon, Amazon Appstore and their logos are trademarks of Amazon.com, Inc. or its affiliates.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/#pricing">Pricing</a>
+      <a href="console.html">For business</a>
+      <a href="technical.html">Technical</a>
+      <a href="security.html">Security</a>
+      <a href="switching.html">Switching</a>
+      <a href="technical.html#compare">Compare</a>
+      <a href="technical.html#install">Install</a>
+      <a href="technical.html#ideas">Ideas</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://github.com/Hustlesman/pleatview/blob/main/ROADMAP.md">Roadmap</a>
+      <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+      <a href="https://donate.stripe.com/cNifZg4Wudug46O4X38Ra00">Donate</a>
+    </nav>
+    <p class="fine">© 2026 Hustlesman. PleatView is not affiliated with Home Assistant, Nabu Casa, Google, Amazon, Raspberry Pi, Canonical, LG or Samsung. Their names and logos are trademarks of their owners, shown only to say what PleatView runs on. Linux® is the registered trademark of Linus Torvalds. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. The videos in the screenshots are Blender Foundation open movies: <a href="https://caminandes.com">Caminandes: Gran Dillama</a> (© 2013), Big Buck Bunny (© 2008) and Sintel (© 2010), CC BY 3.0, and Spring (© 2019), CC BY 4.0.</p>
+  </div>
+</footer>
+</body>
+</html>

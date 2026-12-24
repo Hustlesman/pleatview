@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="en" data-console="soon">
+<html lang="en" data-console="soon" data-plans="closed">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PleatView: always-on screens, controlled from one place</title>
-<meta name="description" content="PleatView turns TVs, tablets, Raspberry Pis and computers into always-on screens you control from one place. Free and open source with Home Assistant. A console for businesses is coming soon.">
+<title>PleatView: every screen, always on, from one place</title>
+<meta name="description" content="PleatView turns TVs, tablets and small computers into screens that show your content all day. You manage every screen at every site from a browser. Free and open source with Home Assistant. A console for businesses is coming soon.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="PleatView: always-on screens, controlled from one place">
+<meta property="og:title" content="PleatView: every screen, always on, from one place">
 <meta property="og:description" content="Always-on screens for businesses, schools, clinics and homes. Free and open source with Home Assistant, with a console for organisations coming soon.">
 <meta property="og:image" content="https://pleatview.hustlesman.com/img/play/feature-graphic.png">
 <meta property="og:url" content="https://pleatview.hustlesman.com/">
@@ -22,17 +22,13 @@
 <script src="prices.js" defer></script>
 <script src="rail.js" defer></script>
 </head>
-<body class="shell">
+<body class="shell home">
 <svg class="sprite" aria-hidden="true" focusable="false">
   <symbol id="i-googletv" viewBox="0 0 24 24"><path d="M3.11 3.245A3.117 3.117 0 0 0 0 6.355V13.7a1.87 1.87 0 0 0 1.878 1.878h2.588V5.124c0-.73.313-1.399.814-1.879zm3.944 0a1.87 1.87 0 0 0-1.879 1.879V7.71h16.947v.021c.73 0 1.398.313 1.878.814v-2.19a3.117 3.117 0 0 0-3.11-3.11zm12.48 5.176v10.455c0 .73-.313 1.399-.814 1.879h2.17a3.117 3.117 0 0 0 3.11-3.11V10.3a1.87 1.87 0 0 0-1.878-1.878zM0 15.475v2.17a3.117 3.117 0 0 0 3.11 3.11h13.836a1.87 1.87 0 0 0 1.878-1.879V16.29H1.878c-.73 0-1.398-.314-1.878-.814"/></symbol>
   <symbol id="i-android" viewBox="0 0 24 24"><path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/></symbol>
   <symbol id="i-linux" viewBox="0 0 24 24"><path d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139zm.529 3.405h.013c.213 0 .396.062.584.198.19.135.33.332.438.533.105.259.158.459.166.724 0-.02.006-.04.006-.06v.105a.086.086 0 01-.004-.021l-.004-.024a1.807 1.807 0 01-.15.706.953.953 0 01-.213.335.71.71 0 00-.088-.042c-.104-.045-.198-.064-.284-.133a1.312 1.312 0 00-.22-.066c.05-.06.146-.133.183-.198.053-.128.082-.264.088-.402v-.02a1.21 1.21 0 00-.061-.4c-.045-.134-.101-.2-.183-.333-.084-.066-.167-.132-.267-.132h-.016c-.093 0-.176.03-.262.132a.8.8 0 00-.205.334 1.18 1.18 0 00-.09.4v.019c.002.089.008.179.02.267-.193-.067-.438-.135-.607-.202a1.635 1.635 0 01-.018-.2v-.02a1.772 1.772 0 01.15-.768c.082-.22.232-.406.43-.533a.985.985 0 01.594-.2zm-2.962.059h.036c.142 0 .27.048.399.135.146.129.264.288.344.465.09.199.14.4.153.667v.004c.007.134.006.2-.002.266v.08c-.03.007-.056.018-.083.024-.152.055-.274.135-.393.2.012-.09.013-.18.003-.267v-.015c-.012-.133-.04-.2-.082-.333a.613.613 0 00-.166-.267.248.248 0 00-.183-.064h-.021c-.071.006-.13.04-.186.132a.552.552 0 00-.12.27.944.944 0 00-.023.33v.015c.012.135.037.2.08.334.046.134.098.2.166.268.01.009.02.018.034.024-.07.057-.117.07-.176.136a.304.304 0 01-.131.068 2.62 2.62 0 01-.275-.402 1.772 1.772 0 01-.155-.667 1.759 1.759 0 01.08-.668 1.43 1.43 0 01.283-.535c.128-.133.26-.2.418-.2zm1.37 1.706c.332 0 .733.065 1.216.399.293.2.523.269 1.052.468h.003c.255.136.405.266.478.399v-.131a.571.571 0 01.016.47c-.123.31-.516.643-1.063.842v.002c-.268.135-.501.333-.775.465-.276.135-.588.292-1.012.267a1.139 1.139 0 01-.448-.067 3.566 3.566 0 01-.322-.198c-.195-.135-.363-.332-.612-.465v-.005h-.005c-.4-.246-.616-.512-.686-.71-.07-.268-.005-.47.193-.6.224-.135.38-.271.483-.336.104-.074.143-.102.176-.131h.002v-.003c.169-.202.436-.47.839-.601.139-.036.294-.065.466-.065zm2.8 2.142c.358 1.417 1.196 3.475 1.735 4.473.286.534.855 1.659 1.102 3.024.156-.005.33.018.513.064.646-1.671-.546-3.467-1.089-3.966-.22-.2-.232-.335-.123-.335.59.534 1.365 1.572 1.646 2.757.13.535.16 1.104.021 1.67.067.028.135.06.205.067 1.032.534 1.413.938 1.23 1.537v-.043c-.06-.003-.12 0-.18 0h-.016c.151-.467-.182-.825-1.065-1.224-.915-.4-1.646-.336-1.77.465-.008.043-.013.066-.018.135-.068.023-.139.053-.209.064-.43.268-.662.669-.793 1.187-.13.533-.17 1.156-.205 1.869v.003c-.02.334-.17.838-.319 1.35-1.5 1.072-3.58 1.538-5.348.334a2.645 2.645 0 00-.402-.533 1.45 1.45 0 00-.275-.333c.182 0 .338-.03.465-.067a.615.615 0 00.314-.334c.108-.267 0-.697-.345-1.163-.345-.467-.931-.995-1.788-1.521-.63-.4-.986-.87-1.15-1.396-.165-.534-.143-1.085-.015-1.645.245-1.07.873-2.11 1.274-2.763.107-.065.037.135-.408.974-.396.751-1.14 2.497-.122 3.854a8.123 8.123 0 01.647-2.876c.564-1.278 1.743-3.504 1.836-5.268.048.036.217.135.289.202.218.133.38.333.59.465.21.201.477.335.876.335.039.003.075.006.11.006.412 0 .73-.134.997-.268.29-.134.52-.334.74-.4h.005c.467-.135.835-.402 1.044-.7zm2.185 8.958c.037.6.343 1.245.882 1.377.588.134 1.434-.333 1.791-.765l.211-.01c.315-.007.577.01.847.268l.003.003c.208.199.305.53.391.876.085.4.154.78.409 1.066.486.527.645.906.636 1.14l.003-.007v.018l-.003-.012c-.015.262-.185.396-.498.595-.63.401-1.746.712-2.457 1.57-.618.737-1.37 1.14-2.036 1.191-.664.053-1.237-.2-1.574-.898l-.005-.003c-.21-.4-.12-1.025.056-1.69.176-.668.428-1.344.463-1.897.037-.714.076-1.335.195-1.814.12-.465.308-.797.641-.984l.045-.022zm-10.814.049h.01c.053 0 .105.005.157.014.376.055.706.333 1.023.752l.91 1.664.003.003c.243.533.754 1.064 1.189 1.637.434.598.77 1.131.729 1.57v.006c-.057.744-.48 1.148-1.125 1.294-.645.135-1.52.002-2.395-.464-.968-.536-2.118-.469-2.857-.602-.369-.066-.61-.2-.723-.4-.11-.2-.113-.602.123-1.23v-.004l.002-.003c.117-.334.03-.752-.027-1.118-.055-.401-.083-.71.043-.94.16-.334.396-.4.69-.533.294-.135.64-.202.915-.47h.002v-.002c.256-.268.445-.601.668-.838.19-.201.38-.336.663-.336zm7.159-9.074c-.435.201-.945.535-1.488.535-.542 0-.97-.267-1.28-.466-.154-.134-.28-.268-.373-.335-.164-.134-.144-.333-.074-.333.109.016.129.134.199.2.096.066.215.2.36.333.292.2.68.467 1.167.467.485 0 1.053-.267 1.398-.466.195-.135.445-.334.648-.467.156-.136.149-.267.279-.267.128.016.034.134-.147.332a8.097 8.097 0 01-.69.468zm-1.082-1.583V5.64c-.006-.02.013-.042.029-.05.074-.043.18-.027.26.004.063 0 .16.067.15.135-.006.049-.085.066-.135.066-.055 0-.092-.043-.141-.068-.052-.018-.146-.008-.163-.065zm-.551 0c-.02.058-.113.049-.166.066-.047.025-.086.068-.14.068-.05 0-.13-.02-.136-.068-.01-.066.088-.133.15-.133.08-.031.184-.047.259-.005.019.009.036.03.03.05v.02h.003z"/></symbol>
-  <symbol id="i-ubuntu" viewBox="0 0 24 24"><path d="M17.61.455a3.41 3.41 0 0 0-3.41 3.41 3.41 3.41 0 0 0 3.41 3.41 3.41 3.41 0 0 0 3.41-3.41 3.41 3.41 0 0 0-3.41-3.41zM12.92.8C8.923.777 5.137 2.941 3.148 6.451a4.5 4.5 0 0 1 .26-.007 4.92 4.92 0 0 1 2.585.737A8.316 8.316 0 0 1 12.688 3.6 4.944 4.944 0 0 1 13.723.834 11.008 11.008 0 0 0 12.92.8zm9.226 4.994a4.915 4.915 0 0 1-1.918 2.246 8.36 8.36 0 0 1-.273 8.303 4.89 4.89 0 0 1 1.632 2.54 11.156 11.156 0 0 0 .559-13.089zM3.41 7.932A3.41 3.41 0 0 0 0 11.342a3.41 3.41 0 0 0 3.41 3.409 3.41 3.41 0 0 0 3.41-3.41 3.41 3.41 0 0 0-3.41-3.41zm2.027 7.866a4.908 4.908 0 0 1-2.915.358 11.1 11.1 0 0 0 7.991 6.698 11.234 11.234 0 0 0 2.422.249 4.879 4.879 0 0 1-.999-2.85 8.484 8.484 0 0 1-.836-.136 8.304 8.304 0 0 1-5.663-4.32zm11.405.928a3.41 3.41 0 0 0-3.41 3.41 3.41 3.41 0 0 0 3.41 3.41 3.41 3.41 0 0 0 3.41-3.41 3.41 3.41 0 0 0-3.41-3.41z"/></symbol>
   <symbol id="i-raspberrypi" viewBox="0 0 24 24"><path d="m19.8955 10.8961-.1726-.3028c.0068-2.1746-1.0022-3.061-2.1788-3.7348.356-.0938.7237-.1711.8245-.6182.6118-.1566.7397-.4398.8011-.7398.16-.1066.6955-.4061.6394-.9211.2998-.2069.4669-.4725.3819-.8487.3222-.3515.407-.6419.2702-.9096.3868-.4805.2152-.7295.05-.9817.2897-.5254.0341-1.0887-.7758-.9944-.3221-.4733-1.0244-.3659-1.133-.3637-.1215-.1519-.2819-.2821-.7755-.219-.3197-.2851-.6771-.2364-1.0458-.0964-.4378-.3403-.7275-.0675-1.0584.0356-.53-.1706-.6513.0631-.9117.1583-.5781-.1203-.7538.1416-1.0309.4182l-.3224-.0063c-.8719.5061-1.305 1.5366-1.4585 2.0664-.1536-.5299-.5858-1.5604-1.4575-2.0664l-.3223.0063C9.942.5014 9.7663.2394 9.1883.3597 8.9279.2646 8.807.0309 8.2766.2015c-.2172-.0677-.417-.2084-.6522-.2012l.0004.0002C7.5017.0041 7.369.049 7.2185.166c-.3688-.1401-.7262-.1887-1.0459.0964-.4936-.0631-.654.0671-.7756.219C5.2887.4791 4.5862.3717 4.264.845c-.8096-.0943-1.0655.4691-.7756.9944-.1653.2521-.3366.5013.05.9819-.1367.2677-.0519.5581.2703.9096-.085.3763.0822.6418.3819.8487-.0561.515.4795.8144.6394.9211.0614.3001.1894.5832.8011.7398.1008.4472.4685.5244.8245.6183-1.1766.6737-2.1856 1.56-2.1788 3.7348l-.1724.3028c-1.3491.8082-2.5629 3.4056-.6648 5.5167.124.6609.3319 1.1355.5171 1.6609.2769 2.117 2.0841 3.1082 2.5608 3.2255.6984.524 1.4423 1.0212 2.449 1.3696.949.964 1.977 1.3314 3.0107 1.3308.0152 0 .0306.0002.0457 0 1.0337.0006 2.0618-.3668 3.0107-1.3308 1.0067-.3483 1.7506-.8456 2.4491-1.3696.4766-.1173 2.2838-1.1085 2.5607-3.2255.1851-.5253.3931-1 .517-1.6609 1.8981-2.1113.6843-4.7089-.6649-5.517zm-1.0386-.3715c-.0704.8759-4.6354-3.0504-3.8472-3.1808 2.1391-.3558 3.9191.896 3.8472 3.1808zm-2.0155 4.3649c-1.1481.7409-2.8025.2626-3.6953-1.0681-.8928-1.3306-.6858-3.0101.4623-3.7509 1.1481-.7409 2.8025-.2627 3.6953 1.068.8927 1.3307.6858 3.0101-.4623 3.751zM13.6591 1.3721c.0396.1967.0843.321.1354.3577.2537-.272.4611-.5506.7878-.8123.0011.1537-.0776.3205.1169.4425.1752-.2356.4119-.4459.7263-.6244-.1514.2611-.026.3404.0554.4486.24-.2059.4681-.4144.9109-.5759-.121.1474-.2902.2914-.1108.4607.2473-.1544.496-.3086 1.0833-.4183-.1323.1475-.4059.295-.2401.4426.3104-.1186.6539-.2047 1.034-.2546-.182.1496-.3337.2963-.1846.4122.3323-.1022.7899-.2398 1.2372-.1212l-.2832.2849c-.0314.0382.6623.0297 1.1202.0364-.167.2321-.3375.4562-.437.8548.0454.0459.2723.0204.4862 0-.2194.4618-.6004.5783-.6893.776.134.1015.32.075.5232.006-.158.3254-.4892.5484-.7509.8123.0662.047.1818.075.4555.0425-.2418.257-.5339.492-.8802.7032.0614.0708.2722.0681.4678.0727-.3136.3069-.7173.466-1.0955.6668.1885.1288.3234.0988.4678.097-.2676.2198-.7225.3342-1.1448.4668.0803.1249.1607.1589.3324.194-.447.2473-1.0873.1343-1.2679.2607.0435.1243.1665.2053.3139.2728-.7197.0418-2.6879-.0262-3.0652-1.5156.7367-.8094 2.0813-1.7593 4.394-2.934-1.7994.6022-3.4229 1.405-4.7817 2.5096-1.5978-.7436-.4965-2.6197.283-3.3645zm-1.6126 5.3718c1.1329-.0123 2.5356.8325 2.53 1.6286-.005.7027-.9851 1.2715-2.5213 1.2607-1.5043-.0177-2.5172-.7148-2.5137-1.3957.003-.5603 1.2282-1.5263 2.505-1.4936zm-5.7646-.6006c.1717-.0351.252-.0692.3323-.194-.4223-.1327-.8772-.247-1.1448-.4668.1444.0018.2792.0318.4678-.097-.3783-.2008-.782-.3599-1.0956-.6668.1955-.0048.4064-.002.4677-.0728-.3462-.2113-.6383-.4463-.8801-.7033.2738.0325.3893.0045.4555-.0425-.2617-.264-.593-.487-.7509-.8123.2032.069.3892.0954.5232-.006-.089-.1977-.47-.3142-.6894-.776.214.0204.4409.0459.4863 0-.0994-.3985-.2698-.6226-.4369-.8547.4579-.0067 1.1516.0018 1.1202-.0364l-.2831-.2849c.4472-.1186.9049.019 1.2371.1213.1492-.1159-.0026-.2626-.1847-.4123.3801.05.7236.1361 1.034.2547.1659-.1476-.1076-.2951-.24-.4426.5872.1097.8361.2639 1.0833.4183.1794-.1694.0103-.3133-.1108-.4607.4428.1615.6709.37.911.5759.0814-.1082.2068-.1875.0554-.4486.3143.1785.5511.3888.7263.6244.1945-.122.1159-.2888.1169-.4426.3267.2618.534.5404.7879.8124.0511-.0366.0959-.161.1354-.3577.7794.7448 1.8807 2.6208.2831 3.3646-1.3589-1.1039-2.9817-1.9064-4.78-2.5086 2.3115 1.174 3.6556 2.1239 4.392 2.9328-.3773 1.4895-2.3455 1.5575-3.0651 1.5157.1473-.0676.2703-.1485.3139-.2728-.1806-.1264-.8209-.0134-1.2679-.2607zm2.8175 1.1334c.7881.1304-3.7769 4.0567-3.8472 3.1809-.0719-2.2846 1.7079-3.5367 3.8472-3.1809zm-4.847 8.7567c-1.1094-.8789-1.4668-3.4529.5901-4.6097 1.2394-.3273.4184 5.051-.5901 4.6097zm4.2656 4.5989c-.6257.3719-2.1452.2187-3.2252-1.3095-.7283-1.2823-.6345-2.5872-.123-2.9705.7648-.4589 1.9464.1609 2.8559 1.2003.7923.9405 1.1536 2.5927.4923 3.0797zm-1.2415-5.6086c-1.1481-.7409-1.3551-2.4203-.4623-3.7511.8928-1.3307 2.5472-1.8089 3.6952-1.068 1.1481.7409 1.3551 2.4203.4623 3.7509-.8926 1.3308-2.5471 1.809-3.6952 1.0682zm4.7948 8.2279c-1.3763.0584-2.7258-1.1105-2.7081-1.5157-.0206-.594 1.6758-1.0578 2.782-1.0306 1.1131-.0479 2.6068.3531 2.6097.8851.0184.5166-1.3547 1.6838-2.6836 1.6612zm2.7584-5.8578c.0081 1.3899-1.226 2.5225-2.7562 2.5299-1.5302.0073-2.7773-1.1135-2.7854-2.5033v-.0265c-.008-1.3899 1.2259-2.5226 2.7562-2.5299 1.5302-.0073 2.7773 1.1134 2.7853 2.5033a.7794.7794 0 0 1 .0001.0265zm3.855 2.0029c-1.186 1.6208-2.7916 1.684-3.3896 1.2325-.6255-.5811-.148-2.3854.7094-3.3747v-.0003c.9812-1.0912 2.0302-1.8037 2.7609-1.2469.4919.4828.7805 2.3008-.0807 3.3894zm1.0724-3.4301c-1.0086.4413-1.8298-4.9372-.5901-4.61 2.0568 1.1569 1.6994 3.731.5901 4.61zm-.0256-8.3279h.2985v-.5304h.2986c.1502 0 .2053.0624.2262.2052.0152.1088.0113.2395.0477.3253h.2984c-.0533-.0763-.0515-.2358-.0571-.3213-.0097-.1373-.0513-.2796-.1977-.3176v-.0037c.1502-.061.2149-.1807.2149-.341 0-.2048-.1539-.3738-.3974-.3738h-.732v1.3573zm.2985-1.1255h.3269c.1333 0 .2054.0573.2054.188 0 .1369-.0721.1942-.2054.1942H20.03v-.3822zm-1.0337.4633c0 .7009.5682 1.2694 1.2695 1.2694s1.2695-.5684 1.2695-1.2694c0-.7013-.5683-1.2697-1.2695-1.2697-.7013 0-1.2695.5684-1.2695 1.2697zm2.3275 0c0 .5845-.4737 1.058-1.058 1.058s-1.058-.4735-1.058-1.058c0-.5849.4737-1.058 1.058-1.058s1.058.4731 1.058 1.058z"/></symbol>
-  <symbol id="i-homeassistant" viewBox="0 0 24 24"><path d="M22.939 10.627 13.061.749a1.505 1.505 0 0 0-2.121 0l-9.879 9.878C.478 11.21 0 12.363 0 13.187v9c0 .826.675 1.5 1.5 1.5h9.227l-4.063-4.062a2.034 2.034 0 0 1-.664.113c-1.13 0-2.05-.92-2.05-2.05s.92-2.05 2.05-2.05 2.05.92 2.05 2.05c0 .233-.041.456-.113.665l3.163 3.163V9.928a2.05 2.05 0 0 1-1.15-1.84c0-1.13.92-2.05 2.05-2.05s2.05.92 2.05 2.05a2.05 2.05 0 0 1-1.15 1.84v8.127l3.146-3.146A2.051 2.051 0 0 1 18 12.239c1.13 0 2.05.92 2.05 2.05s-.92 2.05-2.05 2.05c-.25 0-.488-.047-.709-.13L12.9 20.602v3.088h9.6c.825 0 1.5-.675 1.5-1.5v-9c0-.825-.477-1.977-1.061-2.561z"/></symbol>
-  <symbol id="i-hacs" viewBox="0 0 24 24"><path d="M1.63.47a.393.393 0 0 0-.39.39v2.417c0 .212.177.39.39.39h20.74c.213 0 .39-.178.39-.39V.859a.393.393 0 0 0-.39-.39zm-.045 4.126a.41.41 0 0 0-.407.337l-1.17 6.314C0 11.274 0 11.3 0 11.327v2.117c0 .23.186.416.416.416h23.168c.23 0 .416-.186.416-.416v-2.126c0-.027 0-.053-.009-.08l-1.169-6.305a.41.41 0 0 0-.407-.337zM1.7 14.781a.457.457 0 0 0-.46.46v7.829c0 .257.203.46.46.46h14.108c.257 0 .46-.203.46-.46v-6.589c0-.257.204-.46.461-.46h4.02c.258 0 .461.203.461.46v6.589c0 .257.204.46.46.46h.62a.456.456 0 0 0 .461-.46v-7.829a.458.458 0 0 0-.46-.46zm1.842 1.55h7.847c.212 0 .39.177.39.39V21.6c0 .212-.178.39-.39.39H3.542a.393.393 0 0 1-.39-.39v-4.88c0-.221.178-.39.39-.39Z"/></symbol>
   <symbol id="i-tv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
-  <symbol id="i-handheld" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="13" height="18" rx="2"/><rect x="13" y="8" width="8" height="13" rx="1.5"/></symbol>
 </svg>
 <header class="topbar">
   <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
@@ -40,39 +36,45 @@
   <nav class="site-nav" aria-label="Main">
     <a href="#console">For business</a>
     <a href="#pricing">Pricing</a>
-    <a href="#home-assistant">Home Assistant</a>
-    <a href="#tested">Tested on</a>
+    <a href="technical.html#home-assistant">Home Assistant</a>
+    <a href="technical.html">Technical</a>
     <a href="support.html">Support</a>
     <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
-    <a class="button primary small" href="#install">Get PleatView</a>
+    <a class="button primary small" href="#start">Get PleatView</a>
     <a class="button quiet small console-link" href="console.html">Console</a>
   </nav>
 </header>
 <nav class="rail" aria-label="On this page">
   <a href="#uses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg><span>Where it goes</span></a>
-  <a href="#ways"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 9c0 4-6 3-6 7v5M12 9c0 4 6 3 6 7v5"/></svg><span>Two ways to run it</span></a>
-  <a href="#console"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg><span>For business</span></a>
+  <a href="#console"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg><span>What you get</span></a>
+  <a href="#trust"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8-7.5 9.5-4.4-1.5-7.5-4.9-7.5-9.500V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Safe and dependable</span></a>
   <a href="#pricing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5V4h7.5L21 14.5 14.5 21z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg><span>Pricing</span></a>
-  <a href="#compare"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/></svg><span>Compare</span></a>
-  <a href="#home-assistant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg><span>Home Assistant</span></a>
-  <a href="#ideas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 18h5M10.5 21h3M12 3a6 6 0 0 0-3.8 10.6c.8.7 1.3 1.5 1.3 2.4h5c0-.9.5-1.7 1.3-2.4A6 6 0 0 0 12 3z"/></svg><span>Ideas</span></a>
-  <a href="#install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Install</span></a>
-  <a href="#tested"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><span>Tested on</span></a>
-  <a href="#trust"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>Made by Hustlesman</span></a>
+  <a href="#start"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>How to start</span></a>
+  <a href="#it"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>For your IT team</span></a>
   <a class="end" href="#support"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg><span>Donate</span></a>
 </nav>
 
 <main>
+  <!-- 1. The lead -->
   <section class="hero">
     <div class="hero-copy">
       <span class="release"><b data-release="version">v1.0.18</b><span>Released <time data-release="date" datetime="2026-11-12">12 November 2026</time></span></span>
-      <h1>Any screen, <em>always on</em>, from one place.</h1>
-      <p class="lead">PleatView turns TVs, tablets, Raspberry Pis and computers into screens that stay on and show what you choose. Run it free with Home Assistant, or manage the screens at every site from the PleatView Console<span class="when-soon">, coming soon</span>.</p>
-      <p class="facts"><span>Free with Home Assistant</span><span>Apps and integration open source under the MIT License</span><span>Made by Hustlesman</span></p>
+      <h1>Every screen, <em>always on</em>, from one place.</h1>
+      <p class="lead">PleatView turns TVs, tablets and small computers into screens that show your content all day. You manage every screen at every site from a browser.<span class="when-soon"> The PleatView Console for organisations opens soon.</span></p>
+      <p class="facts"><span>Free with Home Assistant</span><span>Open source screen apps</span><span>Made by Hustlesman</span></p>
     </div>
     <div class="actions">
-      <a class="button primary" href="#install">Get PleatView free</a>
-      <a class="button quiet when-soon" href="#pricing">See Console plans</a>
+      <a class="button primary when-soon" href="console.html#early-access">Ask for early access</a>
+      <a class="button primary when-live" href="console.html#early-access">Start a 30-day trial</a>
+      <a class="button quiet" href="#pricing">See the prices</a>
+    </div>
+    <div class="hero-item">
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8-7.5 9.5-4.4-1.5-7.5-4.9-7.5-9.5V6z"/><path d="M12 8.2l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/></svg></span>
+      <div>
+        <h2>Using AI to protect against AI</h2>
+        <p>We use AI to attack our own software before attackers do. Then we repair what it finds. The tests attack a test copy, apart from the live service.</p>
+      </div>
+      <a class="detail" href="technical.html#ai-tests">In detail: the AI security tests</a>
     </div>
   </section>
 
@@ -85,153 +87,159 @@
         </div>
       </div>
       <div class="tv-stand" aria-hidden="true"></div>
-      <figcaption>A real screenshot: a Home Assistant dashboard, full screen on a TV running PleatView.</figcaption>
+      <figcaption>A real screenshot: a Home Assistant dashboard, full screen on a TV with PleatView.</figcaption>
     </figure>
 
     <!-- 2. Where it goes -->
     <section class="panel" id="uses">
       <div class="section-head">
-      <span class="kicker">Where it goes</span>
-      <h2>One screen at home, or hundreds across your sites</h2>
-      <p>The same apps run every screen. What changes is what you put on them.</p>
-    </div>
+        <span class="kicker">Where it goes</span>
+        <h2>One screen at home, or hundreds at your sites</h2>
+        <p>The same apps work on every screen. You choose the content.</p>
+      </div>
       <div class="cards stack">
-      <article class="feature">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg></span>
-        <h3>Receptions and offices</h3>
-        <p>Welcome visitors, show today's meetings and keep the team's numbers on the wall.</p>
-      </article>
-      <article class="feature">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M9 20v-6h6v6"/></svg></span>
-        <h3>Shops and cafes</h3>
-        <p>Menus, prices and offers that change with the time of day, at one shop or all of them.</p>
-      </article>
-      <article class="feature">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10l10-5 10 5-10 5zM6 12.5V17c2 2 10 2 12 0v-4.5M22 10v6"/></svg></span>
-        <h3>Schools</h3>
-        <p>Notices, timetables and events in every corridor, and one emergency message on every screen at once.</p>
-      </article>
-      <article class="feature">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span>
-        <h3>Clinics and waiting rooms</h3>
-        <p>Opening hours, health notices and directions, kept up to date from the front desk.</p>
-      </article>
-      <article class="feature">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 16v-5M11 16V6M16 16v-8M21 16v-3"/></svg></span>
-        <h3>Workshops and control rooms</h3>
-        <p>Dashboards, cameras and live figures that stay up for weeks and recover by themselves.</p>
-      </article>
-      <article class="feature">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg></span>
-        <h3>Homes</h3>
-        <p>The family calendar in the kitchen, the door camera on the TV and energy use at a glance.</p>
-      </article>
-    </div>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg></span>
+          <h3>Receptions and offices</h3>
+          <p>Welcome your visitors. Show the meetings of the day and the results of the team.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M9 20v-6h6v6"/></svg></span>
+          <h3>Shops and cafes</h3>
+          <p>Show menus, prices and offers. Change them at set times, in one shop or in all your shops.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10l10-5 10 5-10 5zM6 12.5V17c2 2 10 2 12 0v-4.5M22 10v6"/></svg></span>
+          <h3>Schools</h3>
+          <p>Show notices, timetables and events in each corridor. Send one emergency message to all screens at the same time.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span>
+          <h3>Clinics and waiting rooms</h3>
+          <p>Show opening hours, health notices and directions. The front desk keeps them correct.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 16v-5M11 16V6M16 16v-8M21 16v-3"/></svg></span>
+          <h3>Workshops and control rooms</h3>
+          <p>Show dashboards, cameras and live data for weeks. The screens recover from faults without help.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg></span>
+          <h3>Homes</h3>
+          <p>Show the family calendar in the kitchen and the door camera on the TV.</p>
+        </article>
+      </div>
     </section>
 
-    <div class="platforms panel" aria-label="Runs on">
+    <div class="platforms panel" role="group" aria-label="Works on">
       <span><svg class="platform-icon" aria-hidden="true"><use href="#i-googletv"/></svg><strong>Google TV</strong></span>
-      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><strong>Android TV</strong> 7.0 and later</span>
+      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><strong>Android TV</strong></span>
       <span><svg class="platform-icon" aria-hidden="true"><use href="#i-tv"/></svg><strong>Fire TV</strong></span>
-      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><strong>Android</strong> phones, tablets and Chromebooks</span>
+      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><strong>Android</strong> tablets and phones</span>
       <span><svg class="platform-icon" aria-hidden="true"><use href="#i-linux"/></svg><strong>Linux</strong> mini PCs <em class="tag">Beta</em></span>
-      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><strong>Raspberry Pi</strong> 4 and 5 <em class="tag">Beta</em></span>
+      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><strong>Raspberry Pi</strong> <em class="tag">Beta</em></span>
+      <span class="more"><a href="technical.html#platforms">Versions and tested devices</a></span>
     </div>
   </div>
 
-  <!-- 3. Two ways to run it -->
-  <section class="section" id="ways">
+  <!-- 3. What you get -->
+  <section class="section" id="console">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Two ways to run it</span>
-        <h2>Free with Home Assistant, or the Console for your organisation</h2>
-        <p>Both use the same PleatView apps on the screen. Choose by who runs the screens and how many places they are in.</p>
+        <span class="kicker">What you get <em class="tag when-soon">Coming soon</em></span>
+        <h2>Your message on every screen, at the right time</h2>
+        <p>The PleatView Console is a web app for a computer, a tablet or a phone. Your team uses it in a browser, with no software to install on their computers.</p>
       </div>
-      <div class="ways">
-        <article class="way free">
-          <em class="tag free">Free and open source</em>
-          <h3>With Home Assistant</h3>
-          <p>A free integration adds each screen to Home Assistant as a media player and a notifier. Your dashboards stay up, and your automations put cameras, video and messages on top.</p>
-          <ul class="ticks">
-            <li>Any number of screens, with no fee</li>
-            <li>Runs on your own network, with no account</li>
-            <li>Dashboards, cameras, video, notifications and announcements</li>
-            <li>Stays free and open source</li>
-          </ul>
-          <div class="actions">
-            <a class="button primary" href="#install">Install in three steps</a>
-            <a class="button quiet" href="#home-assistant">What it does</a>
-          </div>
+      <div class="features outcomes">
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V5M7.5 9.5 12 5l4.5 4.500M5 19h14"/></svg></span>
+          <h3>Use the files you have</h3>
+          <p>Upload pictures, video, PDF files and presentations. The Console prepares each file for each screen.</p>
         </article>
-        <article class="way">
-          <em class="tag when-soon">Coming soon</em><em class="tag plan when-live">For organisations</em>
-          <h3>PleatView Console</h3>
-          <p>A web console for businesses, schools, clinics and anyone without Home Assistant. Upload content, build playlists and layouts, schedule them, and see every screen at every site.</p>
-          <ul class="ticks">
-            <li>No Home Assistant needed</li>
-            <li>Organisations, sites and roles</li>
-            <li>Emergency messages and proof of play</li>
-            <li>Single sign-on, passkeys and an activity log</li>
-          </ul>
-          <div class="actions when-soon">
-            <a class="button primary" href="#pricing">See plans</a>
-            <a class="button quiet" href="console.html#early-access">Ask for early access</a>
-          </div>
-          <div class="actions when-live">
-            <a class="button primary" href="console.html#early-access">Start a 30-day trial</a>
-            <a class="button quiet" href="#pricing">See plans</a>
-          </div>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+          <h3>Set the schedule once</h3>
+          <p>Choose the hours, the days and the dates for each item. Each screen follows its schedule.</p>
         </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="6" rx="1.5"/><rect x="13" y="4" width="8" height="6" rx="1.5"/><rect x="3" y="14" width="8" height="6" rx="1.5"/><rect x="13" y="14" width="8" height="6" rx="1.5"/></svg></span>
+          <h3>See every screen</h3>
+          <p>See the content on each screen and its connection status. The Console sends an alert if a screen stops.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.5 20h19zM12 10v4.500M12 17.300v.01"/></svg></span>
+          <h3>Send an emergency message</h3>
+          <p>Send one message to every screen, or to the sites you choose. The message stays until a person clears it.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 13l2 2 4-4"/></svg></span>
+          <h3>Get proof of play</h3>
+          <p>Get a record of the content that each screen showed, with the time and the duration. Use the record for reports or for advertisers.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.800a3.5 3.5 0 0 1 0 6.400M18 14.200a6.5 6.5 0 0 1 3.5 5.8"/></svg></span>
+          <h3>Give each person a role</h3>
+          <p>An editor changes content. An operator manages screens and schedules. An owner manages people and sites.</p>
+        </article>
+      </div>
+      <figure class="console-shot panel">
+        <picture>
+          <source srcset="img/console-screens-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="img/console-screens-light.webp" width="1440" height="540" loading="lazy" decoding="async" alt="The Screens page of the Console: six screens, all online, each with its site, its content, its health, model, PleatView version and network. The battery of one tablet is low.">
+        </picture>
+        <figcaption>A real screenshot: the Screens page of the Console, with the six screens of a demo clinic.</figcaption>
+      </figure>
+      <div class="section-foot">
+        <a class="button quiet small" href="console.html">See the page for business</a>
+        <a class="detail" href="technical.html#formats">In detail: content and formats</a>
       </div>
     </div>
   </section>
 
-  <!-- 4. PleatView Console -->
-  <section class="section" id="console">
+  <!-- 4. Safe and dependable -->
+  <section class="section" id="trust">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">PleatView Console <em class="tag when-soon">Coming soon</em></span>
-        <h2>Run every screen at every site from a browser</h2>
-        <p>The Console is a web app for a computer, tablet or phone. It needs no Home Assistant. Screens connect out to it, so each site's network needs nothing opened.</p>
+        <span class="kicker">Safe and dependable</span>
+        <h2>Made to stay on. Open to inspection.</h2>
+        <p>Six facts for the people who approve the decision. Your IT team can examine each fact.</p>
       </div>
-      <div class="cards plain">
-        <article class="feature"><h3>Content library and playlists</h3><p>Upload pictures, video, PDFs and presentations in the format you have. The Console converts them for each screen. Tag them and build playlists.</p></article>
-        <article class="feature"><h3>Layouts and a page builder</h3><p>Split a screen into zones, or build a page with a clock, notices and feeds. Add buttons to make a touch page for a kiosk.</p></article>
-        <article class="feature"><h3>Schedules</h3><p>Set what plays by hour, day and date, for one screen, a group or a whole site. Screens keep to it for weeks if the connection drops.</p></article>
-        <article class="feature"><h3>Emergency messages</h3><p>One message over every screen in the organisation, or at the sites you choose, with a sound, until someone clears it.</p></article>
-        <article class="feature"><h3>Proof of play</h3><p>A record of what each screen showed, when and for how long, for your reports or your advertisers.</p></article>
-        <article class="feature"><h3>Every screen at a glance</h3><p>See what each screen shows now and whether it is online, and get an alert when one goes quiet.</p></article>
-        <article class="feature"><h3>Organisations, sites and roles</h3><p>Each organisation's data is kept apart. Group screens by site, and give each person a role: owner, operator, editor, technician, safety officer or viewer.</p></article>
-        <article class="feature"><em class="tag plan">Pro</em><h3>Video walls and approval</h3><p>Join several screens into one picture. Have changes wait for an approver before they reach a screen.</p></article>
-        <article class="feature"><em class="tag plan">Pro</em><h3>API and Home Assistant</h3><p>Drive the Console from your own tools with API tokens. Connect Home Assistant, and its dashboards can go on Console screens too.</p></article>
-      </div>
-
-      <div class="band">
-        <div>
-          <h3>For your IT team</h3>
-          <p>Sign-in and records work with what you already run.</p>
-        </div>
-        <ul class="ticks">
-          <li>Single sign-on with OIDC or SAML</li>
-          <li>SCIM to add and remove people from your directory</li>
-          <li>Two-factor sign-in with passkeys or an authenticator app</li>
-          <li>A tamper-evident activity log of every sign-in, change and command</li>
-          <li>Streaming of that log to your SIEM</li>
-          <li>Each organisation's data stored apart, with its own encryption key</li>
-        </ul>
-      </div>
-
-      <div class="pair">
+      <div class="trust six">
         <article class="feature">
-          <h3>Partners and white label</h3>
-          <p>Installers and resellers look after many customers from one sign-in, under their own name, colours and domain.</p>
-          <div class="actions"><a class="button quiet small" href="console.html#talk">Talk to us</a></div>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4M8.5 10.500l2.5 2.5 4.5-5"/></svg></span>
+          <h3>Your screens stay on</h3>
+          <p>If the internet connection stops, each screen follows its schedule for weeks. If a payment is late, your screens stay on.</p>
         </article>
         <article class="feature">
-          <h3>Hosted, or on your own server</h3>
-          <p>We host the Console, so there is no server to look after. Running it on your own server is available on request.</p>
-          <div class="actions"><a class="button quiet small" href="console.html#self-hosting">Ask about self-hosting</a></div>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <h3>Your network stays closed</h3>
+          <p>Each screen connects out to the Console, as a web browser does. You open nothing on the network at your site.</p>
         </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.500c0 4.6-3.1 8-7.5 9.5-4.4-1.5-7.5-4.9-7.5-9.500V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+          <h3>Signed software only</h3>
+          <p>The Console cannot install unsigned software on a screen. Each update comes from one fixed place, and the screen checks its signature.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></span>
+          <h3>Open source screen apps</h3>
+          <p>The apps on your screens are open source. Your IT team, or any other person, can read the code.</p>
+        </article>
+        <article class="feature">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.500V7a4 4 0 0 1 8 0v3.5"/></svg></span>
+          <h3>Safe sign-in and a record</h3>
+          <p>People can sign in with a password and a second step. Owners can make the second step mandatory. An activity log records sign-ins, changes and commands.</p>
+        </article>
+        <article class="feature" id="tested">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg></span>
+          <h3>Tested before each release</h3>
+          <p>Each release of the apps gets an automated test for TVs, phones and tablets. We also test real devices. <a href="technical.html#tested">See the tested devices</a></p>
+        </article>
+      </div>
+      <div class="section-foot">
+        <a class="detail" href="security.html">Security in plain words</a>
+        <a class="detail" href="technical.html#security">In detail: security and data</a>
+        <a class="detail" href="technical.html#connect">In detail: how the screens connect</a>
       </div>
     </div>
   </section>
@@ -241,8 +249,8 @@
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">Pricing</span>
-        <h2>Free with Home Assistant. Per screen with the Console.</h2>
-        <p>Console prices are per screen, per month, in <span data-currency-name>US dollars</span>, excluding GST and VAT<span class="when-soon">, and apply when the Console opens</span>.</p>
+        <h2>Free with Home Assistant. One price for each screen with the Console.</h2>
+        <p>The Console prices are for one screen for one month, in <span data-currency-name>US dollars</span>. The prices exclude GST and VAT<span class="when-soon">, and they apply when the Console opens</span>.<span class="when-live plans-closed"> You cannot buy a plan yet. Start with a trial.</span></p>
       </div>
 
       <div class="toolbar">
@@ -254,25 +262,25 @@
       <label class="currency-pick" hidden>Prices in <select data-currency-pick aria-label="Currency"><option value="usd">US dollars (USD)</option><option value="nzd">New Zealand dollars (NZD)</option><option value="aud">Australian dollars (AUD)</option><option value="gbp">Pounds (GBP)</option><option value="eur">Euros (EUR)</option></select></label>
       </div>
 
-      <div class="plans">
+      <div class="plans three">
         <article class="feature plan">
           <header><em class="tag free">Free and open source</em><h3>With Home Assistant</h3></header>
           <p class="price"><small data-sign>US$</small>0</p>
           <p class="per">for every screen. Open source, on your own network. It stays free.</p>
           <ul class="ticks">
-            <li>Dashboards that stay up</li>
-            <li>Cameras, video and picture-in-picture</li>
+            <li>Dashboards that stay on</li>
+            <li>Cameras and video, also in a corner of the screen</li>
             <li>Notifications and spoken announcements</li>
             <li>Sign-ins for web dashboards</li>
-            <li>Everything your automations can do</li>
+            <li>All that your automations can do</li>
           </ul>
-          <a class="button quiet" href="#install">Install free</a>
+          <a class="button quiet" href="#start">Install free</a>
         </article>
 
         <article class="feature plan">
           <header><h3>Standard</h3></header>
           <p class="price"><small data-sign>US$</small><span class="yearly" data-price="standard:yearly">5.50</span><span class="monthly" data-price="standard:monthly">6.50</span></p>
-          <p class="per">per screen a month, <span class="yearly">billed yearly</span><span class="monthly">billed monthly</span>. Signage for one site or many.</p>
+          <p class="per">for each screen for a month, <span class="yearly">billed yearly</span><span class="monthly">billed monthly</span>. Signage for one site or many sites.</p>
           <ul class="ticks">
             <li>Content library, playlists and schedules</li>
             <li>Layouts, page builder and touch pages</li>
@@ -281,21 +289,26 @@
             <li>Organisations, sites and roles</li>
             <li>Two-factor sign-in with passkeys</li>
             <li>Activity log</li>
-            <li>Plays on for weeks offline</li>
+            <li>Content for weeks without a connection</li>
           </ul>
           <a class="button quiet when-soon" href="console.html#early-access">Ask for early access</a>
-          <a class="button quiet when-live" href="console.html#early-access">Choose Standard</a>
+          <a class="button quiet when-live plans-open" href="console.html#early-access">Choose Standard</a>
+          <a class="button quiet when-live plans-closed" href="console.html#talk">Ask about Standard</a>
         </article>
 
         <article class="feature plan pro">
           <header><em class="tag plan">30-day trial</em><h3>Pro</h3></header>
           <p class="price"><small data-sign>US$</small><span class="yearly" data-price="pro:yearly">9</span><span class="monthly" data-price="pro:monthly">11</span></p>
-          <p class="per">per screen a month, <span class="yearly">billed yearly</span><span class="monthly">billed monthly</span>. Everything in Standard, and:</p>
+          <p class="per">for each screen for a month, <span class="yearly">billed yearly</span><span class="monthly">billed monthly</span>. All of Standard, and:</p>
           <ul class="ticks">
             <li>Video walls</li>
             <li>Content approval</li>
-            <li>Single sign-on (OIDC)</li>
-            <li>API tokens</li>
+            <li>Sign-in with your company accounts (single sign-on: OIDC and SAML)</li>
+            <li>People added and removed by your directory (SCIM)</li>
+            <li>Roles at each site</li>
+            <li>Access only from the networks you list</li>
+            <li>Activity log sent to your security tools (SIEM streaming)</li>
+            <li>Connections to your own software (API tokens)</li>
             <li>Home Assistant connection</li>
             <li>Cloud folders</li>
             <li>Saved sign-ins for web dashboards</li>
@@ -305,430 +318,110 @@
           <a class="button primary when-live" href="console.html#early-access">Start a 30-day trial</a>
         </article>
 
-        <article class="feature plan">
-          <header><h3>Enterprise</h3></header>
-          <p class="price"><small data-sign>US$</small><span class="yearly" data-price="enterprise:yearly">12</span><span class="monthly" data-price="enterprise:monthly">14.50</span></p>
-          <p class="per">per screen a month, <span class="yearly">billed yearly</span><span class="monthly">billed monthly</span>. Everything in Pro, and:</p>
-          <ul class="ticks">
-            <li>SAML sign-in</li>
-            <li>SCIM</li>
-            <li>SIEM streaming</li>
-            <li>Roles at each site</li>
-            <li>Access only from the networks you list</li>
-          </ul>
-          <a class="button quiet" href="console.html#talk">Talk to us</a>
-        </article>
+      </div>
+
+      <div class="plan-strip" id="enterprise">
+        <div class="plan-strip-head"><h3>Enterprise</h3><p>All of Pro, on terms that we agree with you.</p></div>
+        <ul class="ticks">
+          <li>250 screens or more, with a price for the quantity</li>
+          <li>Partners and resellers: many customers, one sign-in</li>
+          <li>White label</li>
+          <li>The Console on your own server</li>
+        </ul>
+        <a class="button quiet" href="console.html#talk">Talk to us</a>
       </div>
 
       <ul class="plan-notes">
         <li>Try the Console free on 2 screens.</li>
-        <li>Each new organisation gets 30 days of Pro on up to 5 screens.</li>
-        <li>If a payment is late, your screens keep playing.</li>
-        <li>Prices are in <span data-currency-name>US dollars</span> and exclude GST and VAT, added where they apply.</li>
+        <li>Each new organisation gets 30 days of Pro on a maximum of 5 screens.</li>
+        <li>If a payment is late, your screens stay on.</li>
+        <li>The prices are in <span data-currency-name>US dollars</span> and exclude GST and VAT. We add them where they apply.</li>
       </ul>
 
+      <div class="section-foot">
+        <span class="anchor" id="compare"></span>
+        <a class="detail" href="technical.html#compare">In detail: compare the plans line by line</a>
+      </div>
+
       <div class="soon-strip when-soon" id="early-access">
-        <p><strong>The Console is not open yet.</strong> Ask for early access and we will tell you when it is.</p>
+        <p><strong>The Console is not open yet.</strong> Ask for early access. We tell you when the Console opens.</p>
         <a class="button primary small" href="console.html#early-access">Ask for early access</a>
       </div>
     </div>
   </section>
 
-  <!-- 6. Compare -->
-  <section class="section" id="compare">
+  <!-- 6. How to start -->
+  <section class="section" id="start">
+    <span class="anchor" id="ways"></span>
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Compare</span>
-        <h2>Free with Home Assistant, and the Console's plans</h2>
-        <p>A dash means it is not part of that plan. Words in a cell say how it is done there.</p>
+        <span class="kicker">How to start</span>
+        <h2>Two ways to use PleatView</h2>
+        <p>The two ways use the same PleatView apps on the screen. Choose the Console for an organisation. Choose Home Assistant for your home.</p>
       </div>
-      <p class="swipe">Swipe to see every plan.</p>
-      <div class="table-card" tabindex="0" role="region" aria-label="Plan comparison">
-        <table class="compare">
-          <caption class="vh">What each way of running PleatView includes</caption>
-          <thead>
-            <tr><td></td><th scope="col"><small>Free</small>With Home Assistant</th><th scope="col"><small>Console</small>Standard</th><th scope="col"><small>Console</small>Pro</th><th scope="col"><small>Console</small>Enterprise</th></tr>
-          </thead>
-          <tbody>
-            <tr class="group"><th colspan="5" scope="colgroup">Price and screens</th></tr>
-            <tr><th scope="row">Price per screen, a month</th><td>Free</td><td data-price-line="standard">US$5.50 yearly, US$6.50 monthly</td><td data-price-line="pro">US$9 yearly, US$11 monthly</td><td data-price-line="enterprise">US$12 yearly, US$14.50 monthly</td></tr>
-            <tr><th scope="row">Screens</th><td>Any number</td><td>As many as you buy</td><td>As many as you buy</td><td>As many as you buy</td></tr>
-            <tr><th scope="row">Needs Home Assistant</th><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
-            <tr><th scope="row">Where it runs</th><td>Your Home Assistant, on your network</td><td>Hosted for you</td><td>Hosted for you</td><td>Hosted for you</td></tr>
-            <tr><th scope="row">Screens at several sites</th><td>Your own network</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Licence</th><td>Open source (MIT)</td><td>Commercial</td><td>Commercial</td><td>Commercial</td></tr>
-
-            <tr class="group"><th colspan="5" scope="colgroup">On the screen</th></tr>
-            <tr><th scope="row">Apps for Google TV, Android TV, Fire TV, Android, Linux and Raspberry Pi</th><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Home Assistant dashboards</th><td class="y">Yes</td><td class="n">Not included</td><td>Connect yours</td><td>Connect yours</td></tr>
-            <tr><th scope="row">Web pages and dashboards</th><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Saved sign-ins for web dashboards</th><td>Kept on the screen</td><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Pictures and video</th><td>From Home Assistant</td><td>Any format, converted</td><td>Any format, converted</td><td>Any format, converted</td></tr>
-            <tr><th scope="row">PDFs, presentations and documents</th><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Camera pop-ups, notifications and spoken announcements</th><td class="y">Yes</td><td>If the screen is in Home Assistant too</td><td>If the screen is in Home Assistant too</td><td>If the screen is in Home Assistant too</td></tr>
-            <tr><th scope="row">Plays on for weeks offline</th><td>Recovers when the network returns</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-
-            <tr class="group"><th colspan="5" scope="colgroup">Content and scheduling</th></tr>
-            <tr><th scope="row">Content library and playlists</th><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Schedules</th><td>With your automations</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Layouts with zones</th><td>With your dashboards</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Page builder and touch pages</th><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Emergency messages on every screen</th><td>With your automations</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Proof of play</th><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Video walls</th><td class="n">Not included</td><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Content approval</th><td class="n">Not included</td><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Cloud folders</th><td class="n">Not included</td><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Content flows across head office, regions and sites</th><td class="n">Not included</td><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Trigger links</th><td class="n">Not included</td><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Timelapses</th><td class="n">Not included</td><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-
-            <tr class="group"><th colspan="5" scope="colgroup">People and sign-in</th></tr>
-            <tr><th scope="row">Organisations and sites</th><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Roles</th><td>Home Assistant's users</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Roles at each site</th><td class="n">Not included</td><td class="n">Not included</td><td class="n">Not included</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Two-factor sign-in, with passkeys or an authenticator app</th><td>Home Assistant's sign-in</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Single sign-on (OIDC)</th><td class="n">Not included</td><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">SAML sign-in</th><td class="n">Not included</td><td class="n">Not included</td><td class="n">Not included</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">SCIM</th><td class="n">Not included</td><td class="n">Not included</td><td class="n">Not included</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Access only from the networks you list</th><td class="n">Not included</td><td class="n">Not included</td><td class="n">Not included</td><td class="y">Yes</td></tr>
-
-            <tr class="group"><th colspan="5" scope="colgroup">Records and your own tools</th></tr>
-            <tr><th scope="row">Tamper-evident activity log</th><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">SIEM streaming</th><td class="n">Not included</td><td class="n">Not included</td><td class="n">Not included</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">API tokens</th><td>Home Assistant's services</td><td class="n">Not included</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-            <tr><th scope="row">Partners and white label</th><td class="n">Not included</td><td>Talk to us</td><td>Talk to us</td><td>Talk to us</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="matrix-foot">The Console also has a free plan for 2 screens. PleatView with Home Assistant stays free and open source, whatever the Console costs.</p>
-    </div>
-  </section>
-
-  <section class="section" id="home-assistant">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Free with Home Assistant</span>
-        <h2>Home Assistant, always on your TV</h2>
-        <p>PleatView began here, and this part stays free and open source. The screen joins Home Assistant as a media player and a notifier, ready for your automations.</p>
-      </div>
-      <div class="platforms after-head panel" aria-label="Works with">
-        <span><svg class="platform-icon" aria-hidden="true"><use href="#i-homeassistant"/></svg><strong>Home Assistant</strong> 2025.1 and later</span>
-        <span><svg class="platform-icon" aria-hidden="true"><use href="#i-hacs"/></svg>From the <strong>Marketplace</strong> or <strong>HACS</strong></span>
-      </div>
-      <div class="features" id="features">
-        <article class="feature shot-tile">
-          <h3>Dashboards that stay up</h3>
-          <p>Any dashboard, full screen, for weeks on end. PleatView signs in by itself, rotates between dashboards, and recovers from Wi‑Fi drops, Home Assistant restarts and browser crashes.</p>
-          <div class="shot"><img src="img/screens/menu.webp" width="1920" height="1080" loading="lazy" alt="PleatView's menu over a dashboard, listing the dashboards to switch to"></div>
-        </article>
-        <article class="feature shot-tile">
-          <h3>Sign in from your phone</h3>
-          <p>A Grafana, NAS or router page asks for a password? The TV shows a code. Scan it, sign in on your phone with your password manager, and the TV remembers it, encrypted on the TV only.</p>
-          <div class="shot"><img src="img/screens/sign-in.webp" width="1920" height="1080" loading="lazy" alt="The TV asks to sign in to the Energy monitor dashboard and shows a QR code to scan"></div>
-        </article>
-        <article class="feature shot-tile">
-          <h3>Video in a corner</h3>
-          <p>Cast from Home Assistant's media browser, full screen or picture-in-picture. Pop up the door camera when the doorbell rings, even over a film in Plex or Netflix, which keeps playing with its sound.</p>
-          <div class="shot"><img src="img/screens/picture-in-picture.webp" width="1920" height="1080" loading="lazy" alt="A video playing picture-in-picture over the dashboard"></div>
-        </article>
-        <article class="feature shot-tile">
-          <h3>Notifications</h3>
-          <p><code>notify.send_message</code> puts a card on screen over whatever is on, with a picture or a camera snapshot if you like. A warning adds a short chime while the film plays on; an alert pauses it and sounds an alarm.</p>
-          <div class="shot"><img src="img/screens/notification.webp" width="1920" height="1080" loading="lazy" alt="A notification card saying the washing machine has finished, over the dashboard"></div>
-        </article>
-        <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
-          <h3>Any web dashboard</h3>
-          <p>Add a Webpage dashboard in Home Assistant, for Grafana, UniFi or OpenSearch. The TV opens the site itself and zooms it to fit, so sites that refuse frames still work. <a href="https://github.com/Hustlesman/pleatview/blob/main/docs/page-steps.md">Steps in its address</a> press buttons once it loads, found by their text or a CSS selector, to clear a cookie banner or close a pop-up, then drag a map or scroll.</p>
-        </article>
-        <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>
-          <h3>Announcements</h3>
-          <p><code>tts.speak</code> plays over whatever is on and turns it down meanwhile, so "the front door is open" interrupts the film, not the other way round.</p>
-        </article>
-        <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="5"/><circle cx="12" cy="8" r="2"/><path d="M12 13v.01M12 16.5v.01"/></svg></span>
-          <h3>Made for the remote</h3>
-          <p>Channel up and down switch dashboards, Back closes pop-ups, and the menu needs no keyboard. Setup ends at a six-digit PIN, and PleatView speaks 11 languages.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="ideas">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Ideas with Home Assistant</span>
-        <h2>What people put on the big screen</h2>
-        <p>Things Home Assistant users ask for on the forums, and the automation that does each with PleatView. Copy one, then change the entity names to yours.</p>
-      </div>
-      <div class="features ideas">
-        <article class="feature full">
-          <div>
-            <h3>A kitchen screen that turns into a photo frame</h3>
-            <p>While someone's in the kitchen, it's the family board: photos, this week's calendar, the weather with tips for the washing and the lawn, and a QR code for the guest Wi-Fi. When nobody has been there for five minutes, an mmWave presence sensor switches it to just photos, like a screensaver.</p>
-            <p>A mini PC or a Raspberry Pi with a screen does it, and so do a tablet or a TV. No custom cards needed.</p>
-            <details><summary>The automation</summary><pre><code>triggers:
-  - trigger: state
-    entity_id: binary_sensor.kitchen_presence
-    to: "off"
-    for: "00:05:00"
-  - trigger: state
-    entity_id: binary_sensor.kitchen_presence
-    to: "on"
-actions:
-  - action: pleatview.show_dashboard
-    target:
-      entity_id: media_player.kitchen_display
-    data:
-      path: >-
-        {{ '/dashboard-kitchen' if trigger.to_state.state == 'on'
-        else '/dashboard-photos' }}</code></pre></details>
-            <p><a href="https://github.com/Hustlesman/pleatview/blob/main/docs/ideas/kitchen-display.md">Both dashboards and the weather tips, ready to copy</a></p>
+      <div class="ways">
+        <article class="way">
+          <em class="tag when-soon">Coming soon</em><em class="tag plan when-live">For organisations</em>
+          <h3>For your organisation: PleatView Console</h3>
+          <p>A web app for businesses, schools and clinics. We host it. You have no server to buy or maintain.</p>
+          <ol class="todo">
+            <li class="when-soon"><strong>Ask for early access.</strong> We send you an email when the Console opens.</li>
+            <li class="when-live"><strong>Start a 30-day trial.</strong> You get Pro on a maximum of 5 screens.</li>
+            <li><strong>Install the PleatView app on each screen.</strong> Then connect each screen to the Console.</li>
+            <li><strong>Upload your content and set the schedule.</strong> Your screens show it.</li>
+          </ol>
+          <div class="actions when-soon">
+            <a class="button primary" href="console.html#early-access">Ask for early access</a>
+            <a class="button quiet" href="console.html">See the page for business</a>
           </div>
-          <div class="shot"><picture><source srcset="img/screens/usecase-kitchen-still.webp" media="(prefers-reduced-motion: reduce)"><img src="img/screens/usecase-kitchen.webp" width="1920" height="1080" loading="lazy" alt="A kitchen screen showing photos, a weekly calendar, the weather, tips for the washing and the lawn, and a guest Wi-Fi QR code, then switching to a full-screen photo slideshow when nobody is there, and back"></picture></div>
+          <div class="actions when-live">
+            <a class="button primary" href="console.html#early-access">Start a 30-day trial</a>
+            <a class="button quiet" href="console.html">See the page for business</a>
+          </div>
         </article>
-        <article class="feature">
-          <h3>Who's at the door?</h3>
-          <p>When the doorbell rings, the door camera opens in a corner of the TV and a card shows who's there. Over a film in Plex, Netflix or any other app, both show on top, live, while the film keeps playing with its sound.</p>
-          <div class="shot"><img src="img/screens/usecase-doorbell.webp" width="1920" height="1080" loading="lazy" alt="A dashboard on the TV with the front door camera in the corner and a card saying someone is at the door"></div>
-          <details><summary>The automation</summary><pre><code>triggers:
-  - trigger: state
-    entity_id: binary_sensor.doorbell
-    to: "on"
-actions:
-  - action: pleatview.notify
-    target:
-      entity_id: media_player.living_room_tv
-    data:
-      title: Front door
-      message: Someone is at the door.
-      camera: camera.front_door
-  - action: pleatview.show_camera
-    target:
-      entity_id: media_player.living_room_tv
-    data:
-      camera: camera.front_door
-      position: bottom-left
-      duration: 60</code></pre></details>
-        </article>
-        <article class="feature">
-          <h3>The washing machine is done</h3>
-          <p>A smart plug sees the machine stop, and a card says so over whatever you're watching. Any automation can send one with <code>notify.send_message</code>.</p>
-          <div class="shot"><img src="img/screens/usecase-laundry.webp" width="1920" height="1080" loading="lazy" alt="A card saying the washing machine has finished, over a film playing on the TV"></div>
-          <details><summary>The automation</summary><pre><code>triggers:
-  - trigger: numeric_state
-    entity_id: sensor.washing_machine_power
-    below: 5
-    for: "00:02:00"
-actions:
-  - action: notify.send_message
-    target:
-      entity_id: notify.living_room_tv
-    data:
-      title: Laundry
-      message: The washing machine has finished.</code></pre></details>
-        </article>
-        <article class="feature">
-          <h3>A family board in the morning</h3>
-          <p>Today's calendar, the weather and the shopping list from 7 to 9, then back to your usual dashboard. Custom cards work too: the TV runs Home Assistant's full frontend.</p>
-          <div class="shot"><img src="img/screens/usecase-morning.webp" width="1920" height="1080" loading="lazy" alt="A Good morning dashboard with the weather forecast, this week's calendar and the shopping list"></div>
-          <details><summary>The automation</summary><pre><code>triggers:
-  - trigger: time
-    at: "07:00:00"
-actions:
-  - action: pleatview.show_dashboard
-    target:
-      entity_id: media_player.living_room_tv
-    data:
-      path: /dashboard-morning
-      duration: 7200</code></pre></details>
-        </article>
-        <article class="feature">
-          <h3>A camera wall</h3>
-          <p>Your cameras on a dashboard of their own, on a spare TV all day, or on the main one when there's motion outside at night.</p>
-          <div class="shot"><img src="img/screens/usecase-cameras.webp" width="1920" height="1080" loading="lazy" alt="Four cameras around the house in a grid, full screen on the TV"></div>
-          <details><summary>The automation</summary><pre><code>triggers:
-  - trigger: state
-    entity_id: binary_sensor.driveway_motion
-    to: "on"
-conditions:
-  - condition: sun
-    after: sunset
-actions:
-  - action: pleatview.show_dashboard
-    target:
-      entity_id: media_player.living_room_tv
-    data:
-      path: /dashboard-cameras
-      duration: 120</code></pre></details>
-        </article>
-        <article class="feature">
-          <h3>A wall of live streams</h3>
-          <p>YouTube live streams on one TV, muted, all day: station cams, a city skyline, the space station, the news. One address holds them. For nine at once on a streaming stick, Home Assistant can render the wall and send the TV a single video of it.</p>
-          <div class="shot"><img src="img/screens/usecase-streams.webp" width="1920" height="1080" loading="lazy" alt="Four videos playing in a grid, full screen on the TV"></div>
-          <p><a href="https://github.com/Hustlesman/pleatview/blob/main/docs/ideas/live-streams.md">The address and the steps</a></p>
-        </article>
-        <article class="feature">
-          <h3>A wall tablet that wakes up for you</h3>
-          <p>An Android tablet on the wall turns its screen on when someone walks up and off when they leave. Its battery sensor can also switch a smart plug, so it charges only between 20 and 80 %.</p>
-          <details><summary>The automation</summary><pre><code>triggers:
-  - trigger: state
-    entity_id: binary_sensor.hallway_motion
-    to: "on"
-    id: "on"
-  - trigger: state
-    entity_id: binary_sensor.hallway_motion
-    to: "off"
-    for: "00:05:00"
-    id: "off"
-actions:
-  - action: media_player.turn_{{ trigger.id }}
-    target:
-      entity_id: media_player.hallway_tablet</code></pre></details>
-        </article>
-        <article class="feature">
-          <h3>Energy at a glance</h3>
-          <p>Solar production by day and what each circuit uses at night, on a TV in the kitchen or office. Two automations at sunrise and sunset switch the dashboard.</p>
-          <details><summary>The automation</summary><pre><code>triggers:
-  - trigger: sun
-    event: sunset
-actions:
-  - action: pleatview.show_dashboard
-    target:
-      entity_id: media_player.living_room_tv
-    data:
-      path: /dashboard-circuits</code></pre></details>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="install">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Set up with Home Assistant</span>
-        <h2>On your TV in three steps</h2>
-        <p>No computer needed. It takes about five minutes.</p>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <h3>Install the app</h3>
-          <p>Search for PleatView on the TV: in Google Play on Google TV and Android TV, in the Amazon Appstore on Fire TV. It's on Google Play for phones and tablets too.</p>
+        <article class="way free" id="home-assistant">
+          <span class="anchor" id="install"></span>
+          <em class="tag free">Free and open source</em>
+          <h3>For your home: free with Home Assistant</h3>
+          <p>A free integration adds each screen to Home Assistant. Your dashboards stay on, and your automations show cameras, video and messages.</p>
+          <ol class="todo">
+            <li><strong>Install the app from the store on your TV.</strong> Search for PleatView.</li>
+            <li><strong>Add the PleatView integration to Home Assistant.</strong></li>
+            <li><strong>Press OK on the TV.</strong> The procedure takes about five minutes.</li>
+          </ol>
           <div class="store-badges">
-            <a href="https://www.amazon.com.au/dp/B0HR2T6VWM"><img src="img/badges/amazon-appstore.png" width="572" height="168" alt="Available at Amazon Appstore"></a>
-            <a href="https://play.google.com/store/apps/details?id=com.hustlesman.pleatview"><img class="padded" src="img/badges/google-play.png" width="646" height="250" alt="Get it on Google Play"></a>
+            <a href="https://www.amazon.com.au/dp/B0HR2T6VWM"><img src="img/badges/amazon-appstore.png" width="572" height="168" loading="lazy" alt="Available at Amazon Appstore"></a>
+            <a href="https://play.google.com/store/apps/details?id=com.hustlesman.pleatview"><img class="padded" src="img/badges/google-play.png" width="646" height="250" loading="lazy" alt="Get it on Google Play"></a>
           </div>
-          <p class="release-line">No store, or the store doesn't offer it on your device? Install the free Downloader app, open it and enter <code>pleatview.hustlesman.com/apk</code>; Android asks once to allow the install. On a phone or tablet, open that address in the browser.</p>
-          <p class="release-line">Latest release <b data-release="version">v1.0.18</b>, <time data-release="date" datetime="2026-11-12">12 November 2026</time>. <a data-release="notes" href="https://github.com/Hustlesman/pleatview/releases/tag/v1.0.18">What's new</a></p>
-        </div>
-        <div class="step">
-          <h3>Add the integration</h3>
-          <p>On Home Assistant 2026.11 and later it comes from the built-in Marketplace, on older versions from HACS. Install it, then restart Home Assistant.</p>
-          <div class="actions"><a class="button quiet small" href="https://my.home-assistant.io/redirect/hacs_repository/?owner=Hustlesman&amp;repository=pleatview&amp;category=integration">Open in Home Assistant</a></div>
-        </div>
-        <div class="step">
-          <h3>Press OK on the TV</h3>
-          <p>Open PleatView on the TV. Home Assistant finds it under Settings → Devices &amp; services: choose Add, then press OK on the TV to allow it. Or type the PIN from the screen.</p>
-          <div class="actions"><a class="button quiet small" href="https://my.home-assistant.io/redirect/config_flow_start/?domain=pleatview">Set up by address</a></div>
-        </div>
+          <div class="actions">
+            <a class="button primary" href="technical.html#install">See the install steps</a>
+            <a class="button quiet" href="technical.html#home-assistant">See what it does</a>
+          </div>
+        </article>
       </div>
-      <div class="setup-shot">
-        <figure><img src="img/screens/setup.webp" width="1920" height="1080" loading="lazy" alt="PleatView's setup screen with a six-digit PIN and a QR code"></figure>
-        <div>
-          <p>The TV shows its PIN and a QR code. The code opens the TV's own page on your phone, which adds it to Home Assistant without typing.</p>
-          <p class="note"><strong>Using the Marketplace?</strong> Until PleatView is in its catalogue, Home Assistant asks you to connect a GitHub account once before it adds PleatView from GitHub.</p>
-        </div>
-      </div>
-      <div class="linux-install" id="linux">
-        <div>
-          <h3 class="with-logo"><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><svg class="platform-icon" aria-hidden="true"><use href="#i-linux"/></svg>On a Raspberry Pi or a mini PC <em class="tag">Beta</em></h3>
-          <p>PleatView for Linux runs on a Raspberry Pi 4 or 5 with the 64-bit Raspberry Pi OS, and on Ubuntu with an Intel or AMD processor. Open a terminal on it, or connect with SSH, and paste these two lines. They pick the right package for the computer.</p>
-        </div>
-        <pre><code>wget -O /tmp/pleatview.deb https://github.com/Hustlesman/pleatview/releases/latest/download/pleatview_$(dpkg --print-architecture).deb
-sudo apt install /tmp/pleatview.deb</code></pre>
-        <p>To open PleatView whenever the computer starts, run <code>pleatview-kiosk autostart</code> on a desktop and restart, or <code>sudo pleatview-kiosk enable</code> without one (Raspberry Pi OS Lite, Ubuntu Server). Then add the integration and pair as above. The same two lines update it. The <a href="https://github.com/Hustlesman/pleatview/tree/main/linux#readme">Linux guide</a> has the details.</p>
-      </div>
-      <p class="matrix-foot">No Home Assistant? The PleatView Console <span class="when-soon">is coming soon</span><span class="when-live">runs screens without it</span>. <a href="#pricing">See plans</a></p>
     </div>
   </section>
 
-  <section class="section" id="tested">
+  <!-- 7. For your IT team -->
+  <section class="section" id="it">
     <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Tested on</span>
-        <h2>Real devices, every Home Assistant release</h2>
-        <p>Each release runs an automated test on a TV, a phone and a tablet against a real Home Assistant. It covers pairing, dashboards, kiosk mode, notifications, video, cameras, Webpage dashboards, sign-ins, standby, restarts, frozen pages and updates. The Linux app gets the same kind of test in Docker, and is checked by hand on a Raspberry Pi.</p>
-      </div>
-      <div class="matrix">
-        <div class="table-card">
-          <h3>TVs</h3>
-          <table>
-            <thead><tr><th>Device</th><th>Result</th></tr></thead>
-            <tbody>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-googletv"/></svg><div>Google TV, Android TV 16<small>Emulator, every release</small></div></div></td><td><span class="state pass">Compatible</span></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-tv"/></svg><div>Fire TV Stick, 3rd generation<small>Fire OS 7.7 (Android 9). Pictures in notifications don't animate before Android 10.</small></div></div></td><td><span class="state pass">Compatible</span><small>42-hour soak test, no crashes</small></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-googletv"/></svg><div>Chromecast with Google TV (HD)<small>Android TV 14, 1.4 GB</small></div></div></td><td><span class="state pass">Compatible</span><small>42-hour soak test, no crashes</small></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-googletv"/></svg><div>Xiaomi TV Box S, 2nd generation<small>Google TV. Reported by a user: walls of many video streams need <a href="https://github.com/Hustlesman/pleatview/blob/main/docs/render-on-home-assistant.md">Render on Home Assistant</a></small></div></div></td><td><span class="state pass">Works</span><small>Reported</small></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-tv"/></svg><div>KONKA TV with Google TV<small>Reported by a user running twelve screens</small></div></div></td><td><span class="state pass">Works</span><small>Reported</small></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-googletv"/></svg><div>Google TV Streamer</div></div></td><td><span class="state planned">Planned</span></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-tv"/></svg><div>Samsung (Tizen), LG (webOS)<small>As a web app</small></div></div></td><td><span class="state planned">On the roadmap</span></td></tr>
-            </tbody>
-          </table>
+      <div class="pass-on">
+        <div>
+          <h2>For your IT team</h2>
+          <p>Your IT team checks a product before you buy it. Send them the technical page. It answers their first questions.</p>
+          <p class="address"><a href="technical.html">pleatview.hustlesman.com/technical.html</a></p>
         </div>
-        <div class="table-card">
-          <h3>Phones, tablets and computers</h3>
-          <table>
-            <thead><tr><th>Device</th><th>Result</th></tr></thead>
-            <tbody>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><div>Android phones and tablets<small>Android 11 and 16 emulators, Galaxy S23</small></div></div></td><td><span class="state pass">Compatible</span><small>From Google Play in the beta</small></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><div>Chromebook<small>The Android app on ChromeOS</small></div></div></td><td><span class="state testing">Testing</span></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><div>Raspberry Pi 5<small>Raspberry Pi OS 13, 64-bit, on a monitor and a Sony TV</small></div></div></td><td><span class="state pass">Compatible</span><small>Beta. Checked by hand, sound over HDMI</small></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><div>Raspberry Pi 4<small>Raspberry Pi OS, 64-bit, 2 GB or more</small></div></div></td><td><span class="state testing">Testing</span></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><div>Raspberry Pi Zero 2 W<small><a href="https://github.com/Hustlesman/pleatview/blob/main/light/README.md">PleatView Light</a>, Raspberry Pi OS Lite: plays dashboards Home Assistant renders, 1080p</small></div></div></td><td><span class="state pass">Compatible</span><small>Checked by hand</small></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-ubuntu"/></svg><div>Ubuntu mini PC<small>Ubuntu 24.04, Intel or AMD (x86-64)</small></div></div></td><td><span class="state beta">Beta</span><small>Checked in a container</small></td></tr>
-              <tr><td><div class="device"><svg class="platform-icon" aria-hidden="true"><use href="#i-handheld"/></svg><div>iPhone and iPad<small>In Safari, then as an app</small></div></div></td><td><span class="state planned">On the roadmap</span></td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="table-card">
-          <h3 class="with-logo"><svg class="platform-icon" aria-hidden="true"><use href="#i-homeassistant"/></svg>Home Assistant</h3>
-          <table>
-            <thead><tr><th>Version</th><th>Result</th></tr></thead>
-            <tbody>
-              <tr><td>2026.11<small>Current release</small></td><td><span class="state pass">Compatible</span><small>Installs from the Marketplace</small></td></tr>
-              <tr><td>2026.10</td><td><span class="state pass">Compatible</span></td></tr>
-              <tr><td>2025.1<small>Oldest supported</small></td><td><span class="state pass">Compatible</span></td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-      <p class="matrix-foot">Last run on 12 November 2026 against Home Assistant 2026.11.1; the Raspberry Pi 5 on 6 November and the Pi Zero 2 W on 12 November by hand. The full list of checks is in the <a href="https://github.com/Hustlesman/pleatview/blob/main/docs/test-plan.md">test plan</a>. Run it on something else? <a href="https://github.com/Hustlesman/pleatview/issues/new?template=device_report.yml">Tell us how it went</a>, and it goes in the table.</p>
-    </div>
-  </section>
-
-  <section class="section" id="trust">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Made by Hustlesman</span>
-        <h2>Open, local and yours</h2>
-      </div>
-      <div class="trust">
-        <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></span>
-          <h3>Open source</h3>
-          <p>The app and the integration are on <a href="https://github.com/Hustlesman/pleatview">GitHub</a> under the MIT License. GitHub Actions builds, signs and attests each release from its tagged code, so anyone can check where an APK came from.</p>
-        </article>
-        <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>
-          <h3>Local with Home Assistant</h3>
-          <p>With Home Assistant there is no cloud service, no account and no tracking. The screen talks to your Home Assistant on your network, and to other sites only when your dashboards show them.</p>
-        </article>
-        <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg></span>
-          <h3>Sign-ins stay on the TV</h3>
-          <p>With Home Assistant, passwords for web dashboards are encrypted with the TV's keystore, offered only to their own site, and never sent to Home Assistant. Read the <a href="privacy.html">privacy policy</a>.</p>
-        </article>
+        <ul class="ticks">
+          <li><a href="technical.html#platforms">Platforms and versions</a></li>
+          <li><a href="technical.html#connect">How the screens connect</a></li>
+          <li><a href="technical.html#security">Security and data</a></li>
+          <li><a href="technical.html#access">Single sign-on, SAML and SCIM</a></li>
+          <li><a href="technical.html#compare">The plans, line by line</a></li>
+          <li><a href="technical.html#tested">Tested devices</a></li>
+          <li><a href="technical.html#hosting">Hosting and self-hosting</a></li>
+          <li><a href="technical.html#open-source">Open source and signed releases</a></li>
+        </ul>
+        <a class="button primary" href="technical.html">Open the technical page</a>
       </div>
     </div>
   </section>
@@ -738,11 +431,11 @@ sudo apt install /tmp/pleatview.deb</code></pre>
       <div class="support">
         <div>
           <h2>Support PleatView</h2>
-          <p>PleatView with Home Assistant is free, and it stays free and open source. If it's useful to you, chip in towards test devices and app-store fees. Bug reports and ideas help just as much. Donations go through Stripe and show as Hustlesman on your statement.</p>
+          <p>PleatView with Home Assistant is free, and it stays free and open source. A donation helps to pay for test devices and app store fees. Bug reports and ideas help as much. Donations go through Stripe and show as Hustlesman on your statement.</p>
         </div>
         <div class="actions">
           <a class="button primary" href="https://donate.stripe.com/cNifZg4Wudug46O4X38Ra00">Donate</a>
-          <a class="button quiet" href="https://github.com/Hustlesman/pleatview/issues">Share feedback</a>
+          <a class="button quiet" href="https://github.com/Hustlesman/pleatview/issues">Send feedback</a>
         </div>
       </div>
     </div>
@@ -758,10 +451,14 @@ sudo apt install /tmp/pleatview.deb</code></pre>
       <p class="legal">Google Play and the Google Play logo are trademarks of Google LLC. Amazon, Amazon Appstore and their logos are trademarks of Amazon.com, Inc. or its affiliates.</p>
     </div>
     <nav aria-label="Footer">
-      <a href="#install">Install</a>
-      <a href="#ideas">Ideas</a>
       <a href="#pricing">Pricing</a>
-      <a href="#compare">Compare</a>
+      <a href="console.html">For business</a>
+      <a href="technical.html">Technical</a>
+      <a href="security.html">Security</a>
+      <a href="switching.html">Switching</a>
+      <a href="technical.html#compare">Compare</a>
+      <a href="technical.html#install">Install</a>
+      <a href="technical.html#ideas">Ideas</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
       <a href="terms.html">Terms</a>
