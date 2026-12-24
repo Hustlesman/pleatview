@@ -22,6 +22,7 @@
 <script src="prices.js" defer></script>
 <script src="rail.js" defer></script>
 <script src="clip.js" defer></script>
+<script src="try.js" defer></script>
 </head>
 <body class="shell home">
 <svg class="sprite" aria-hidden="true" focusable="false">
@@ -106,32 +107,32 @@
         <p>The same apps work on every screen. You choose the content.</p>
       </div>
       <div class="cards stack">
-        <article class="feature">
+        <article class="feature" data-scene="reception" data-short="Reception" data-says="the reception of an office, with the meetings of the day.">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg></span>
           <h3>Receptions and offices</h3>
           <p>Welcome your visitors. Show the meetings of the day and the results of the team.</p>
         </article>
-        <article class="feature">
+        <article class="feature" data-scene="cafe" data-short="Cafe" data-says="a cafe at lunch time.">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M9 20v-6h6v6"/></svg></span>
           <h3>Shops and cafes</h3>
           <p>Show menus, prices and offers. Change them at set times, in one shop or in all your shops.</p>
         </article>
-        <article class="feature">
+        <article class="feature" data-scene="notices" data-short="School" data-says="a school corridor, with the notices of the day.">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10l10-5 10 5-10 5zM6 12.5V17c2 2 10 2 12 0v-4.5M22 10v6"/></svg></span>
           <h3>Schools</h3>
           <p>Show notices, timetables and events in each corridor. Send one emergency message to all screens at the same time.</p>
         </article>
-        <article class="feature">
+        <article class="feature" data-scene="clinic" data-short="Clinic" data-says="a waiting room, with the opening hours.">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span>
           <h3>Clinics and waiting rooms</h3>
           <p>Show opening hours, health notices and directions. The front desk keeps them correct.</p>
         </article>
-        <article class="feature">
+        <article class="feature" data-scene="workshop" data-short="Workshop" data-says="a workshop, with live figures.">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 16v-5M11 16V6M16 16v-8M21 16v-3"/></svg></span>
           <h3>Workshops and control rooms</h3>
           <p>Show dashboards, cameras and live data for weeks. The screens recover from faults without help.</p>
         </article>
-        <article class="feature">
+        <article class="feature" data-scene="photo" data-short="Home">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg></span>
           <h3>Homes</h3>
           <p>Show the family calendar in the kitchen and the door camera on the TV.</p>
@@ -190,13 +191,31 @@
           <p>An editor changes content. An operator manages screens and schedules. An owner manages people and sites.</p>
         </article>
       </div>
-      <figure class="console-shot panel">
-        <picture>
-          <source srcset="img/console-screens-dark.webp" media="(prefers-color-scheme: dark)">
-          <img src="img/console-screens-light.webp" width="1440" height="540" loading="lazy" decoding="async" alt="The Screens page of the Console: six screens, all online, each with its site, its content, its health, model, PleatView version and network. The battery of one tablet is low.">
-        </picture>
-        <figcaption>A real screenshot: the Screens page of the Console, with the six screens of a demo clinic.</figcaption>
-      </figure>
+      <div class="demo panel" id="day">
+        <div class="demo-head">
+          <div>
+            <h3><span data-with-script hidden>Try it: one</span><span data-no-script>One</span> day at a school</h3>
+            <p>Three screens, each with its own schedule. <span data-with-script hidden>Move the time, or put rain in the forecast.</span></p>
+          </div>
+          <div class="demo-controls" data-with-script hidden>
+            <label class="switch"><input type="checkbox" role="switch" data-rain><span>Rain at lunch <em class="tag plan">Pro</em></span></label>
+            <button type="button" class="button quiet small" data-play>Play the day</button>
+          </div>
+        </div>
+        <div class="seen">
+          <figure><div class="glass" data-scene="notices"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#notices"/></svg></div><figcaption><strong>Entrance</strong><span>Today at school</span></figcaption></figure>
+          <figure><div class="glass" data-scene="timetable"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#timetable"/></svg></div><figcaption><strong>Corridor</strong><span>Timetable</span></figcaption></figure>
+          <figure><div class="glass" data-scene="lunch"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#lunch"/></svg></div><figcaption><strong>Canteen</strong><span>Lunch menu</span></figcaption></figure>
+        </div>
+        <div class="lanes">
+          <p class="rain" aria-hidden="true"><b>Rain</b></p>
+          <div class="lane"><strong>Entrance</strong><ul><li data-from="7" data-to="9" data-scene="welcome" style="--a:7;--b:9"><b>Good morning</b><span class="vh">, 07:00 to 09:00</span></li><li data-from="9" data-to="15" data-scene="notices" style="--a:9;--b:15"><b>Today at school</b><span class="vh">, 09:00 to 15:00</span></li><li data-from="15" data-to="16.5" data-scene="buses" style="--a:15;--b:16.5"><b>Buses home</b><span class="vh">, 15:00 to 16:30</span></li><li data-from="17" data-to="20" data-scene="evening" style="--a:17;--b:20"><b>Open evening</b><span class="vh">, 17:00 to 20:00</span></li></ul></div>
+          <div class="lane"><strong>Corridor</strong><ul><li data-from="7" data-to="12" data-scene="timetable" style="--a:7;--b:12"><b>Timetable</b><span class="vh">, 07:00 to 12:00</span></li><li data-from="12" data-to="14" data-scene="clubs" style="--a:12;--b:14"><b>Lunch clubs</b><span class="vh">, 12:00 to 14:00</span></li><li data-from="14" data-to="16.5" data-scene="timetable" style="--a:14;--b:16.5"><b>Timetable</b><span class="vh">, 14:00 to 16:30</span></li><li data-from="17" data-to="20" data-scene="evening" style="--a:17;--b:20"><b>Open evening</b><span class="vh">, 17:00 to 20:00</span></li></ul></div>
+          <div class="lane"><strong>Canteen</strong><ul><li data-from="7" data-to="9" data-scene="breakfast" style="--a:7;--b:9"><b>Breakfast club</b><span class="vh">, 07:00 to 09:00</span></li><li data-from="9" data-to="14" data-scene="lunch" style="--a:9;--b:14"><b>Lunch menu</b><span class="vh">, 09:00 to 14:00</span></li><li data-from="17" data-to="20" data-scene="evening" style="--a:17;--b:20"><b>Open evening</b><span class="vh">, 17:00 to 20:00</span></li></ul></div>
+          <div class="axis"><output data-clock data-with-script hidden>10:00</output><div class="hours" aria-hidden="true"><span style="--a:6">06</span><span style="--a:8">08</span><span style="--a:10">10</span><span style="--a:12">12</span><span style="--a:14">14</span><span style="--a:16">16</span><span style="--a:18">18</span><span style="--a:20">20</span></div><input type="range" min="6" max="20.5" step="0.25" value="10" aria-label="The time of day" data-with-script hidden></div>
+        </div>
+        <p class="demo-note">A drawing of the schedules, not the Console itself. <a class="detail" href="console.html">See a real screenshot</a></p>
+      </div>
       <div class="section-foot">
         <a class="button quiet small" href="console.html">See the page for business</a>
         <a class="detail" href="technical.html#formats">In detail: content and formats</a>
@@ -268,6 +287,7 @@
         <input type="radio" name="bill" id="bill-monthly"><label for="bill-monthly">Billed monthly</label>
       </fieldset>
       <label class="currency-pick" hidden>Prices in <select data-currency-pick aria-label="Currency"><option value="usd">US dollars (USD)</option><option value="nzd">New Zealand dollars (NZD)</option><option value="aud">Australian dollars (AUD)</option><option value="gbp">Pounds (GBP)</option><option value="eur">Euros (EUR)</option></select></label>
+      <label class="count" data-with-script hidden>For <output data-count>10 screens</output><input type="range" id="screens" min="0" max="19" value="7" aria-label="How many screens"></label>
       </div>
 
       <div class="plans three">
@@ -289,6 +309,7 @@
           <header><h3>Standard</h3></header>
           <p class="price"><small data-sign>US$</small><span class="yearly" data-price="standard:yearly">5.50</span><span class="monthly" data-price="standard:monthly">6.50</span></p>
           <p class="per">for each screen for a month, <span class="yearly">billed yearly</span><span class="monthly">billed monthly</span>. Signage for one site or many sites.</p>
+          <p class="total" data-total data-with-script hidden><strong></strong><span></span></p>
           <ul class="ticks">
             <li>Content library, playlists and schedules</li>
             <li>Layouts, page builder and touch pages</li>
@@ -308,6 +329,7 @@
           <header><em class="tag plan">30-day trial</em><h3>Pro</h3></header>
           <p class="price"><small data-sign>US$</small><span class="yearly" data-price="pro:yearly">9</span><span class="monthly" data-price="pro:monthly">11</span></p>
           <p class="per">for each screen for a month, <span class="yearly">billed yearly</span><span class="monthly">billed monthly</span>. All of Standard, and:</p>
+          <p class="total" data-total data-with-script hidden><strong></strong><span></span></p>
           <ul class="ticks">
             <li>Video walls</li>
             <li>Content approval</li>

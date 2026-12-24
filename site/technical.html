@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="style.css">
 <script src="prices.js" defer></script>
 <script src="rail.js" defer></script>
+<script src="try.js" defer></script>
 </head>
 <body class="shell">
 <svg class="sprite" aria-hidden="true" focusable="false">
@@ -122,7 +123,8 @@
         <h2>The screens connect out</h2>
         <p>With the Console, each connection starts at the screen. You open no port at a site.</p>
       </div>
-      <figure class="flow panel">
+      <div class="flow-panel panel">
+      <figure class="flow">
         <div class="node"><strong>Screens at your sites</strong><span>The PleatView app. Each screen has its own key.</span></div>
         <div class="link"><span>Out, TLS, port 443</span></div>
         <div class="node main"><strong>PleatView Console</strong><span>Content, schedules, people and records.</span></div>
@@ -130,6 +132,16 @@
         <div class="node"><strong>Your people</strong><span>A browser on a computer, a tablet or a phone.</span></div>
         <figcaption class="vh">Screens connect out to the Console on port 443 with TLS. Your people use the Console from a browser with HTTPS.</figcaption>
       </figure>
+      <div class="flow-try" id="cut" hidden>
+        <div class="glass" data-scene="notices"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#notices"/></svg></div>
+        <div class="flow-says" role="status"><strong>Connected</strong><span>The screen shows its content and sends its records.</span></div>
+        <dl>
+          <div><dt>The time at the site</dt><dd data-when>Monday, 08:00</dd></div>
+          <div><dt>Records that wait on the screen</dt><dd data-waits>0</dd></div>
+        </dl>
+        <button type="button" class="button quiet">Stop the connection</button>
+      </div>
+      </div>
       <div class="pair">
         <article class="feature">
           <h3>With the Console</h3>

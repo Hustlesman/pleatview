@@ -374,6 +374,12 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 /* ---- Pricing: a toolbar, then the plans as columns of one panel ----------------------- */
 
 .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 12px; }
+/* The price for your number of screens: a slider beside the billing switch, a line on each plan (try.js). */
+.count { display: inline-flex; align-items: center; gap: 10px; font: 600 13px/1.2 var(--body); color: var(--muted); }
+.count output { width: 7.4em; white-space: nowrap; color: var(--text); font-variant-numeric: tabular-nums; }
+.count input { width: 190px; }
+.plan .total { display: grid; gap: 1px; padding: 9px 12px; border-radius: 9px; background: var(--inset); font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.plan .total strong { font-size: 15px; color: var(--text); }
 /* The billing switch, as a segmented control. */
 .billing { border: 0; margin: 0; padding: 2px; display: inline-flex; border-radius: 8px; background: var(--secondary); }
 .billing input { position: absolute; opacity: 0; pointer-events: none; }
@@ -629,6 +635,106 @@ body:has(#install:target) .jump a[href="#install"], body:has(#tested:target) .ju
 .signup[data-country="other"] .soon-strip.for-other { display: flex; margin-top: 0; }
 button.link { background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; font: inherit; cursor: pointer; }
 
+/* ---- Parts to try (try.js): screens drawn as glass, and the controls that change them --- */
+
+[hidden] { display: none !important; }
+.glass { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 7px; background: #050709; perspective: 900px; box-shadow: 0 0 0 4px #1a252b, 0 0 0 5px rgb(255 255 255 / .07), 0 10px 22px -10px rgb(16 24 32 / .45); }
+.glass > svg, .glass > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; font-family: var(--body); }
+.glass.over { position: absolute; inset: 0; border-radius: 0; box-shadow: none; perspective: 1400px; }
+/* A new picture opens from three pleats, as the hero screen does on load. */
+.folds { position: absolute; inset: 0; }
+.folds > div { position: absolute; inset: 0; animation: fold-in 0.42s cubic-bezier(0.2, 0.75, 0.2, 1) both; }
+.folds > div:nth-child(1) { clip-path: inset(0 66.6% 0 0); transform-origin: 0 50%; --fold: -38deg; }
+.folds > div:nth-child(2) { clip-path: inset(0 33.3% 0 33.3%); transform-origin: 50% 50%; --fold: 38deg; animation-delay: 0.05s; }
+.folds > div:nth-child(3) { clip-path: inset(0 0 0 66.6%); transform-origin: 100% 50%; --fold: -38deg; animation-delay: 0.1s; }
+.folds svg, .folds img { width: 100%; height: 100%; object-fit: cover; display: block; font-family: var(--body); }
+@keyframes fold-in { from { opacity: 0; transform: rotateY(var(--fold)); filter: brightness(0.6); } 40% { opacity: 1; } to { opacity: 1; transform: none; filter: none; } }
+
+/* The places beside the TV: each one a button that shows its screen. Stacked, they are tabs under the TV. */
+.cards.live .feature { cursor: pointer; }
+.cards.live h3 button { all: unset; cursor: pointer; }
+.cards.live h3 button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.cards.live .feature.chosen { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+.places { display: none; }
+
+.demo { margin-top: 12px; padding: 18px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.demo-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; }
+.demo-head h3 { font-size: 16px; }
+.demo-head p { color: var(--muted); font-size: 13px; }
+.demo-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.demo-controls [role="status"] { font-size: 13px; font-weight: 600; }
+.demo-note { font-size: 12px; color: var(--muted); }
+.demo-note .detail { font-size: 12px; min-height: 0; margin-left: 6px; }
+.button.danger { background: var(--bad); color: #fff; }
+.button.danger:hover { background: color-mix(in srgb, var(--bad) 85%, #000); }
+.button.danger:disabled { opacity: 0.5; cursor: default; }
+.switch { display: inline-flex; align-items: center; gap: 9px; min-height: 32px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.switch input { appearance: none; position: relative; width: 36px; height: 20px; margin: 0; border-radius: 99px; background: var(--muted); cursor: pointer; transition: background-color 0.16s ease; }
+.switch input::before { content: ""; position: absolute; left: 3px; top: 3px; width: 14px; height: 14px; border-radius: 50%; background: #fff; transition: transform 0.16s ease; }
+.switch input:checked { background: var(--accent); }
+.switch input:checked::before { transform: translateX(16px); }
+.switch input:focus-visible, .site input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.switch .tag { margin-left: 4px; }
+
+/* A range: a quiet line and a round grip. */
+.demo input[type="range"], .count input { appearance: none; height: 28px; margin: 0; background: none; cursor: pointer; }
+.demo input[type="range"]::-webkit-slider-runnable-track, .count input::-webkit-slider-runnable-track { height: 4px; border-radius: 99px; background: var(--line-strong); }
+.demo input[type="range"]::-moz-range-track, .count input::-moz-range-track { height: 4px; border-radius: 99px; background: var(--line-strong); }
+.demo input[type="range"]::-webkit-slider-thumb, .count input::-webkit-slider-thumb { appearance: none; width: 20px; height: 20px; margin-top: -8px; border: 3px solid var(--panel); border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 2px 5px rgb(16 24 32 / .3); }
+.demo input[type="range"]::-moz-range-thumb, .count input::-moz-range-thumb { box-sizing: border-box; width: 20px; height: 20px; border: 3px solid var(--panel); border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 2px 5px rgb(16 24 32 / .3); }
+.demo input[type="range"]:focus-visible, .count input:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; border-radius: 8px; }
+
+/* A day: three screens, and under them the schedule of each, from 06:00 to 20:30 (14.5 hours). */
+#day { --t: 10; }
+.seen { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; padding: 4px 5px 0; }
+.seen figure { margin: 0; }
+.seen figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 10px; margin-top: 12px; font-size: 13px; }
+.seen figcaption span { color: var(--muted); }
+.lanes { position: relative; display: grid; gap: 6px; --name: 84px; }
+.lane, .axis { display: grid; grid-template-columns: var(--name) minmax(0, 1fr); align-items: center; }
+.lane strong { font-size: 12px; font-weight: 600; color: var(--muted); }
+.lane ul { position: relative; height: 30px; margin: 0; padding: 0; list-style: none; border-radius: 7px; background: var(--inset); }
+.lane li { position: absolute; top: 0; bottom: 0; left: calc((var(--a) - 6) / 14.5 * 100%); width: calc((var(--b) - var(--a)) / 14.5 * 100%); display: flex; align-items: center; padding: 0 9px; overflow: hidden; border-radius: 7px; background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--panel); color: var(--accent); font-size: 12px; white-space: nowrap; transition: background-color 0.2s ease, color 0.2s ease; }
+.lane li b { position: relative; z-index: 1; overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
+.lane li.on { background: var(--accent); color: var(--on-accent); }
+.axis { position: relative; margin-top: 2px; }
+.axis output { font: 650 14px/1 var(--body); font-variant-numeric: tabular-nums; }
+.axis .hours { grid-column: 2; position: relative; height: 40px; }
+.axis .hours span { position: absolute; top: 25px; left: calc((var(--a) - 6) / 14.5 * 100%); transform: translateX(-50%); font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.axis .hours span:first-child { transform: none; }
+.axis input { position: absolute; left: calc(var(--name) - 10px); top: -4px; width: calc(100% - var(--name) + 20px); }
+/* Now: a line down the lanes from the grip. */
+.lanes::after { content: ""; position: absolute; top: 0; bottom: 34px; left: calc(var(--name) + (100% - var(--name)) * (var(--t) - 6) / 14.5); width: 2px; margin-left: -1px; background: var(--accent); box-shadow: 0 0 0 1px var(--panel); pointer-events: none; }
+.rain { position: absolute; z-index: 2; top: 0; bottom: 42px; left: calc(var(--name) + (100% - var(--name)) * 6 / 14.5); width: calc((100% - var(--name)) * 2 / 14.5); display: grid; place-items: center; border-radius: 7px; background: repeating-linear-gradient(105deg, #1f5fd6 0 8px, #2d6fe6 8px 16px); color: #fff; font-size: 12px; opacity: 0; transform: scaleY(0.7); transition: opacity 0.2s ease, transform 0.2s ease; pointer-events: none; }
+.wet .rain { opacity: 1; transform: none; }
+
+/* One message, the sites you choose. */
+.sites { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.site { padding: 12px; border-radius: 11px; background: var(--inset); transition: box-shadow 0.2s ease; }
+.site.reached { box-shadow: 0 0 0 2px var(--bad); }
+.site label { display: flex; align-items: center; gap: 9px; min-height: 28px; font-size: 13px; cursor: pointer; }
+.site input { width: 17px; height: 17px; margin: 0; accent-color: var(--accent); }
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; margin-top: 9px; padding: 3px; }
+.tiles .glass { border-radius: 4px; box-shadow: 0 0 0 2px #1a252b; }
+
+/* The connections, and what happens when one stops. */
+.flow-panel { margin-bottom: 12px; }
+.flow-panel .flow { margin: 0; }
+.flow-try { display: grid; grid-template-columns: 170px minmax(0, 1fr) auto auto; align-items: center; gap: 12px 22px; margin-top: 16px; padding: 16px 4px 4px; border-top: 1px solid var(--line); }
+.flow-try .glass { margin: 0 4px; }
+.flow-try .button { min-width: 14em; }
+.flow-says strong { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.flow-says strong::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--good); }
+.flow-says span { color: var(--muted); font-size: 13px; }
+.cut .flow-says strong::before { background: var(--bad); }
+.flow-try dl { margin: 0; display: grid; gap: 4px; font-size: 12px; }
+.flow-try dl div { display: flex; justify-content: space-between; gap: 14px; }
+.flow-try dt { color: var(--muted); }
+.flow-try dd { margin: 0; min-width: 9.5em; text-align: right; font-weight: 650; font-variant-numeric: tabular-nums; }
+.cut .flow .link:not(.back) { color: var(--bad); }
+.cut .flow .link:not(.back)::before { background: repeating-linear-gradient(90deg, var(--bad) 0 6px, transparent 6px 14px); }
+.cut .flow .link:not(.back)::after { border-color: var(--bad); }
+
 /* ---- Narrower windows ------------------------------------------------------------------ */
 
 @media (max-width: 1365px) {
@@ -663,6 +769,11 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
   .band, .enquiry, .pass-on { grid-template-columns: 1fr; }
   .how { grid-template-columns: minmax(0, 1fr); }
   .pass-on .button { justify-self: start; }
+  .cards.live .feature { cursor: auto; }
+  .cards.live .feature.chosen { background: none; box-shadow: none; }
+  .places { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 14px; }
+  .places button { min-height: 36px; padding: 0 13px; border: 0; border-radius: 99px; background: var(--secondary); color: var(--text); font: 600 13px/1 var(--body); cursor: pointer; }
+  .places button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
   .linux-install { grid-template-columns: 1fr; }
 }
 /* Phones: the rail turns into a strip of named tabs under the bar; every control is tall enough
@@ -695,6 +806,27 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
   .hero-item { grid-template-columns: auto minmax(0, 1fr); align-items: start; }
   .hero-item .detail { grid-column: 1 / -1; }
   .flow { flex-direction: column; }
+  .cut .flow .link:not(.back)::before { background: repeating-linear-gradient(var(--bad) 0 6px, transparent 6px 12px); }
+  .flow-try .glass { max-width: 260px; }
+  .count { flex: 1 1 100%; min-height: 44px; }
+  .count input { flex: 1; width: auto; min-width: 0; height: 44px; }
+  .demo { padding: 16px 14px; }
+  .demo-controls .billing { flex-basis: 100%; }
+  .seen { gap: 12px; }
+  .seen figcaption { display: grid; margin-top: 9px; font-size: 12px; line-height: 1.35; }
+  .lanes { --name: 0px; gap: 4px; }
+  .lane, .axis { grid-template-columns: minmax(0, 1fr); }
+  .axis { position: static; margin-top: 0; }
+  .axis output { position: absolute; right: 0; top: 0; }
+  .axis .hours { grid-column: 1; height: 50px; }
+  .axis .hours span { top: 34px; }
+  .demo .axis input[type="range"] { height: 44px; top: auto; bottom: 12px; left: -10px; width: calc(100% + 20px); }
+  .lane li { padding: 0 6px; font-size: 11px; }
+  .lanes::after { top: 20px; bottom: 44px; }
+  .rain { top: 20px; bottom: 54px; }
+  .sites { grid-template-columns: minmax(0, 1fr); }
+  .site label { min-height: 44px; }
+  .switch { min-height: 44px; }
   .flow .link { flex: none; min-height: 44px; padding: 0 0 0 22px; justify-items: start; }
   .flow .link::before { left: 6px; right: auto; top: 4px; bottom: 6px; width: 2px; height: auto; }
   .flow .link::after { right: auto; left: 2px; bottom: 6px; transform: rotate(135deg); }
@@ -760,6 +892,27 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
   .site-nav .button + .button { margin-left: 6px; }
   .platforms { grid-template-columns: 1fr; }
 }
+@media (max-width: 359px) { .billing label { white-space: normal; text-align: center; } }
+/* Where the longest line of a part to try takes two rows, the shorter ones keep the room: nothing moves. */
+@media (max-width: 389px), (min-width: 861px) and (max-width: 1180px) { .plan .total { min-height: 78px; align-content: center; } }
+@media (max-width: 1180px) { .demo-controls [role="status"] { flex: 1 1 100%; } }
+@media (max-width: 640px) { .demo-controls [role="status"] { min-height: 3.2em; } }
+@media (max-width: 1180px) {
+  .flow-try { grid-template-columns: 170px minmax(0, 1fr); }
+  .flow-try > * { grid-column: 2; }
+  .flow-try .glass { grid-area: 1 / 1 / span 3; align-self: start; }
+  .flow-try .button { justify-self: start; }
+  .flow-says { min-height: 4.6em; }
+  .flow-try dl { max-width: 340px; }
+}
+@media (max-width: 860px) {
+  .flow-try { grid-template-columns: minmax(0, 1fr); }
+  .flow-try > *, .flow-try .glass { grid-area: auto; }
+  .flow-says { min-height: 6.2em; }
+}
+@media (max-width: 480px) { .tv figcaption { min-height: 3em; } }
+@media (max-width: 389px) { .seen figcaption span { min-height: 2.7em; } }
+@media (max-width: 359px) { .tv figcaption { min-height: 4.5em; } .demo-controls [role="status"] { min-height: 4.8em; } }
 @media (max-width: 349px) { .site-nav .console-link { display: none; } }
 
 /* ---- Motion: status that glows, panels that rise in, controls that ease ---------------- */
