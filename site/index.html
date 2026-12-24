@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PleatView: every screen, always on, from one place</title>
-<meta name="description" content="PleatView turns TVs, tablets and small computers into screens that show your content all day. You manage every screen at every site from a browser. Free and open source with Home Assistant. A console for businesses is coming soon.">
+<meta name="description" content="PleatView turns TVs, tablets and small computers into screens that show your content all day. You manage every screen at every site from a browser. Works with Home Assistant. A console for businesses is coming soon.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="PleatView: every screen, always on, from one place">
-<meta property="og:description" content="Always-on screens for businesses, schools, clinics and homes. Free and open source with Home Assistant, with a console for organisations coming soon.">
+<meta property="og:description" content="Always-on screens for businesses, schools, clinics and homes. Works with Home Assistant, with a console for organisations coming soon.">
 <meta property="og:image" content="https://pleatview.hustlesman.com/img/play/feature-graphic.png">
 <meta property="og:url" content="https://pleatview.hustlesman.com/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -21,6 +21,7 @@
 </style>
 <script src="prices.js" defer></script>
 <script src="rail.js" defer></script>
+<script src="clip.js" defer></script>
 </head>
 <body class="shell home">
 <svg class="sprite" aria-hidden="true" focusable="false">
@@ -51,7 +52,7 @@
   <a href="#pricing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5V4h7.5L21 14.5 14.5 21z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg><span>Pricing</span></a>
   <a href="#start"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>How to start</span></a>
   <a href="#it"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>For your IT team</span></a>
-  <a class="end" href="#support"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg><span>Donate</span></a>
+  <a class="end" href="support.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 17h.01"/></svg><span>Support</span></a>
 </nav>
 
 <main>
@@ -61,20 +62,27 @@
       <span class="release"><b data-release="version">v1.0.18</b><span>Released <time data-release="date" datetime="2026-11-12">12 November 2026</time></span></span>
       <h1>Every screen, <em>always on</em>, from one place.</h1>
       <p class="lead">PleatView turns TVs, tablets and small computers into screens that show your content all day. You manage every screen at every site from a browser.<span class="when-soon"> The PleatView Console for organisations opens soon.</span></p>
-      <p class="facts"><span>Free with Home Assistant</span><span>Open source screen apps</span><span>Made by Hustlesman</span></p>
+      <p class="facts"><span>Works with Home Assistant</span><span>Signed software only</span><span>Made by Hustlesman</span></p>
     </div>
     <div class="actions">
       <a class="button primary when-soon" href="console.html#early-access">Ask for early access</a>
       <a class="button primary when-live" href="console.html#early-access">Start a 30-day trial</a>
       <a class="button quiet" href="#pricing">See the prices</a>
     </div>
+    <figure class="hero-clip">
+      <div class="clip">
+        <video src="img/screens-that-react.mp4" poster="img/screens-that-react.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="An animation of a cafe with three screens in its window. In the morning they show the menu. It starts to rain, and every screen shows an offer of hot soup. The doorbell rings, and one screen shows the van at the door. Then the sun is back, and so is the menu."></video>
+        <button type="button" hidden aria-label="Play the animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="to-play" d="M8 5v14l11-7z"/><path class="to-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+      </div>
+      <figcaption><strong>Screens that react.</strong> Home Assistant tells PleatView that it rains, or that someone is at the door. Your screens change, and then change back. <a class="detail" href="technical.html#ideas">Ideas for your screens</a></figcaption>
+    </figure>
     <div class="hero-item">
       <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8-7.5 9.5-4.4-1.5-7.5-4.9-7.5-9.5V6z"/><path d="M12 8.2l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/></svg></span>
       <div>
         <h2>Using AI to protect against AI</h2>
-        <p>We use AI to attack our own software before attackers do. Then we repair what it finds. The tests attack a test copy, apart from the live service.</p>
+        <p>We test our own software with AI, the way an attacker would.<br>Last AI penetration test completed: 16 to 21 December 2026. No open findings.</p>
       </div>
-      <a class="detail" href="technical.html#ai-tests">In detail: the AI security tests</a>
+      <a class="detail" href="security.html">Security in plain words</a>
     </div>
   </section>
 
@@ -136,8 +144,8 @@
       <span><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><strong>Android TV</strong></span>
       <span><svg class="platform-icon" aria-hidden="true"><use href="#i-tv"/></svg><strong>Fire TV</strong></span>
       <span><svg class="platform-icon" aria-hidden="true"><use href="#i-android"/></svg><strong>Android</strong> tablets and phones</span>
-      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-linux"/></svg><strong>Linux</strong> mini PCs <em class="tag">Beta</em></span>
-      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><strong>Raspberry Pi</strong> <em class="tag">Beta</em></span>
+      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-linux"/></svg><strong>Linux</strong> mini PCs</span>
+      <span><svg class="platform-icon" aria-hidden="true"><use href="#i-raspberrypi"/></svg><strong>Raspberry Pi</strong></span>
       <span class="more"><a href="technical.html#platforms">Versions and tested devices</a></span>
     </div>
   </div>
@@ -201,7 +209,7 @@
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">Safe and dependable</span>
-        <h2>Made to stay on. Open to inspection.</h2>
+        <h2>Made to stay on, and to stay safe.</h2>
         <p>Six facts for the people who approve the decision. Your IT team can examine each fact.</p>
       </div>
       <div class="trust six">
@@ -221,9 +229,9 @@
           <p>The Console cannot install unsigned software on a screen. Each update comes from one fixed place, and the screen checks its signature.</p>
         </article>
         <article class="feature">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></span>
-          <h3>Open source screen apps</h3>
-          <p>The apps on your screens are open source. Your IT team, or any other person, can read the code.</p>
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5M12 14.5v2.5"/></svg></span>
+          <h3>Your secrets are encrypted</h3>
+          <p>Each organisation has its own encryption key. It protects the sign-in passwords and the cloud folder access that you store.</p>
         </article>
         <article class="feature">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.500V7a4 4 0 0 1 8 0v3.5"/></svg></span>
@@ -264,9 +272,9 @@
 
       <div class="plans three">
         <article class="feature plan">
-          <header><em class="tag free">Free and open source</em><h3>With Home Assistant</h3></header>
+          <header><em class="tag free">Free</em><h3>With Home Assistant</h3></header>
           <p class="price"><small data-sign>US$</small>0</p>
-          <p class="per">for every screen. Open source, on your own network. It stays free.</p>
+          <p class="per">for every screen, on your own network. It stays free.</p>
           <ul class="ticks">
             <li>Dashboards that stay on</li>
             <li>Cameras and video, also in a corner of the screen</li>
@@ -381,7 +389,7 @@
         </article>
         <article class="way free" id="home-assistant">
           <span class="anchor" id="install"></span>
-          <em class="tag free">Free and open source</em>
+          <em class="tag free">Free</em>
           <h3>For your home: free with Home Assistant</h3>
           <p>A free integration adds each screen to Home Assistant. Your dashboards stay on, and your automations show cameras, video and messages.</p>
           <ol class="todo">
@@ -419,24 +427,9 @@
           <li><a href="technical.html#compare">The plans, line by line</a></li>
           <li><a href="technical.html#tested">Tested devices</a></li>
           <li><a href="technical.html#hosting">Hosting and self-hosting</a></li>
-          <li><a href="technical.html#open-source">Open source and signed releases</a></li>
+          <li><a href="technical.html#releases">Signed releases</a></li>
         </ul>
         <a class="button primary" href="technical.html">Open the technical page</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="support">
-    <div class="wrap">
-      <div class="support">
-        <div>
-          <h2>Support PleatView</h2>
-          <p>PleatView with Home Assistant is free, and it stays free and open source. A donation helps to pay for test devices and app store fees. Bug reports and ideas help as much. Donations go through Stripe and show as Hustlesman on your statement.</p>
-        </div>
-        <div class="actions">
-          <a class="button primary" href="https://donate.stripe.com/cNifZg4Wudug46O4X38Ra00">Donate</a>
-          <a class="button quiet" href="https://github.com/Hustlesman/pleatview/issues">Send feedback</a>
-        </div>
       </div>
     </div>
   </section>
@@ -446,7 +439,6 @@
   <div class="wrap">
     <div>
       <p class="made">PleatView is made by Hustlesman.</p>
-      <p>PleatView with Home Assistant is free and open source under the MIT License.</p>
       <p>Latest release <span data-release="version">v1.0.18</span>, <time data-release="date" datetime="2026-11-12">12 November 2026</time>.</p>
       <p class="legal">Google Play and the Google Play logo are trademarks of Google LLC. Amazon, Amazon Appstore and their logos are trademarks of Amazon.com, Inc. or its affiliates.</p>
     </div>
@@ -464,7 +456,6 @@
       <a href="terms.html">Terms</a>
       <a href="https://github.com/Hustlesman/pleatview/blob/main/ROADMAP.md">Roadmap</a>
       <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
-      <a href="https://donate.stripe.com/cNifZg4Wudug46O4X38Ra00">Donate</a>
     </nav>
     <p class="fine">© 2026 Hustlesman. PleatView is not affiliated with Home Assistant, Nabu Casa, Google, Amazon, Raspberry Pi, Canonical, LG or Samsung. Their names and logos are trademarks of their owners, shown only to say what PleatView runs on. Linux® is the registered trademark of Linus Torvalds. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. The videos in the screenshots are Blender Foundation open movies: <a href="https://caminandes.com">Caminandes: Gran Dillama</a> (© 2013), Big Buck Bunny (© 2008) and Sintel (© 2010), CC BY 3.0, and Spring (© 2019), CC BY 4.0.</p>
   </div>

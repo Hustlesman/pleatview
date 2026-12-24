@@ -40,12 +40,12 @@
 <!-- Keep the contact address readable without JavaScript (Cloudflare email obfuscation). -->
 <!--email_off-->
   <h1>Support</h1>
-  <p class="muted">PleatView is a free, open-source project by Hustlesman. Here's how to get help.</p>
+  <p class="muted">How to get help with PleatView and Home Assistant.</p>
 
   <div class="box">
     <strong>Setting up?</strong> Follow the <a href="https://github.com/Hustlesman/pleatview#install">install guide</a>: three steps, no computer needed for the TV.<br>
     <strong>Something wrong?</strong> <a href="https://github.com/Hustlesman/pleatview/issues/new">Open an issue on GitHub</a>.<br>
-    <strong>Something private</strong> (privacy, a donation, a security problem)? Email <a href="mailto:privacy@hustlesman.com">privacy@hustlesman.com</a>.
+    <strong>Something private</strong> (privacy or a security problem)? Email <a href="mailto:privacy@hustlesman.com">privacy@hustlesman.com</a>.
   </div>
 
   <h2>Common questions</h2>
@@ -63,7 +63,7 @@
   <p>Yes. Get PleatView from the Amazon Appstore: search for PleatView on the TV, or <a href="https://www.amazon.com.au/dp/B0HR2T6VWM">open it on Amazon</a>. Fire TV sticks on Fire OS 7 run Android 9, where pictures in notifications show their first frame instead of animating. Amazon signs its version itself, so to move between it and the download from this site, uninstall the other first; Home Assistant then asks for the new PIN and keeps the settings.</p>
 
   <h3>Does it work on a Raspberry Pi or a Linux PC?</h3>
-  <p>Yes, in beta. PleatView for Linux runs on a Raspberry Pi 4 or 5 with the 64-bit Raspberry Pi OS, and on Ubuntu mini PCs with an Intel or AMD processor. Home Assistant pairs and controls it like a TV. To install it, run these two lines in a terminal on it:</p>
+  <p>Yes. PleatView for Linux runs on a Raspberry Pi 4 or 5 with the 64-bit Raspberry Pi OS, and on Ubuntu mini PCs with an Intel or AMD processor. Home Assistant pairs and controls it like a TV. To install it, run these two lines in a terminal on it:</p>
   <pre><code>wget -O /tmp/pleatview.deb https://github.com/Hustlesman/pleatview/releases/latest/download/pleatview_$(dpkg --print-architecture).deb
 sudo apt install /tmp/pleatview.deb</code></pre>
   <p>The <a href="technical.html#linux">install section</a> and the <a href="https://github.com/Hustlesman/pleatview/tree/main/linux#readme">Linux guide</a> cover starting it with the computer. Sign-ins for dashboards behind a password aren't in the Linux app yet.</p>
@@ -106,15 +106,7 @@ sudo apt install /tmp/pleatview.deb</code></pre>
     <li>your Home Assistant version,</li>
     <li>what you did, what you expected, and what happened instead.</li>
   </ul>
-  <p>PleatView is maintained in spare time. We reply as soon as we can, usually within a few days.</p>
-
-  <h2>Donations</h2>
-  <p>PleatView is free, and every feature stays free for everyone. If it's useful to you, you can <a href="https://donate.stripe.com/cNifZg4Wudug46O4X38Ra00">chip in</a> towards test devices and app-store fees.</p>
-  <ul>
-    <li>Donations are voluntary gifts. They don't buy features, priority support or anything else.</li>
-    <li>They are processed by Stripe and appear as <strong>Hustlesman</strong> on your card statement.</li>
-    <li>Donated by mistake, or the wrong amount? Email <a href="mailto:privacy@hustlesman.com">privacy@hustlesman.com</a> within 30 days for a full refund.</li>
-  </ul>
+  <p>We reply as soon as we can, usually within a few days.</p>
 
 <!--/email_off-->
 </div>
@@ -123,7 +115,6 @@ sudo apt install /tmp/pleatview.deb</code></pre>
   <div class="wrap">
     <div>
       <p class="made">PleatView is made by Hustlesman.</p>
-      <p>Free and open source under the MIT License.</p>
     </div>
     <nav aria-label="Footer">
       <a href="/">Home</a>

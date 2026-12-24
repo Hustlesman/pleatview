@@ -15,7 +15,7 @@
 
 PleatView turns TVs, tablets, Raspberry Pis and computers into screens that stay on and
 show what you choose. This repository holds the apps (Google TV, Android TV, Fire TV,
-Android phones and tablets, and in beta Linux mini PCs and the Raspberry Pi:
+Android phones and tablets, Linux mini PCs and the Raspberry Pi:
 [PleatView for Linux](linux/README.md)) and the Home Assistant integration that controls
 them. Free and open source. Made by Hustlesman.
 
@@ -88,7 +88,7 @@ The download always serves the newest signed release from
 [GitHub Releases](https://github.com/Hustlesman/pleatview/releases). Android 7.0 or newer; see
 [Tested on](#tested-on) for the devices.
 
-**On a Raspberry Pi or a Linux mini PC** (beta): PleatView for Linux runs on a Raspberry Pi
+**On a Raspberry Pi or a Linux mini PC:** PleatView for Linux runs on a Raspberry Pi
 4 or 5 with the 64-bit Raspberry Pi OS, and on Ubuntu with an Intel or AMD processor. In a
 terminal on it (or over SSH), these two lines download the package for the computer and
 install it; run them again to update:
@@ -171,9 +171,10 @@ casting and notifications need the integration.
 Every release runs `tools/e2e/run.py` on a TV against a real Home Assistant: pairing,
 dashboards, kiosk mode, notifications, video, cameras, Webpage dashboards, sign-ins,
 standby, a Home Assistant restart, a frozen page and an update in place. Last run on
-5 November 2026; [the test plan](docs/test-plan.md) lists every check. The Linux app gets
-the same kind of run, `tools/e2e/linux.py`, in Docker on a virtual screen (15 checks, all
-passing on 12 November), and is checked by hand on a Raspberry Pi 5.
+24 December 2026; [the test plan](docs/test-plan.md) lists every check. The Linux app gets
+the same kind of run, `tools/e2e/linux.py`, in Docker on a virtual screen (17 checks, all
+passing on 24 December), and is checked by hand on a Raspberry Pi 4 and 5 and an Ubuntu
+mini PC.
 
 | Device | Result |
 | --- | --- |
@@ -182,13 +183,14 @@ passing on 12 November), and is checked by hand on a Raspberry Pi 5.
 | Android 11 phone (Galaxy S10 emulator, 360 dp, a 2020 WebView; 5 Nov) | 🟢 Compatible, checked by hand |
 | Fire TV Stick 3rd gen, Fire OS 7.7 (Android 9) | 🟢 Compatible. Animated pictures show their first frame before Android 10. 42-hour soak test: no crashes |
 | Chromecast with Google TV (HD), Android TV 14, 1.4 GB | 🟢 Compatible. 42-hour soak test: no crashes |
-| Raspberry Pi 5 (4 GB), Raspberry Pi OS 13 with its desktop, on a monitor and a Sony TV (6 Nov) | 🟢 Compatible, checked by hand (beta): pairing, dashboards, notifications, video with sound over HDMI, cameras, Webpage dashboards, standby, restarts and starting at login. Not checked yet: HDMI-CEC with a TV, touch screens |
-| Raspberry Pi 4, Raspberry Pi OS 64-bit | 🟡 Testing |
-| Ubuntu 24.04, x86-64 | 🟡 Beta, checked in a container; a real mini PC is next |
+| Raspberry Pi 5 (4 GB), Raspberry Pi OS 13 with its desktop, on a monitor and a Sony TV (6 Nov) | 🟢 Compatible, checked by hand: pairing, dashboards, notifications, video with sound over HDMI, cameras, Webpage dashboards, standby, restarts and starting at login. Not checked yet: HDMI-CEC with a TV, touch screens |
+| Raspberry Pi 4, Raspberry Pi OS 64-bit | 🟢 Compatible, checked by hand |
+| Ubuntu mini PC, Ubuntu 24.04, x86-64 | 🟢 Compatible, checked by hand |
 
 | Home Assistant | Result |
 | --- | --- |
-| 2026.11 (current release) | 🟢 Compatible. Installs from the Marketplace without a GitHub account |
+| 2026.12 (current release) | 🟢 Compatible. Installs from the Marketplace without a GitHub account |
+| 2026.11 | 🟢 Compatible |
 | 2026.10 | 🟢 Compatible |
 | 2025.1 (oldest supported) | 🟢 Compatible |
 
@@ -396,7 +398,7 @@ for a permanent display.
 
 ```
 android/                    Kotlin app (no Compose, no AppCompat; WebView + Media3 ExoPlayer)
-linux/                      Electron app for Linux mini PCs and the Raspberry Pi (beta)
+linux/                      Electron app for Linux mini PCs and the Raspberry Pi
 custom_components/pleatview Home Assistant integration (no extra requirements)
 docs/protocol.md            The HTTP/SSE API between the two
 tests/                      Integration tests with a fake TV that speaks the real protocol
@@ -446,7 +448,7 @@ back to the local debug key. The app bundle for Google Play is
 
 ## Limitations
 
-- Android TVs (Google TV, Android TV, Fire TV), Android phones and tablets, and in beta
+- Android TVs (Google TV, Android TV, Fire TV), Android phones and tablets, and
   Linux. LG webOS and Samsung Tizen need a separate web client, which is on the roadmap.
 - The Linux app's own screen is in English only (the phone page and the integration are
   translated).
@@ -469,10 +471,22 @@ Help, common questions and contact details are on the
 [support page](https://pleatview.hustlesman.com/support.html). Report security problems
 privately as described in [SECURITY.md](SECURITY.md).
 
+## Donations
+
 PleatView is free and open source, and every feature stays free for everyone. If it's
-useful to you, you can [chip in](https://donate.stripe.com/cNifZg4Wudug46O4X38Ra00) towards test devices and app-store fees
-(payments go through Stripe and appear as Hustlesman). Bug reports and ideas help just as
-much. The app has the same link as a QR code under *Support PleatView* in its menu.
+useful to you, you can [chip in](https://donate.stripe.com/cNifZg4Wudug46O4X38Ra00) towards test devices and app-store fees.
+Bug reports and ideas help just as much. The app has the same link as a QR code under
+*Support PleatView* in its menu.
+
+- **Donations are voluntary gifts.** They don't buy features, priority support or anything else.
+- **Stripe processes them,** under its own terms and privacy policy. They appear as
+  **Hustlesman** on your card statement.
+- **Donated by mistake, or the wrong amount?** Email privacy@hustlesman.com within 30 days
+  for a full refund.
+- **What we receive:** your email address, the amount, and your name or message if you give
+  them. We use this only to send receipts, reply to you and keep the records the law
+  requires. We never see your full card details. To have your record deleted, except what
+  we're required to keep, email privacy@hustlesman.com.
 
 ## License
 

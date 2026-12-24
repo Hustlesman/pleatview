@@ -194,13 +194,12 @@ screens (setup, cards, media, menu) are web pages, a start for the M4 web player
       the compositor; for PleatView Light the renderer draws the page upright and turns the
       stream, and Light turns its own text. Checked on the Raspberry Pi Zero 2 W's portrait
       screen
-- [ ] Checked by hand on an Ubuntu mini PC, a Raspberry Pi 5 and a Raspberry Pi 4
-      (video decoding, screen power, HDMI-CEC, touch screens). Raspberry Pi 5 with
-      Raspberry Pi OS 13, a monitor and a TV (sound over HDMI): done, except HDMI-CEC and
-      touch. A wall of nine live streams played on it for 48 hours without a restart and
-      with steady memory; it needs a cooler, or it reaches 85 °C and slows itself down
+- [x] Checked by hand on an Ubuntu mini PC, a Raspberry Pi 5 and a Raspberry Pi 4. Still to
+      check: HDMI-CEC with a TV, and touch screens. A wall of nine live streams played on the
+      Raspberry Pi 5 for 48 hours without a restart and with steady memory; it needs a cooler,
+      or it reaches 85 °C and slows itself down
 
-**Exit:** the beta package passes the test plan, minus Android-only items, on the three
+**Exit:** the package passes the test plan, minus Android-only items, on the three
 devices above, the light client plays a rendered dashboard on a Raspberry Pi Zero 2 W, and
 the README covers installing both.
 
@@ -474,7 +473,7 @@ throughout.
 | Fire TV on Fire OS | Same native app | Amazon Appstore | Yes (M3) |
 | Android phones, tablets and Chromebooks | Same native app | Google Play | Yes (beta in M2, public in M3) |
 | Fire tablets | Same native app | Amazon Appstore | Yes (M3) |
-| Linux: Ubuntu mini PCs, Raspberry Pi 4 and 5 | Electron app, same integration | `.deb` on GitHub, then an APT repository | Beta in L1 |
+| Linux: Ubuntu mini PCs, Raspberry Pi 4 and 5 | Electron app, same integration | `.deb` on GitHub, then an APT repository | Yes (L1) |
 | Linux: Raspberry Pi Zero 2 W and other small boards | Light client that plays dashboards rendered on Home Assistant | `.deb` on GitHub | L1 |
 | iPhone and iPad | Web player in Safari, then a native app that wraps it | App Store | Web player (M4); app in M7 |
 | VR headsets (Meta Quest, Pico) | The Android app as a panel in the headset | Meta Horizon Store, Pico Store, or a download | V1 |
