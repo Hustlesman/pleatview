@@ -12,7 +12,7 @@
     const use = document.createElementNS(SVG, "use");
     svg.setAttribute("viewBox", "0 0 320 180");
     svg.setAttribute("aria-hidden", "true");
-    use.setAttribute("href", `img/scenes.svg#${scene}`);
+    use.setAttribute("href", `img/scenes.svg#${encodeURIComponent(scene)}`);  // (a name, never markup)
     svg.append(use);
     return svg;
   }
