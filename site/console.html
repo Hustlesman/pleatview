@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-console="soon" data-plans="closed">
+<html lang="en" data-console="live" data-plans="closed">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -60,7 +60,7 @@
     </div>
     <div class="actions">
       <a class="button primary when-soon" href="#early-access">Ask for early access</a>
-      <a class="button primary when-live" href="#early-access">Start a 30-day trial</a>
+      <a class="button primary when-live" href="signup.html">Start a 30-day trial</a>
       <a class="button quiet" href="get-started.html">See how it works</a>
       <a class="button quiet" href="#talk">Talk to us</a>
     </div>
@@ -273,14 +273,14 @@
       <div class="section-head">
         <span class="kicker">Plans and prices</span>
         <h2>One price for each screen, each month</h2>
-        <p>Two plans, with prices in <span data-currency-name>US dollars</span>. The prices exclude GST and VAT<span class="when-soon">, and they apply when the Console opens</span>.<span class="when-live plans-closed"> You cannot buy a plan yet. Start with a trial.</span> For 250 screens or more, for partners and for your own server, talk to us about Enterprise.</p>
+        <p>Two plans, with prices in <span data-currency-name>US dollars</span>. <span data-tax>The prices exclude GST and VAT.</span><span class="when-soon"> They apply when the Console opens.</span><span class="when-live"> Sign-up is open for organisations in New Zealand and Australia.</span><span class="when-live plans-closed"> You cannot buy a plan yet. Start with a trial.</span> For 250 screens or more, for partners and for your own server, talk to us about Enterprise.</p>
         <label class="currency-pick" hidden>Prices in <select data-currency-pick aria-label="Currency"><option value="usd">US dollars (USD)</option><option value="nzd">New Zealand dollars (NZD)</option><option value="aud">Australian dollars (AUD)</option><option value="gbp">Pounds (GBP)</option><option value="eur">Euros (EUR)</option></select></label>
       </div>
       <div class="plans two">
         <article class="feature plan">
           <header><h3>Standard</h3></header>
           <p class="price"><small data-sign>US$</small><span data-price="standard:yearly">5.50</span></p>
-          <p class="per">for each screen for a month, billed yearly. <span class="alt" data-price="standard:monthly" data-with-sign>US$6.50</span> billed monthly.</p>
+          <p class="per">for each screen for a month<span data-plus-gst hidden> + GST</span>, billed yearly. <span class="alt" data-price="standard:monthly" data-with-sign>US$6.50</span> billed monthly.</p>
           <ul class="ticks">
             <li>Content, playlists, layouts and schedules</li>
             <li>Emergency messages and proof of play</li>
@@ -291,7 +291,7 @@
         <article class="feature plan pro">
           <header><em class="tag plan">30-day trial</em><h3>Pro</h3></header>
           <p class="price"><small data-sign>US$</small><span data-price="pro:yearly">9</span></p>
-          <p class="per">for each screen for a month, billed yearly. <span class="alt" data-price="pro:monthly" data-with-sign>US$11</span> billed monthly.</p>
+          <p class="per">for each screen for a month<span data-plus-gst hidden> + GST</span>, billed yearly. <span class="alt" data-price="pro:monthly" data-with-sign>US$11</span> billed monthly.</p>
           <ul class="ticks">
             <li>All of Standard</li>
             <li>Video walls and content approval</li>
@@ -317,7 +317,7 @@
         <li>Try the Console free on 2 screens.</li>
         <li>Each new organisation gets 30 days of Pro on a maximum of 5 screens.</li>
         <li>If a payment is late, your screens stay on.</li>
-        <li>The prices are in <span data-currency-name>US dollars</span> and exclude GST and VAT. We add them where they apply.</li>
+        <li>The prices are in <span data-currency-name>US dollars</span>. <span data-tax>The prices exclude GST and VAT.</span></li>
       </ul>
       <div class="section-foot">
         <a class="button quiet small" href="/#pricing">See the contents of each plan</a>
@@ -397,7 +397,7 @@
           <div class="next" aria-live="polite">
             <strong>What happens next</strong>
             <p class="for-early when-soon">We send you an email when the Console opens. We keep your details for a maximum of one year.</p>
-            <p class="for-early when-live">We reply by email and tell you how to start. Each new organisation gets 30 days of Pro on a maximum of 5 screens.</p>
+            <p class="for-early when-live">Use this if your organisation is not in New Zealand or Australia. We send you an email when we can host you. In New Zealand and Australia, <a href="signup.html">start a trial now</a>.</p>
             <p class="for-talk">We read your message and reply by email. Use this for questions, for Enterprise, and for work with us as an installer or a reseller.</p>
             <p class="for-self">Self-hosting is on request only. Tell us where you want to operate the Console and why. We reply by email.</p>
           </div>
@@ -407,7 +407,7 @@
           <form id="enquiry-form" data-gate="https://forms.hustlesman.com">
             <fieldset class="choice">
               <legend>What is the subject?</legend>
-              <div><input type="radio" name="kind" id="kind-early" value="early_access" checked><label for="kind-early"><span class="when-soon">Early access</span><span class="when-live">Start a trial</span><small class="when-soon">We tell you when the Console opens.</small><small class="when-live">30 days of Pro on a maximum of 5 screens.</small></label></div>
+              <div><input type="radio" name="kind" id="kind-early" value="early_access" checked><label for="kind-early"><span class="when-soon">Early access</span><span class="when-live">A different country</span><small class="when-soon">We tell you when the Console opens.</small><small class="when-live">Not New Zealand or Australia.</small></label></div>
               <div><input type="radio" name="kind" id="kind-talk" value="talk"><label for="kind-talk">Talk to us<small>Questions, Enterprise and partners.</small></label></div>
               <div><input type="radio" name="kind" id="kind-self" value="self_host"><label for="kind-self">Self-hosting<small>The Console on your own server.</small></label></div>
             </fieldset>
@@ -443,7 +443,7 @@
                 </label>
                 <textarea id="f-message" name="message" maxlength="4000" aria-describedby="f-message-help"></textarea>
                 <span class="help" id="f-message-help">
-                  <span class="for-early">For example, the purpose of the screens and the number of sites.</span>
+                  <span class="for-early"><span class="when-live">Your country, the purpose</span><span class="when-soon">For example, the purpose</span> of the screens and the number of sites.</span>
                   <span class="for-talk">Tell us your question, or your needs for Enterprise or as a partner.</span>
                   <span class="for-self">For example, your own data centre or your own cloud account. Tell us why self-hosting is necessary.</span>
                 </span>
@@ -463,7 +463,7 @@
               <button class="button primary" type="submit">
                 <span class="label-idle">
                   <span class="for-early when-soon">Ask for early access</span>
-                  <span class="for-early when-live">Ask for a trial</span>
+                  <span class="for-early when-live">Send your request</span>
                   <span class="for-talk">Send message</span>
                   <span class="for-self">Ask about self-hosting</span>
                 </span>
@@ -480,7 +480,7 @@
             <h3 class="for-talk">Thank you. We have your message.</h3>
             <h3 class="for-self">Thank you. We have your request.</h3>
             <p class="for-early when-soon">We send an email to your address when the Console opens.</p>
-            <p class="for-early when-live">We reply by email and tell you how to start your trial.</p>
+            <p class="for-early when-live">We send you an email when we can host you.</p>
             <p class="for-talk">We reply by email to your address.</p>
             <p class="for-self">We reply by email about the Console on your own server.</p>
             <div class="actions"><a class="button quiet small" href="/#pricing">See the plans</a><a class="button quiet small" href="/">Go to the home page</a></div>
