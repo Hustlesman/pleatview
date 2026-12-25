@@ -22,6 +22,7 @@
 <script src="enquiry.js" defer></script>
 <script src="prices.js" defer></script>
 <script src="rail.js" defer></script>
+<script src="try.js" defer></script>
 </head>
 <body class="shell">
 <header class="topbar">
@@ -97,6 +98,30 @@
         <article class="feature"><h3>Emergency messages</h3><p>Send one message to every screen in the organisation, or to the sites you choose. The message stays until a person clears it.</p></article>
         <article class="feature"><h3>Proof of play</h3><p>A record of the content that each screen showed, with the time and the duration.</p></article>
         <article class="feature"><em class="tag plan">Pro</em><h3>Approval, video walls and your own tools</h3><p>Make changes wait for an approver. Join screens into one picture. Control the Console with API tokens, and connect Home Assistant.</p></article>
+      </div>
+      <div class="demo panel" id="message" hidden>
+        <div class="demo-head">
+          <div>
+            <h3>Try it: one message to the sites you choose</h3>
+            <p>Choose the message and the sites. Then send it. An owner, an operator or a safety officer can do this.</p>
+          </div>
+        </div>
+        <div class="demo-controls">
+          <fieldset class="billing">
+            <legend class="vh">The message</legend>
+            <input type="radio" name="what" id="what-1" value="evacuate" checked><label for="what-1">Evacuate now</label>
+            <input type="radio" name="what" id="what-2" value="lockdown"><label for="what-2">Lockdown</label>
+            <input type="radio" name="what" id="what-3" value="storm"><label for="what-3">Severe weather</label>
+          </fieldset>
+          <button type="button" class="button danger" data-send>Send the message</button>
+          <p role="status"></p>
+        </div>
+        <div class="sites" role="group" aria-label="The sites">
+          <div class="site"><label><input type="checkbox" checked><strong>Harbour Street</strong></label><div class="tiles"><div class="glass" data-scene="reception"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#reception"/></svg></div><div class="glass" data-scene="cafe"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#cafe"/></svg></div><div class="glass" data-scene="workshop"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#workshop"/></svg></div></div></div>
+          <div class="site"><label><input type="checkbox" checked><strong>North Park</strong></label><div class="tiles"><div class="glass" data-scene="clinic"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#clinic"/></svg></div><div class="glass" data-scene="reception"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#reception"/></svg></div><div class="glass" data-scene="cafe"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#cafe"/></svg></div></div></div>
+          <div class="site"><label><input type="checkbox"><strong>Airport Road</strong></label><div class="tiles"><div class="glass" data-scene="workshop"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#workshop"/></svg></div><div class="glass" data-scene="reception"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#reception"/></svg></div><div class="glass" data-scene="clinic"><svg viewBox="0 0 320 180" aria-hidden="true"><use href="img/scenes.svg#clinic"/></svg></div></div></div>
+        </div>
+        <p class="demo-note">A drawing: no message goes to a real screen.</p>
       </div>
     </div>
   </section>
