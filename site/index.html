@@ -70,13 +70,44 @@
       <a class="button primary when-live" href="signup.html">Start a 30-day trial</a>
       <a class="button quiet" href="#pricing">See the prices</a>
     </div>
-    <figure class="hero-clip">
-      <div class="clip">
-        <video src="img/screens-that-react.mp4" poster="img/screens-that-react.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="An animation of a cafe with three screens in its window. In the morning they show the menu. It starts to rain, and every screen shows an offer of hot soup. The doorbell rings, and one screen shows the van at the door. Then the sun is back, and so is the menu."></video>
-        <button type="button" hidden aria-label="Play the animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="to-play" d="M8 5v14l11-7z"/><path class="to-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+    <div class="hero-clip reel" role="group" aria-label="Four short clips">
+      <div class="slides">
+        <figure class="slide on" id="new-price">
+          <div class="clip">
+            <video src="img/clips/new-price.mp4" poster="img/clips/new-price.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="A cafe's menu card with a new price taped over the old one. A phone in a hand shows the price list in the Console, and the price of a flat white changes from 5.50 to 5.80. Then both screens on the cafe's wall show the new price."></video>
+            <button type="button" hidden aria-label="Play the clip"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="to-play" d="M8 5v14l11-7z"/><path class="to-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+          </div>
+          <figcaption><strong>A new price.</strong> Change your price list on your phone. Every screen that shows it follows within a minute.</figcaption>
+        </figure>
+        <figure class="slide" id="lunch-menu">
+          <div class="clip">
+            <video src="img/clips/lunch-menu.mp4" data-poster="img/clips/lunch-menu.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="A football in the goal on a Saturday at half past eleven. Beside it, the two screens on a cafe's wall change to the lunch menu by themselves. A phone in a hand shows the week's schedule in the Console."></video>
+            <button type="button" hidden aria-label="Play the clip"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="to-play" d="M8 5v14l11-7z"/><path class="to-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+          </div>
+          <figcaption><strong>The lunch menu, on time.</strong> Set the week once. Your screens change from breakfast to lunch by themselves, wherever you are.</figcaption>
+        </figure>
+        <figure class="slide" id="out-of-the-oven">
+          <div class="clip">
+            <video src="img/clips/out-of-the-oven.mp4" data-poster="img/clips/out-of-the-oven.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Croissants fresh from the oven, and a phone's camera that takes their picture. In the Console, the picture is sent to two screens for an hour. The screens on the cafe's wall show the croissants, and then the menu is back."></video>
+            <button type="button" hidden aria-label="Play the clip"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="to-play" d="M8 5v14l11-7z"/><path class="to-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+          </div>
+          <figcaption><strong>Just out of the oven.</strong> Take a photo. Pick your screens, and for how long. After that, your menu is back.</figcaption>
+        </figure>
+        <figure class="slide" id="screens-that-react">
+          <div class="clip">
+            <video src="img/screens-that-react.mp4" data-poster="img/screens-that-react.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="An animation of a cafe with three screens in its window. In the morning they show the menu. It starts to rain, and every screen shows an offer of hot soup. The doorbell rings, and one screen shows the van at the door. Then the sun is back, and so is the menu."></video>
+            <button type="button" hidden aria-label="Play the clip"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="to-play" d="M8 5v14l11-7z"/><path class="to-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+          </div>
+          <figcaption><strong>Screens that react.</strong> The Console follows the weather forecast. Home Assistant tells PleatView that someone is at the door. Your screens change, and then change back. <a class="detail" href="technical.html#ideas">Ideas for your screens</a></figcaption>
+        </figure>
       </div>
-      <figcaption><strong>Screens that react.</strong> The Console follows the weather forecast. Home Assistant tells PleatView that someone is at the door. Your screens change, and then change back. <a class="detail" href="technical.html#ideas">Ideas for your screens</a></figcaption>
-    </figure>
+      <nav class="picks" aria-label="Choose a clip">
+        <a href="#new-price" aria-current="true">A new price</a>
+        <a href="#lunch-menu">The lunch menu</a>
+        <a href="#out-of-the-oven">Out of the oven</a>
+        <a href="#screens-that-react">Screens that react</a>
+      </nav>
+    </div>
     <div class="hero-item">
       <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8-7.5 9.5-4.4-1.5-7.5-4.9-7.5-9.5V6z"/><path d="M12 8.2l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/></svg></span>
       <div>
