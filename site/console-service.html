@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PleatView Console, hosted: what the service is</title>
+<meta name="description" content="What PleatView Console includes, plan by plan, its limits and what it doesn&#x27;t offer.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="shell">
+<header class="topbar">
+  <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
+  <span class="crumb">Service description</span>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/#console">For business</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="technical.html#home-assistant">Home Assistant</a>
+    <a href="technical.html">Technical</a>
+    <a href="support.html">Support</a>
+    <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+    <a class="button primary small" href="/#start">Get PleatView</a>
+    <a class="button quiet small console-link" href="console.html">Console</a>
+  </nav>
+</header>
+<nav class="rail" aria-label="Pages">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg><span>Home</span></a>
+  <a href="console.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg><span>Console</span></a>
+  <a href="technical.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/><circle cx="18" cy="12" r="2"/></svg><span>Technical</span></a>
+  <a href="support.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 17h.01"/></svg><span>Support</span></a>
+  <a href="privacy.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg><span>Privacy</span></a>
+  <a href="terms.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span>Terms</span></a>
+  <a class="end" href="https://github.com/Hustlesman/pleatview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>GitHub</span></a>
+</nav>
+<main>
+<div class="prose">
+<!-- Keep the contact address readable without JavaScript (Cloudflare email obfuscation). -->
+<!--email_off-->
+<h1>PleatView Console, hosted: what the service is</h1>
+<p>Last updated: 28 December 2026</p>
+<p>What the hosted PleatView Console includes, plan by plan, its limits, where it runs, and what it doesn't offer.</p>
+<h2>The service</h2>
+<ul>
+<li><strong>PleatView Console</strong> manages screens from one place: sites, screens, content (pictures, web pages, dashboards, video clips), playlists, layouts, schedules, emergency messages, and the people who do each.</li>
+<li><strong>Screens keep playing</strong> the content they already hold, for weeks, if they lose the connection. Schedules carry on for up to a week on screens that show the console's own pages. Content that lives elsewhere (YouTube, streams, cameras, other websites) needs its own connection.</li>
+<li><strong>Sign-in</strong> is with a Hustlesman account: a password, an authenticator app or passkeys, or an organisation's own sign-in on the plans that have it.</li>
+<li><strong>For organisations in New Zealand and Australia.</strong> Not for households: the free PleatView apps are for those.</li>
+</ul>
+<h2>Plans</h2>
+<div class="table-card"><table>
+<thead><tr><th>Plan</th><th>Screens</th><th>Includes</th></tr></thead>
+<tbody>
+<tr><td><strong>Free</strong></td><td>up to 2</td><td>Screens, layouts, schedules, triggers by <em>Show now</em>, emergency messages, offline playback, proof of play</td></tr>
+<tr><td><strong>Standard</strong></td><td>as many as you buy</td><td>The same</td></tr>
+<tr><td><strong>Pro</strong></td><td>as many as you buy</td><td>Also: API tokens and MCP, cloud folders, saved sign-ins, video walls, content flows, Home Assistant, trigger links, weather triggers, content approval, timelapses, single sign-on by OpenID Connect or SAML, SCIM, sending the activity log to your SIEM, limiting access to your own networks, roles at sites</td></tr>
+<tr><td><strong>Enterprise</strong></td><td>250 or more, or by agreement</td><td>What Pro has, at a price and on terms agreed with us. Also partners and resellers, white label, and running the console yourself (New Zealand only for now)</td></tr>
+</tbody>
+</table></div>
+<p><strong>Prices,</strong> per screen a month:</p>
+<div class="table-card"><table>
+<thead><tr><th></th><th>New Zealand, paid yearly (plus GST)</th><th>New Zealand, paid monthly (plus GST)</th><th>Australia, paid yearly</th><th>Australia, paid monthly</th></tr></thead>
+<tbody>
+<tr><td>Standard</td><td>NZ$9</td><td>NZ$11</td><td>A$8</td><td>A$9.50</td></tr>
+<tr><td>Pro</td><td>NZ$15</td><td>NZ$18</td><td>A$13</td><td>A$15.50</td></tr>
+<tr><td>Enterprise</td><td>Talk to us</td><td>Talk to us</td><td>Talk to us</td><td>Talk to us</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>In New Zealand,</strong> GST (15%) is added: NZ$11 becomes NZ$12.65.</li>
+<li><strong>In Australia,</strong> paid plans are for businesses registered for GST, with an ABN. No GST is added, unless some of your screens or people are in New Zealand: then New Zealand's GST (15%) is. A business that isn't registered can use the Free plan and the trial.</li>
+<li><strong>A yearly plan is paid up front:</strong> Standard in New Zealand is NZ$108 plus GST a screen for the year.</li>
+</ul>
+<p><strong>Paid plans are subscriptions.</strong> They renew each year or month until you cancel, which you can do at any time in <em>Settings, Plan, Invoices and card</em>. Your plan then runs to the end of what you've paid for. We email your owners a month before a yearly plan renews, then 14 days before, then a week before.</p>
+<p><strong>The trial:</strong> 30 days of Pro on up to 5 screens, once for each organisation and each card. It needs a card checked by your bank, and nothing is charged. When it ends, the organisation moves to Free unless it chooses a plan. Nothing is deleted.</p>
+<p><strong>Seats:</strong></p>
+<ul>
+<li>A screen uses a seat while it's paired and has been seen in the last 30 days.</li>
+<li>Renderers, previews and the web app's live view don't use seats.</li>
+<li>Past your seats, new screens can still be added for 14 days, then wait until you add seats or remove screens.</li>
+<li>Billing, late payment and cancelling are in the Terms' sections 5 and 6.</li>
+</ul>
+<h2>Limits</h2>
+<p><strong>Storage:</strong> what an organisation's library holds, by its plan.</p>
+<div class="table-card"><table>
+<thead><tr><th>Trial</th><th>Free</th><th>Standard</th><th>Pro</th><th>Enterprise</th></tr></thead>
+<tbody>
+<tr><td>2 GB</td><td>100 MB</td><td>2 GB</td><td>5 GB</td><td>5 GB, or what we agree</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Not in our copies yet:</strong> uploaded files, including those in storage you pay extra for, aren't copied off the server (see <em>What it doesn't offer</em>). Keep your originals, and download anything that exists only in the console, such as guests' uploads and timelapses.</li>
+<li><strong>How it's counted:</strong> a GB is 1,000 MB. Each file counts once: at its own size, or at the size of what the console makes from it for screens if that's more. The bin counts. Copies of an item and timelapses don't.</li>
+<li><strong>More storage</strong> on Standard and Pro: up to 20 GB on top of your plan's, added in the console by the GB. It's NZ$2.30 plus GST, or A$2.05, per GB a month, on your plan's invoice.</li>
+<li><strong>Past the limit,</strong> as when a trial moves to Free, everything stays and keeps playing. New files wait until there's room. Nothing is deleted because the library is over its limit.</li>
+</ul>
+<p><strong>Other limits:</strong></p>
+<ul>
+<li><strong>Guests' uploads:</strong> 50 files a day at most through each guest link. They count towards your storage.</li>
+<li><strong>Video:</strong> the console has space for pictures, web pages and short clips. For long video, use YouTube or a stream from your own server: these play from where they are, and use none of your storage.</li>
+<li><strong>Cloud folders</strong> (Pro): the console keeps a copy of each file in your library, and keeps it up to date. The copies count towards your storage.</li>
+</ul>
+<h2>Screens it works with</h2>
+<ul>
+<li><strong>The PleatView app</strong> on Google TV, Android TV and Fire TV, and on Android phones and tablets. It's free. The console needs version 1.1.0 or later: if your app store has an older one, get the app from our website.</li>
+<li><strong>PleatView for Linux</strong> on mini PCs and the Raspberry Pi.</li>
+<li>A screen is added by the code it shows, in the console. Each screen signs in with its own key.</li>
+</ul>
+<h2>Where it runs, and support</h2>
+<ul>
+<li><strong>Kept in Sydney:</strong> the service runs in Sydney, on Oracle Cloud, with hourly copies of its databases in Sydney too. We look after it from New Zealand. Cloudflare's network stands in front, and billing is with Stripe. The Privacy Policy lists each company that handles information, and where.</li>
+<li><strong>Availability:</strong> a target of 99.5% a month on paid plans. Free and trials have none. It doesn't cover outages that hit others too, at a large supplier such as Oracle or Cloudflare, or on the internet between you and Sydney. The Service Level Agreement says how it's measured, what else doesn't count, and the credits (for organisations in New Zealand).</li>
+<li><strong>Support,</strong> in New Zealand business hours: 9 am to 5 pm, Monday to Friday, except public holidays and our summer closedown (from two working days before Christmas Day until the first Monday after Boxing Day). That's about 7 am to 3 pm in Sydney.</li>
+</ul>
+<div class="table-card"><table>
+<thead><tr><th>Plan</th><th>How</th><th>First response</th></tr></thead>
+<tbody>
+<tr><td>Free and trials</td><td>help pages and guides, no personal support</td><td>none</td></tr>
+<tr><td>Standard</td><td>email</td><td>2 business days</td></tr>
+<tr><td>Pro</td><td>email</td><td>1 business day</td></tr>
+<tr><td>Enterprise</td><td>email, and phone for urgent issues</td><td>4 business hours</td></tr>
+</tbody>
+</table></div>
+<h2>What it doesn't offer</h2>
+<ul>
+<li><strong>Round-the-clock support:</strong> business hours only, for now.</li>
+<li><strong>High availability:</strong> it runs on one server. If that's lost, it's rebuilt from the copies. We don't give a time for that until we've shown one.</li>
+<li><strong>Copies of uploaded files:</strong> pictures, clips and other uploads aren't in the copies yet, so losing the server or its disk would lose them. Keep your originals.</li>
+<li><strong>Customers outside New Zealand and Australia,</strong> for now. Your screens and people can be elsewhere.</li>
+<li><strong>Certifications:</strong> none. We follow our own written security controls, drawn from recognised standards, and test them ourselves.</li>
+</ul>
+<h2>Changes</h2>
+<ul>
+<li><strong>Updates:</strong> we improve the service all the time. An update restarts the console without notice, usually for under a minute. Screens keep playing.</li>
+<li><strong>Features:</strong> we won't take away a feature your plan relies on during a term you've paid for without telling you at least 30 days before. If losing it leaves you materially worse off, you can leave and be refunded the unused part (the Terms' section 1).</li>
+</ul>
+<p>This service is provided by Hustlesman Limited (NZBN 9429054102828), under the Terms of Service.</p>
+<!--/email_off-->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p class="made">PleatView is made by Hustlesman.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="technical.html">Technical</a>
+      <a href="security.html">Security</a>
+      <a href="get-started.html">Get started</a>
+      <a href="switching.html">Switching</a>
+      <a href="support.html">Support</a>
+      <a href="https://stats.uptimerobot.com/aONgSuysJG">Service status</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+    </nav>
+    <p class="fine">© 2026 Hustlesman. PleatView is not affiliated with Home Assistant, Nabu Casa, Google, Amazon, LG or Samsung.</p>
+  </div>
+</footer>
+</body>
+</html>

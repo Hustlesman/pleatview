@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PleatView Console: Service Level Agreement</title>
+<meta name="description" content="What PleatView Console&#x27;s paid plans promise about availability, your data and support.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="shell">
+<header class="topbar">
+  <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
+  <span class="crumb">Service Level Agreement</span>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/#console">For business</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="technical.html#home-assistant">Home Assistant</a>
+    <a href="technical.html">Technical</a>
+    <a href="support.html">Support</a>
+    <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+    <a class="button primary small" href="/#start">Get PleatView</a>
+    <a class="button quiet small console-link" href="console.html">Console</a>
+  </nav>
+</header>
+<nav class="rail" aria-label="Pages">
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-6h4v6"/></svg><span>Home</span></a>
+  <a href="console.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg><span>Console</span></a>
+  <a href="technical.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/><circle cx="18" cy="12" r="2"/></svg><span>Technical</span></a>
+  <a href="support.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 17h.01"/></svg><span>Support</span></a>
+  <a href="privacy.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg><span>Privacy</span></a>
+  <a href="terms.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span>Terms</span></a>
+  <a class="end" href="https://github.com/Hustlesman/pleatview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>GitHub</span></a>
+</nav>
+<main>
+<div class="prose">
+<!-- Keep the contact address readable without JavaScript (Cloudflare email obfuscation). -->
+<!--email_off-->
+<h1>PleatView Console: Service Level Agreement</h1>
+<p>Last updated: 28 December 2026</p>
+<p>This agreement is part of the Terms of Service between <strong>Hustlesman Limited</strong> (NZBN 9429054102828), "we", and your organisation. It applies to paid plans on the hosted console. It doesn't cover the Free plan, trials or consoles you run yourself.</p>
+<h2>In short</h2>
+<ul>
+<li><strong>Our target is 99.5% availability a month.</strong> If we miss it, an organisation in New Zealand can claim a credit, within 30 days of the month's end. We don't offer credits in Australia, where the law gives you rights of its own.</li>
+<li><strong>Outages that hit others too don't count against it:</strong> at a large supplier such as Oracle or Cloudflare, or on the internet between you and Sydney. Every other outage counts, apart from the maintenance and the few causes listed below.</li>
+<li><strong>The console runs on one server,</strong> in Sydney. If we lose it, we rebuild from copies made every hour. We don't promise how long that takes.</li>
+<li><strong>Uploaded files aren't in those copies yet.</strong> Keep your originals.</li>
+<li><strong>Support is by email,</strong> in New Zealand business hours.</li>
+<li><strong>Your plan renews by itself</strong> until you cancel (the Terms, sections 5 and 6).</li>
+</ul>
+<h2>Availability</h2>
+<div class="table-card"><table>
+<thead><tr><th>Plan</th><th>Monthly availability target</th></tr></thead>
+<tbody>
+<tr><td>Standard, Pro, Enterprise</td><td>99.5%</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>What counts as available:</strong> owners and operators can sign in to the console and use it, and screens can reach it for their content.</li>
+<li><strong>How it's measured:</strong> checks from outside our servers, every 5 minutes, of three things: the console, signing in, and the content screens fetch. When a check fails, the time until it passes again counts as down. If more than one is down at once, that time counts once. A stop shorter than 5 minutes can fall between two checks and be missed.</li>
+<li><strong>How it's worked out:</strong> the share of the month's minutes (New Zealand time) that weren't down, after leaving out the time under <em>What doesn't count</em>. We work it out to two decimal places and never round up: 99.49% misses the target.</li>
+<li><strong>Where to see it:</strong> the raw results, before anything is left out, are on our <em>Service status</em> page, linked from our website. We keep each month's figures and send them to you if you ask.</li>
+<li><strong>If the checks missed it:</strong> if your organisation was down and the checks didn't see it, tell us. Time that our own records confirm counts for you.</li>
+<li><strong>Our record so far:</strong> the outside checks began on 27 December 2026. A target of 99.5% allows about 3 hours 40 minutes of downtime in a month.</li>
+<li><strong>Updates:</strong> we update the console often, without notice. Each update restarts it, usually for under a minute. We don't leave that time out: it counts whenever a check catches it.</li>
+<li><strong>Where it runs:</strong> one console on one server in Sydney, Australia, on Oracle Cloud, for customers in New Zealand and Australia.</li>
+</ul>
+<p><strong>What screens do while the console is down:</strong></p>
+<ul>
+<li><strong>They keep playing</strong> the pictures, clips and pages they already hold, for weeks.</li>
+<li><strong>Schedules</strong> carry on for up to a week on screens that show the console's own pages. After that, a screen stays on what it's showing. Where the PleatView app plays a single playlist by itself, it stays on that playlist until the console is back.</li>
+<li><strong>Content that lives elsewhere</strong> (YouTube, streams, cameras, other websites) needs its own source to be up.</li>
+<li><strong>Nobody can make changes,</strong> and new emergency messages and triggers don't reach screens.</li>
+</ul>
+<h2>If we lose the server</h2>
+<ul>
+<li><strong>Your data:</strong> we keep encrypted copies of the console's databases away from the server, in Sydney, made every hour. So if the server is lost, you'd normally lose no more than about the last hour of changes (settings, schedules, pages, activity). If a copy fails, an alarm tells us. Until it's fixed, more could be lost.</li>
+<li><strong>Uploaded files aren't in the copies yet:</strong> if the server or its disk is lost or damaged, pictures, clips and other uploaded files can be lost with it, and need uploading again. Keep your originals.</li>
+<li><strong>Getting back:</strong> we rebuild the console from the latest copies as soon as we can. We don't promise a time until we've shown one by rebuilding against the clock. The time it takes counts against availability, unless the cause is one that doesn't count.</li>
+<li><strong>Tested:</strong> we restore from the copies onto a separate server at least every three months, and keep the result.</li>
+</ul>
+<h2>Service credits</h2>
+<p>If we miss the target in a calendar month, and your organisation is in New Zealand, you may claim a credit on that month's fee for the affected organisation:</p>
+<div class="table-card"><table>
+<thead><tr><th>Availability that month</th><th>Credit</th></tr></thead>
+<tbody>
+<tr><td>Below the target, 99.0% or more</td><td>10%</td></tr>
+<tr><td>Below 99.0%, 95.0% or more</td><td>30%</td></tr>
+<tr><td>Below 95.0%</td><td>100%</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>How to claim:</strong> email <a href="mailto:support@hustlesman.com">support@hustlesman.com</a> within 30 days of the month's end, with your organisation's name and the month. You don't need to prove the times: we check them against our record. We reply within 10 business days.</li>
+<li><strong>What it's worked out from:</strong> that month's fee for your plan and any storage you added, before GST. On a yearly plan, it's one twelfth of the year's fee.</li>
+<li><strong>How you get it:</strong> off your next invoice. If no invoice is due within 60 days, as on a yearly plan, or if your plan is ending, we refund it to your card.</li>
+<li><strong>Limits:</strong> a month's credits can't be more than that month's fee.</li>
+<li><strong>Leaving:</strong> if availability falls below 95% in three months running, you may end your plan and be refunded the unused part (the Terms, section 6).</li>
+<li><strong>Credits are what we give for missing the target itself.</strong> They don't limit anything else that these terms or the law give you, and you can still end your plan as the Terms say.</li>
+</ul>
+<h3>If your organisation is in Australia</h3>
+<p>Everything under <em>Service credits</em> above, both the credits and leaving after three bad months, is for organisations in New Zealand. We don't offer service credits in Australia. The 99.5% is our target for you too, and you keep the other ways to leave and be refunded in the Terms' section 6. If the service fails you, the Australian Consumer Law gives you rights of its own:</p>
+<blockquote>
+<p>Our services come with guarantees that cannot be excluded under the Australian Consumer Law. For major failures with the service, you are entitled:</p>
+<ul>
+<li>to cancel your service contract with us; and</li>
+<li>to a refund for the unused portion, or to compensation for its reduced value.</li>
+</ul>
+<p>You are also entitled to be compensated for any other reasonably foreseeable loss or damage. If the failure does not amount to a major failure you are entitled to have problems with the service rectified in a reasonable time and, if this is not done, to cancel your contract and obtain a refund for the unused portion of the contract.</p>
+</blockquote>
+<ul>
+<li><strong>To use those rights,</strong> email <a href="mailto:support@hustlesman.com">support@hustlesman.com</a> and say what went wrong and when.</li>
+<li><strong>How the Terms fit with this:</strong> for services like these, which businesses buy for their work, the Terms' section 14 limits what we owe for breaking one of those guarantees to supplying the services again, or paying the cost of that. It applies only as far as that law lets us, which isn't where relying on it wouldn't be fair or reasonable. It doesn't take away the refund of the unused part after a major failure.</li>
+</ul>
+<h2>What doesn't count against availability</h2>
+<ul>
+<li><strong>Planned maintenance:</strong> we email your owners at least 2 business days ahead. It's at most 4 hours a month, and outside 8 am to 8 pm on weekdays in New Zealand (6 am to 6 pm in Sydney) where we can.</li>
+<li><strong>Restarts for security updates:</strong> when an update needs one, our server restarts by itself at about 3 am in New Zealand (4 am during daylight saving). It usually takes a minute or two, and we don't announce it. Up to 15 minutes of each restart is left out, within the 4 hours a month above. Anything longer counts.</li>
+<li><strong>Outages at large suppliers and networks that affect others too, not only us:</strong> for example at Oracle or Cloudflare, or at a network that carries the internet between you and Sydney. A fault at a supplier that affects only us does count.</li>
+<li><strong>Other causes outside our control,</strong> and only these: a natural disaster, a power failure across a region, or an attack that we couldn't reasonably have stopped.</li>
+<li><strong>Problems on your side:</strong> your networks, devices, screens and content, and the other services you connect (Home Assistant, cloud folders, single sign-on providers, dashboards, weather).</li>
+<li><strong>Organisations that are suspended</strong> under the Terms, or more than 21 days late paying.</li>
+</ul>
+<p><strong>How we decide:</strong> we keep a record of every outage, and add its cause once we've found it. We leave an outage out only when we can show a cause from the list above, such as the supplier's own notice. If we can't, it counts against that month. Ask us about any outage, and we'll tell you the cause and what we based it on.</p>
+<h2>Support</h2>
+<div class="table-card"><table>
+<thead><tr><th>Plan</th><th>How</th><th>First response (business hours)</th></tr></thead>
+<tbody>
+<tr><td>Free and trials</td><td>help pages and guides, no personal support</td><td>none</td></tr>
+<tr><td>Standard</td><td>email</td><td>2 business days</td></tr>
+<tr><td>Pro</td><td>email</td><td>1 business day</td></tr>
+<tr><td>Enterprise</td><td>email, and phone for urgent issues on the number we give you</td><td>4 business hours, urgent issues (screens or the console down) first</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Where to write:</strong> <a href="mailto:support@hustlesman.com">support@hustlesman.com</a>.</li>
+<li><strong>Business hours:</strong> 9 am to 5 pm New Zealand time (about 7 am to 3 pm in Sydney), Monday to Friday, except New Zealand's public holidays and our summer closedown.</li>
+<li><strong>Summer closedown:</strong> it starts two working days before Christmas Day. We're back on the first Monday after Boxing Day, or on the next business day if that Monday is a public holiday. In between, we answer urgent issues only.</li>
+<li><strong>Outside business hours,</strong> our monitoring still alerts us to outages, but we don't promise a response time.</li>
+<li><strong>Partners</strong> (New Zealand only for now) support their own customers, and we support partners as for Enterprise.</li>
+</ul>
+<!--/email_off-->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p class="made">PleatView is made by Hustlesman.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="technical.html">Technical</a>
+      <a href="security.html">Security</a>
+      <a href="get-started.html">Get started</a>
+      <a href="switching.html">Switching</a>
+      <a href="support.html">Support</a>
+      <a href="https://stats.uptimerobot.com/aONgSuysJG">Service status</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+    </nav>
+    <p class="fine">© 2026 Hustlesman. PleatView is not affiliated with Home Assistant, Nabu Casa, Google, Amazon, LG or Samsung.</p>
+  </div>
+</footer>
+</body>
+</html>
