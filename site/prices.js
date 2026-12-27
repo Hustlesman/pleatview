@@ -7,11 +7,11 @@
 (function () {
   "use strict";
   var TABLE = {
-    usd: { sign: "US$", name: "US dollars", tax: "The prices exclude GST and VAT.", standard: ["5.50", "6.50"], pro: ["9", "11"] },
-    nzd: { sign: "NZ$", name: "New Zealand dollars", tax: "We add GST (15%).", standard: ["9", "11"], pro: ["15", "18"] },
-    aud: { sign: "A$", name: "Australian dollars", tax: "We add no GST for an Australian business that is registered for GST and has no screens in New Zealand.", standard: ["8", "9.50"], pro: ["13", "15.50"] },
-    gbp: { sign: "£", name: "pounds", tax: "The prices exclude VAT.", standard: ["4", "5"], pro: ["7", "8.50"] },
-    eur: { sign: "€", name: "euros", tax: "The prices exclude VAT.", standard: ["5", "6"], pro: ["8", "9.50"] }
+    usd: { sign: "US$", name: "US dollars", tax: "The prices exclude GST and VAT.", standard: ["5.50", "6.50"], pro: ["9", "11"], storage: ["1.35", "1.35"] },
+    nzd: { sign: "NZ$", name: "New Zealand dollars", tax: "We add GST (15%).", standard: ["9", "11"], pro: ["15", "18"], storage: ["2.30", "2.30"] },
+    aud: { sign: "A$", name: "Australian dollars", tax: "We add no GST for an Australian business that is registered for GST and has no screens in New Zealand.", standard: ["8", "9.50"], pro: ["13", "15.50"], storage: ["2.05", "2.05"] },
+    gbp: { sign: "£", name: "pounds", tax: "The prices exclude VAT.", standard: ["4", "5"], pro: ["7", "8.50"], storage: ["1.10", "1.10"] },
+    eur: { sign: "€", name: "euros", tax: "The prices exclude VAT.", standard: ["5", "6"], pro: ["8", "9.50"], storage: ["1.25", "1.25"] }
   };
 
   function local() {
@@ -32,7 +32,7 @@
     each("[data-currency-name]", function (el) { el.textContent = t.name; });
     each("[data-tax]", function (el) { el.textContent = t.tax; });
     each("[data-plus-gst]", function (el) { el.hidden = currency !== "nzd"; });
-    each("[data-price]", function (el) {  // "standard:yearly"
+    each("[data-price]", function (el) {  // "standard:yearly"; "storage" (a GB for a month: the same yearly)
       var parts = el.getAttribute("data-price").split(":");
       el.textContent = (el.hasAttribute("data-with-sign") ? t.sign : "") + t[parts[0]][parts[1] === "monthly" ? 1 : 0];
     });
