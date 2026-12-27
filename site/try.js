@@ -150,33 +150,98 @@
     at();
   }
 
-  // Home: the prices for the number of screens, from the prices on the plans.
-  const count = document.getElementById("screens");
-  if (count) {
-    const STEPS = [1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40, 50, 75, 100, 150, 200, 250];
+  // Home: the prices for the number of screens, from the prices on the plans. The slider goes from 1 to 250 (or
+  // more) by the same share each step, so 2, 10 and 100 are as easy to find; it holds on to the common numbers.
+  const slider = document.getElementById("screens");
+  if (slider) {
+    const COMMON = [2, 5, 10, 25, 50, 100, 250], MOST = 250;
     const section = document.getElementById("pricing");
-    const shown = section.querySelector("[data-count]");
+    const [says, count, presets] = ["[data-fits]", "[data-count]", ".presets"].map((what) => section.querySelector(what));
+    const [less, more] = section.querySelectorAll("[data-step]");
+    const place = (n) => Math.log(n) / Math.log(MOST);  // 0 to 1
     const money = (sign, sum) => sign + sum.toLocaleString("en-NZ", { minimumFractionDigits: sum % 1 ? 2 : 0, maximumFractionDigits: 2 });
-    const work = () => {
-      const n = STEPS[count.value];
-      const many = n === 1 ? "1 screen" : n >= 250 ? "250 screens or more" : `${n} screens`;
-      const monthly = document.getElementById("bill-monthly").checked;
-      shown.textContent = n >= 250 ? "250 or more" : many;
-      count.setAttribute("aria-valuetext", many);
-      for (const line of section.querySelectorAll("[data-total]")) {
-        const plan = line.closest(".plan");
-        const each = +plan.querySelector(monthly ? ".price .monthly" : ".price .yearly").textContent;
-        const sign = plan.querySelector("[data-sign]").textContent;
-        const [sum, note] = n >= 250 ? ["Talk to us", "We give you a price for the quantity"]
-          : [`${money(sign, each * n)} a month`, n <= 2 ? "Or use the Console free on 2 screens" : monthly ? `for ${many}, before tax` : `for ${many}: ${money(sign, each * n * 12)} a year, before tax`];
-        line.querySelector("strong").textContent = sum;
-        line.querySelector("span").textContent = note;
-      }
+    // A number changes the way a counter does: only the digits that are new move, up for more, down for less.
+    const value = (text) => +text.replace(/[^\d.]/g, "");
+    const roll = (el, text) => {
+      const was = el.textContent;
+      if (was === text) return;
+      clearTimeout(el.rolled);
+      if (calm.matches || !was) { el.textContent = text; return; }
+      const way = value(text) < value(was) ? "roll down" : "roll";
+      el.replaceChildren(...[...text].map((c, i) => c === was.at(i - text.length) && was.length >= text.length - i ? c : make("span", { className: way, textContent: c })));
+      el.rolled = setTimeout(() => { el.textContent = text; }, 320);  // (one word again, for who reads it aloud)
     };
-    count.addEventListener("input", work);
-    section.addEventListener("change", () => setTimeout(work));  // (after prices.js has changed the currency)
+    let n = 10;
+    const buttons = COMMON.map((many) => {
+      const button = make("button", { type: "button", textContent: many < MOST ? many : `${MOST}+` });
+      button.style.setProperty("--at", place(many));
+      button.setAttribute("aria-label", many < MOST ? `${many} screens` : `${MOST} screens or more`);
+      button.addEventListener("click", () => set(many));
+      return button;
+    });
+    presets.append(...buttons);
+    const work = () => {
+      const lots = n >= MOST, screens = n === 1 ? "1 screen" : lots ? `${MOST} screens or more` : `${n} screens`;
+      const monthly = document.getElementById("bill-monthly").checked;
+      roll(count.querySelector("b"), lots ? `${MOST}+` : String(n));
+      count.lastElementChild.textContent = n === 1 ? "screen" : "screens";
+      slider.setAttribute("aria-valuetext", screens);
+      slider.style.setProperty("--at", slider.value / slider.max);
+      less.disabled = n === 1;
+      more.disabled = lots;
+      buttons.forEach((button, i) => button.setAttribute("aria-pressed", COMMON[i] === n));
+      section.classList.toggle("lots", lots);
+      const left = n - 5;
+      says.textContent = lots ? `For ${MOST} screens or more, we agree a price for the quantity with you.`
+        : n <= 2 ? `${n === 1 ? "1 screen" : "2 screens"} can stay free. After the trial, the Console's Free plan holds 2 screens.`
+        : n <= 5 ? `All ${n} screens fit in the 30-day trial of Pro.`
+        : `Start the 30-day trial with 5 screens. Add the other ${left === 1 ? "screen" : left} when you choose a plan.`;
+      for (const box of section.querySelectorAll("[data-total]")) {
+        const plan = box.closest(".plan");
+        const [year, month] = ["yearly", "monthly"].map((how) => +plan.querySelector(`.price .${how}`).textContent * n);
+        const sign = plan.querySelector("[data-sign]").textContent, saved = money(sign, (month - year) * 12);
+        const [sum, line, note] = lots ? ["Talk to us", "We give you a price for the quantity", ""]
+          : [`${money(sign, monthly ? month : year)} a month`, `for ${screens}, before tax`,
+            monthly ? `Billed yearly, you save ${saved} a year` : `${money(sign, year * 12)} a year. You save ${saved}`];
+        roll(box.querySelector("strong"), sum);
+        box.children[1].textContent = line;
+        box.children[2].textContent = note;
+      }
+      const free = section.querySelector("[data-free]");
+      roll(free.querySelector("strong"), `${free.closest(".plan").querySelector("[data-sign]").textContent}0 a month`);
+    };
+    const set = (many, keep) => {
+      n = Math.min(MOST, Math.max(1, many));
+      if (!keep) slider.value = Math.round(place(n) * slider.max);
+      work();
+    };
+    slider.addEventListener("input", () => {
+      const at = slider.value / slider.max;
+      const near = COMMON.find((many) => Math.abs(place(many) - at) < 0.012);
+      set(near || Math.round(MOST ** at), !near);
+    });
+    slider.addEventListener("keydown", (event) => {  // one screen at a time; Page Up and Page Down go to the common numbers
+      const to = { ArrowRight: n + 1, ArrowUp: n + 1, ArrowLeft: n - 1, ArrowDown: n - 1, Home: 1, End: MOST,
+        PageUp: COMMON.find((many) => many > n) || MOST, PageDown: COMMON.findLast((many) => many < n) || 1 }[event.key];
+      if (!to && to !== 0) return;
+      event.preventDefault();
+      set(to);
+    });
+    for (const button of [less, more]) button.addEventListener("click", () => set(n + +button.dataset.step));
+    section.addEventListener("change", (event) => { if (event.target !== slider) setTimeout(work); });  // (after prices.js has changed the currency)
     for (const el of section.querySelectorAll("[data-with-script]")) el.hidden = false;
-    work();
+    set(n);
+    // The plans come in one after the other, once, when they are reached.
+    const offer = section.querySelector(".offer");
+    if (!calm.matches && offer.getBoundingClientRect().top > innerHeight) {
+      offer.classList.add("wait");
+      const seen = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        seen.disconnect();
+        offer.classList.replace("wait", "come");
+      }, { threshold: 0.08 });
+      seen.observe(offer);
+    }
   }
 
   // The business page: one message, the sites you choose.

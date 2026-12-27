@@ -384,19 +384,49 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 /* ---- Pricing: a toolbar, then the plans as columns of one panel ----------------------- */
 
 .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 12px; }
-/* The price for your number of screens: a slider beside the billing switch, a line on each plan (try.js). */
-.count { display: inline-flex; align-items: center; gap: 10px; font: 600 13px/1.2 var(--body); color: var(--muted); }
-.count output { width: 7.4em; white-space: nowrap; color: var(--text); font-variant-numeric: tabular-nums; }
-.count input { width: 190px; }
-.plan .total { display: grid; gap: 1px; padding: 9px 12px; border-radius: 9px; background: var(--inset); font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.plan .total strong { font-size: 15px; color: var(--text); }
+/* The price for your number of screens (try.js): the number, a slider that holds on to the common ones, the
+   billing switch and the currency in one panel; the sum on each plan. */
+.picker { margin-bottom: 14px; padding: 18px 22px 16px; border-radius: var(--radius); background: var(--panel); box-shadow: var(--card-shadow); }
+.picker-top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 24px; }
+.picker-ask { display: grid; gap: 6px; }
+.picker-ask[hidden] { display: none; }
+.picker-ask label { font: 600 13px/1.2 var(--body); color: var(--muted); }
+.picker-count { display: inline-flex; align-items: center; gap: 12px; }
+.picker-count output { min-width: 7.6em; text-align: center; white-space: nowrap; font: 600 15px/1 var(--body); color: var(--muted); }
+.picker-count b { display: inline-block; font: 650 34px/1 var(--body); letter-spacing: -0.02em; color: var(--text); font-variant-numeric: tabular-nums; }
+.picker-count button { position: relative; width: 32px; height: 32px; padding: 0; border: 1px solid var(--line-strong); border-radius: 50%; background: var(--field); color: var(--text); font: 500 18px/1 var(--body); cursor: pointer; }
+.picker-count button::after { content: ""; position: absolute; inset: -7px; } /* (reached over 44px) */
+.picker-count button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.picker-count button:disabled { opacity: .4; cursor: default; }
+.picker-set { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; min-width: 0; }
+.picker-set .currency-pick { min-width: 0; max-width: 100%; white-space: nowrap; }
+.picker-set select { min-width: 0; flex: 1; }
+.picker-slide { margin-top: 14px; }
+.picker-slide input { width: 100%; --track: linear-gradient(90deg, var(--accent) calc(11px + var(--at, .42) * (100% - 22px)), var(--line-strong) 0); }
+.presets { position: relative; height: 34px; }
+.presets button { position: absolute; top: 0; left: calc(11px + var(--at) * (100% - 22px)); transform: translateX(-50%); min-width: 34px; height: 30px; padding: 0 7px; border: 0; border-radius: 99px; background: none; color: var(--muted); font: 600 13px/1 var(--body); font-variant-numeric: tabular-nums; cursor: pointer; }
+.presets button::before { content: ""; position: absolute; left: 50%; top: -9px; width: 2px; height: 6px; margin-left: -1px; border-radius: 1px; background: var(--line-strong); }
+.presets button:hover { background: var(--secondary); color: var(--text); }
+.presets button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
+.presets button:last-child { transform: translateX(calc(-100% + 13px)); }
+.presets button:last-child::before { left: auto; right: 12px; }
+.picker-says { margin-top: 6px; font-size: 13px; color: var(--muted); }
+.plan .total { display: grid; gap: 3px; padding: 11px 13px; border-radius: 10px; background: var(--inset); font-size: 12px; line-height: 1.4; color: var(--muted); font-variant-numeric: tabular-nums; }
+.plan .total[hidden] { display: none; }
+.plan .total strong { font-size: 19px; line-height: 1.25; letter-spacing: -0.01em; color: var(--text); white-space: nowrap; }
+.plan .total small { min-height: 1.4em; font-size: 12px; color: var(--chip-online-text); }
+.roll { display: inline-block; }
 /* The billing switch, as a segmented control. */
-.billing { border: 0; margin: 0; padding: 2px; display: inline-flex; border-radius: 8px; background: var(--secondary); }
+.billing { position: relative; border: 0; margin: 0; padding: 3px; display: inline-grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); border-radius: 10px; background: var(--secondary); }
 .billing input { position: absolute; opacity: 0; pointer-events: none; }
-.billing label { position: relative; display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 6px; font: 600 13px/1.2 var(--body); color: var(--muted); cursor: pointer; white-space: nowrap; }
+.billing label { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 30px; padding: 0 12px; border-radius: 6px; font: 600 13px/1.2 var(--body); color: var(--muted); cursor: pointer; white-space: nowrap; }
 .billing label small { font-weight: 500; font-size: 12px; margin-left: 6px; }
-.billing input:checked + label { background: var(--panel); color: var(--text); box-shadow: inset 0 0 0 1px var(--accent), 0 1px 2px rgb(0 0 0 / .12); }
+.billing input:checked + label { color: var(--text); }
+.billing input:checked + label small { color: var(--chip-online-text); }
 .billing input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 1px; }
+/* One plate slides under the words that are chosen. */
+.billing::before { content: ""; position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) * 1.55 / 2.55); border-radius: 8px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--accent), 0 1px 3px rgb(0 0 0 / .14); }
+.billing:has(#bill-monthly:checked)::before { left: calc(3px + (100% - 6px) * 1.55 / 2.55); width: calc((100% - 6px) / 2.55); }
 /* Yearly shows unless Monthly is chosen. Without :has(), yearly stays: a safe fallback. */
 .monthly { display: none; }
 #pricing:has(#bill-monthly:checked) .yearly { display: none; }
@@ -687,12 +717,12 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
 .switch .tag { margin-left: 4px; }
 
 /* A range: a quiet line and a round grip. */
-.demo input[type="range"], .count input { appearance: none; height: 28px; margin: 0; background: none; cursor: pointer; }
-.demo input[type="range"]::-webkit-slider-runnable-track, .count input::-webkit-slider-runnable-track { height: 4px; border-radius: 99px; background: var(--line-strong); }
-.demo input[type="range"]::-moz-range-track, .count input::-moz-range-track { height: 4px; border-radius: 99px; background: var(--line-strong); }
-.demo input[type="range"]::-webkit-slider-thumb, .count input::-webkit-slider-thumb { appearance: none; width: 20px; height: 20px; margin-top: -8px; border: 3px solid var(--panel); border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 2px 5px rgb(16 24 32 / .3); }
-.demo input[type="range"]::-moz-range-thumb, .count input::-moz-range-thumb { box-sizing: border-box; width: 20px; height: 20px; border: 3px solid var(--panel); border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 2px 5px rgb(16 24 32 / .3); }
-.demo input[type="range"]:focus-visible, .count input:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; border-radius: 8px; }
+.demo input[type="range"], .picker input[type="range"] { appearance: none; height: 28px; margin: 0; background: none; cursor: pointer; }
+.demo input[type="range"]::-webkit-slider-runnable-track, .picker input[type="range"]::-webkit-slider-runnable-track { height: 4px; border-radius: 99px; background: var(--track, var(--line-strong)); }
+.demo input[type="range"]::-moz-range-track, .picker input[type="range"]::-moz-range-track { height: 4px; border-radius: 99px; background: var(--track, var(--line-strong)); }
+.demo input[type="range"]::-webkit-slider-thumb, .picker input[type="range"]::-webkit-slider-thumb { appearance: none; width: 20px; height: 20px; margin-top: -8px; border: 3px solid var(--panel); border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 2px 5px rgb(16 24 32 / .3); }
+.demo input[type="range"]::-moz-range-thumb, .picker input[type="range"]::-moz-range-thumb { box-sizing: border-box; width: 20px; height: 20px; border: 3px solid var(--panel); border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 2px 5px rgb(16 24 32 / .3); }
+.demo input[type="range"]:focus-visible, .picker input[type="range"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; border-radius: 8px; }
 
 /* A day: three screens, and under them the schedule of each, from 06:00 to 20:30 (14.5 hours). */
 #day { --t: 10; }
@@ -818,8 +848,6 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
   .flow { flex-direction: column; }
   .cut .flow .link:not(.back)::before { background: repeating-linear-gradient(var(--bad) 0 6px, transparent 6px 12px); }
   .flow-try .glass { max-width: 260px; }
-  .count { flex: 1 1 100%; min-height: 44px; }
-  .count input { flex: 1; width: auto; min-width: 0; height: 44px; }
   .demo { padding: 16px 14px; }
   .demo-controls .billing { flex-basis: 100%; }
   .seen { gap: 12px; }
@@ -868,8 +896,8 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
   .plans > .plan:last-child { border-bottom: 0; }
   .plan .per { min-height: 0; }
   .toolbar { align-items: stretch; }
-  .billing { display: flex; flex: 1 1 100%; }
-  .billing label { flex: 1; justify-content: center; padding-inline: 8px; }
+  .billing { display: grid; flex: 1 1 100%; }
+  .billing label { padding-inline: 8px; }
   .currency-pick select, .field input, .field select { min-height: 44px; font-size: 16px; }
   .field textarea { font-size: 16px; }
   .feature summary, .faq summary { min-height: 44px; }
@@ -904,7 +932,6 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
 }
 @media (max-width: 359px) { .billing label { white-space: normal; text-align: center; } }
 /* Where the longest line of a part to try takes two rows, the shorter ones keep the room: nothing moves. */
-@media (max-width: 389px), (min-width: 861px) and (max-width: 1180px) { .plan .total { min-height: 78px; align-content: center; } }
 @media (max-width: 1180px) { .demo-controls [role="status"] { flex: 1 1 100%; } }
 @media (max-width: 640px) { .demo-controls [role="status"] { min-height: 3.2em; } }
 @media (max-width: 1180px) {
@@ -957,3 +984,54 @@ tbody tr, .cards .feature { transition: background-color 0.12s ease; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* The home page's plans: three cards, apart. The main features have a drawing each, the rest unfolds. */
+.plans.three.offer { gap: 14px; border-radius: 0; background: none; box-shadow: none; overflow: visible; align-items: stretch; }
+.plans.three.offer > .plan:nth-child(n) { gap: 10px; padding: 20px 20px 18px; border: 0; border-radius: var(--radius); background: var(--panel); box-shadow: var(--card-shadow); }
+.plans.three.offer > .plan.pro { background: var(--pleat), var(--panel); box-shadow: 0 0 0 1.5px var(--accent), 0 18px 40px -22px var(--accent); }
+.offer .plan header { min-height: 26px; }
+.offer .plan h3 { font-size: 17px; }
+.offer .plan .price { font-size: 42px; letter-spacing: -0.025em; }
+.offer .plan .price small { font-size: 17px; margin-right: 4px; vertical-align: .85em; }
+.offer .mains { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 9px; font-size: 13px; line-height: 1.4; }
+.offer .mains li { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 10px; align-items: center; }
+.offer .mains svg { width: 30px; height: 30px; padding: 6px; border-radius: 8px; background: var(--accent-soft); color: var(--accent); }
+.offer .pro .mains svg { background: var(--panel); }
+.offer .more { margin: 2px 0 8px; font-size: 13px; }
+.offer .more summary { display: inline-flex; align-items: center; min-height: 30px; color: var(--accent); font-weight: 600; cursor: pointer; list-style: none; }
+.offer .more summary::-webkit-details-marker { display: none; }
+.offer .more summary::after { content: ""; width: 6px; height: 6px; margin: -3px 0 0 8px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.offer .more[open] summary::after { margin-top: 4px; transform: rotate(225deg); }
+.offer .plan .button { min-height: 40px; font-size: 14px; }
+#pricing.lots .plan-strip { box-shadow: 0 0 0 1.5px var(--accent), 0 18px 40px -22px var(--accent); }
+@media (max-width: 860px) {
+  .plans.three.offer { grid-template-columns: 1fr; }
+  .picker { padding: 16px 14px 14px; }
+  .picker-ask, .picker-set { flex: 1 1 100%; }
+  .picker-count { justify-content: space-between; }
+  .picker .picker-slide input { height: 44px; }
+  .presets { height: 44px; }
+  .presets button { height: 40px; padding: 0 4px; }
+  .offer .more summary { min-height: 44px; }
+}
+@media (max-width: 359px) { .presets button { min-width: 28px; padding: 0 2px; font-size: 12px; } }
+/* Where the longest sum takes two rows, the shorter ones keep the room: nothing moves. */
+@media (max-width: 359px), (min-width: 861px) and (max-width: 1180px) { .plan .total small { min-height: 2.8em; } }
+@media (min-width: 861px) and (max-width: 1040px) { .plans.three.offer > .plan:nth-child(n) { padding-inline: 15px; } .plan .total strong { font-size: 17px; } }
+@media (prefers-reduced-motion: no-preference) {
+  .roll { animation: roll .3s cubic-bezier(.2, .8, .2, 1); }
+  .roll.down { animation-name: roll-down; }
+  @keyframes roll { from { transform: translateY(.55em); opacity: 0; } }
+  @keyframes roll-down { from { transform: translateY(-.55em); opacity: 0; } }
+  .offer .price .yearly, #pricing:has(#bill-monthly:checked) .offer .price .monthly { animation: roll-down .3s cubic-bezier(.2, .8, .2, 1); }
+  #pricing:has(#bill-monthly:checked) .offer .price .monthly { display: inline-block; animation-name: roll; }
+  .offer .price .yearly { display: inline-block; }
+  .billing::before { transition: left .25s cubic-bezier(.3, .8, .3, 1), width .25s cubic-bezier(.3, .8, .3, 1); }
+  .plans.three.offer > .plan:nth-child(n) { transition: transform .2s ease, box-shadow .2s ease; }
+  .offer.wait > .plan { opacity: 0; }
+  .offer.come > .plan { animation: come .55s cubic-bezier(.2, .8, .2, 1) backwards; }
+  .offer.come > .plan:nth-child(2) { animation-delay: .09s; }
+  .offer.come > .plan:nth-child(3) { animation-delay: .18s; }
+  @keyframes come { from { transform: translateY(22px); opacity: 0; } }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) { .plans.three.offer > .plan:nth-child(n):hover { transform: translateY(-3px); } }
