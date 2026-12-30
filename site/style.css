@@ -219,6 +219,16 @@ html:not(.rail-follows) body:has(#faq:target) .rail a[href="#faq"], html:not(.ra
 /* A step of "Get started": its clip, and beside it the same in words. */
 .how { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: center; gap: 16px 28px; padding: 16px 18px; border-radius: var(--radius); background: var(--panel); box-shadow: var(--card-shadow); }
 .how-note { margin-top: 10px; font-size: 12px; color: var(--muted); }
+/* A page for people who come from an advert or a search (menu-screens.html): what it costs beside the button, as large as the lead. */
+.hero .terms { display: grid; gap: 4px; margin-top: 6px; font-size: 15px; }
+.hero .terms strong { font-weight: 650; }
+@media (max-width: 359px) { .hero:has(.terms) h1 em { white-space: normal; } }
+.how + .how { margin-top: 12px; }
+.how h3 { font-size: 18px; }
+.how h3 + p { margin: 4px 0 8px; color: var(--muted); font-size: 14px; }
+.features .feature .price { color: var(--text); font: 650 30px/1.1 var(--body); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.features .feature .price small { font: 600 14px/1 var(--body); color: var(--muted); letter-spacing: 0; margin-right: 3px; }
+@media (min-width: 1241px) { .cards.plain.tv-check .feature { grid-template-columns: minmax(0, 17rem) minmax(0, 1fr) 7.5rem; } }
 /* The lead's clips: all in one place, one shown. Each has its own address (/#new-price), and works by it without the script. */
 .slides { display: grid; }
 .slide { grid-area: 1 / 1; min-width: 0; margin: 0; scroll-margin-top: 16px; transition: opacity .5s, visibility 0s; }
@@ -842,6 +852,7 @@ button.link { background: none; border: 0; padding: 0; color: var(--accent); tex
   .hero h1 { font-size: 22px; }
   .home .hero { padding: 18px 16px; grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
   .home .hero > * { grid-column: 1; grid-row: auto; }
+  .home .hero:has(.terms) > .actions { grid-row: 2; }
   .home .hero h1 { font-size: 26px; }
   .hero-item { grid-template-columns: auto minmax(0, 1fr); align-items: start; }
   .hero-item .detail { grid-column: 1 / -1; }

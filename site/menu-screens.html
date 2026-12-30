@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en" data-console="live">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital menu boards for cafes and shops in New Zealand | PleatView</title>
+<meta name="description" content="Put your menu and prices on the TVs in your cafe or shop. Change a price in your browser, and every screen follows within a minute. Start with a 30-day trial.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Digital menu boards for cafes and shops in New Zealand">
+<meta property="og:description" content="Change a price in your browser, and every screen follows within a minute.">
+<meta property="og:image" content="https://pleatview.hustlesman.com/img/play/feature-graphic.png">
+<meta property="og:url" content="https://pleatview.hustlesman.com/menu-screens.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="prices.js" defer></script>
+<script src="rail.js" defer></script>
+<script src="clip.js" defer></script>
+</head>
+<body class="shell home">
+<header class="topbar">
+  <a class="logo" href="/" aria-label="PleatView home"><picture><source media="(prefers-color-scheme: dark)" srcset="img/logo.svg"><img src="img/logo-on-light.svg" width="135" height="26" alt="PleatView"></picture></a>
+  <span class="crumb">Menu screens</span>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/#console">For business</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="technical.html#home-assistant">Home Assistant</a>
+    <a href="technical.html">Technical</a>
+    <a href="support.html">Support</a>
+    <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+    <a class="button primary small" href="/#start">Get PleatView</a>
+    <a class="button quiet small console-link" href="console.html">Console</a>
+  </nav>
+</header>
+<nav class="rail" aria-label="On this page">
+  <a href="#day"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span>Your day</span></a>
+  <a href="#tv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg><span>Your TV</span></a>
+  <a href="#cost"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5V4h7.5L21 14.5 14.5 21z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg><span>The cost</span></a>
+  <a href="#steps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span>How to start</span></a>
+  <a href="#questions"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 17h.01"/></svg><span>Questions</span></a>
+</nav>
+
+<main>
+  <!-- 1. The lead: for people who come from an advert or a search. The card check is as plain to see as "free". -->
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="kicker">Menu screens for cafes and shops</span>
+      <h1>Change a price once. <em>Every screen follows.</em></h1>
+      <p class="lead">Put your menu on the TVs in your cafe or shop. Type a new price on your phone or computer, and your screens show it within a minute.</p>
+      <p class="terms"><strong>30 days free. After that, free on 2 screens.</strong><strong>Your bank checks a card. We charge nothing, unless you choose a plan.</strong></p>
+    </div>
+    <div class="actions">
+      <a class="button primary when-soon" href="console.html#early-access">Ask for early access</a>
+      <a class="button primary when-live" href="signup.html">Start a 30-day trial</a>
+      <a class="button quiet" href="#cost">See the cost</a>
+    </div>
+    <figure class="hero-clip">
+        <div class="clip">
+          <video src="img/clips/new-price.mp4" poster="img/clips/new-price.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="A cafe's menu card with a new price taped over the old one. A phone in a hand shows the price list in the Console, and the price of a flat white changes from 5.50 to 5.80. Then both screens on the cafe's wall show the new price."></video>
+          <button type="button" hidden aria-label="Play the clip"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="to-play" d="M8 5v14l11-7z"/><path class="to-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+          </div>
+      <figcaption><strong>A new price.</strong> One change on your phone, and both screens on the wall follow.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 2. The day -->
+  <section class="section" id="day">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Your day</span>
+        <h2>One less thing to do</h2>
+        <p>No tape on the menu, and no new prints. Your screens keep up with you.</p>
+      </div>
+      <div class="how">
+        <div class="clip">
+          <video src="img/clips/lunch-menu.mp4" poster="img/clips/lunch-menu.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="A football in the goal on a Saturday at half past eleven. Beside it, the two screens on a cafe's wall change to the lunch menu by themselves. A phone in a hand shows the week's schedule in the Console."></video>
+          <button type="button" hidden aria-label="Play the clip"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="to-play" d="M8 5v14l11-7z"/><path class="to-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+          </div>
+        <div>
+          <h3>The lunch menu, on time</h3>
+          <p>Set the week once. Your screens change from breakfast to lunch by themselves, wherever you are.</p>
+          <ul class="ticks">
+            <li>Different menus for different hours and days</li>
+            <li>A picture beside each item, if you like</li>
+            <li>The same menu in one shop or in all your shops</li>
+          </ul>
+        </div>
+      </div>
+      <div class="how">
+        <div class="clip">
+          <video src="img/clips/out-of-the-oven.mp4" poster="img/clips/out-of-the-oven.webp" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="Croissants fresh from the oven, and a phone's camera that takes their picture. In the Console, the picture is sent to two screens for an hour. The screens on the cafe's wall show the croissants, and then the menu is back."></video>
+          <button type="button" hidden aria-label="Play the clip"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="to-play" d="M8 5v14l11-7z"/><path class="to-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+          </div>
+        <div>
+          <h3>Just out of the oven</h3>
+          <p>Take a photo and send it to your screens. After the time that you choose, your menu is back.</p>
+          <ul class="ticks">
+            <li>From your phone, in a browser</li>
+            <li>On one screen or on all of them</li>
+            <li>For an hour, or for as long as you choose</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Will my TV work? -->
+  <section class="section" id="tv">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Your TV</span>
+        <h2>Will my TV work?</h2>
+        <p>Look at the TV's first page, or at its box.</p>
+      </div>
+      <div class="cards plain tv-check">
+        <article class="feature"><h3>It has Google TV or Android TV</h3><p>Install PleatView from Google Play on the TV. It needs Android TV 7.0 or later.</p><em class="tag free">Yes</em></article>
+        <article class="feature"><h3>It is a different TV with an HDMI socket</h3><p>Connect a streaming device with Google TV to the socket. A Raspberry Pi 4 or 5, or a mini PC with Ubuntu, also works. PleatView runs on the device, and the TV shows it.</p><em class="tag plan">With a device</em></article>
+        <article class="feature"><h3>It is a Samsung or an LG TV</h3><p>PleatView does not run on the TV itself now. Connect a device to the HDMI socket, as above.</p><em class="tag plan">With a device</em></article>
+        <article class="feature"><h3>It is an Android tablet</h3><p>Install PleatView from Google Play. A tablet on the counter is a good first screen.</p><em class="tag free">Yes</em></article>
+      </div>
+      <div class="section-foot"><a class="detail" href="technical.html#platforms">Versions and tested devices</a></div>
+    </div>
+  </section>
+
+  <!-- 4. The cost -->
+  <section class="section" id="cost">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">The cost</span>
+        <h2>You pay only for a plan that you choose</h2>
+        <p>No plan starts by itself. <span data-tax>The prices exclude GST and VAT.</span></p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <h3>The first 30 days</h3>
+          <p class="price"><small data-sign>US$</small>0</p>
+          <p>All of Pro on a maximum of 5 screens, with 2 GB for your content. Your bank checks a card. We charge nothing.</p>
+        </article>
+        <article class="feature">
+          <h3>After that: Free</h3>
+          <p class="price"><small data-sign>US$</small>0</p>
+          <p>The features of Standard on 2 screens, with 100 MB for your content. You get it if you do not choose a plan. Nothing of yours is deleted.</p>
+        </article>
+        <article class="feature">
+          <h3>For more screens: Standard</h3>
+          <p class="price"><small data-sign>US$</small><span data-price="standard:yearly">5.50</span></p>
+          <p>for each screen for a month<span data-plus-gst hidden> + GST</span>, billed yearly. Billed monthly, it is <span data-price="standard:monthly" data-with-sign>US$6.50</span>. You get 2 GB for your content and support by email.</p>
+        </article>
+      </div>
+      <div class="section-foot"><a class="detail" href="/#pricing">All the plans and prices</a></div>
+    </div>
+  </section>
+
+  <!-- 5. How to start -->
+  <section class="section" id="steps">
+    <div class="wrap">
+      <div class="pass-on">
+        <div>
+          <h2>How to start</h2>
+          <p>Sign-up is open for organisations in New Zealand and Australia.</p>
+        </div>
+        <ol class="todo">
+          <li><strong>Sign up.</strong> Give your name, your work email and your organisation. Your bank checks a card.</li>
+          <li><strong>Connect a TV.</strong> Open PleatView on the TV. It shows a code. Type the code in the Console.</li>
+          <li><strong>Type your menu.</strong> Add your items and prices. Then choose the screens.</li>
+        </ol>
+        <a class="button primary when-soon" href="console.html#early-access">Ask for early access</a>
+      <a class="button primary when-live" href="signup.html">Start a 30-day trial</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Questions -->
+  <section class="section" id="questions">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Questions</span>
+        <h2>Before you start</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Why do you check a card, if it is free?</summary>
+          <p>The check tells us that a real person started the organisation. Each card gets one trial. Stripe operates the card page, and we charge nothing, unless you choose a plan.</p>
+        </details>
+        <details>
+          <summary>What happens when the trial ends?</summary>
+          <p>If you chose a plan, it starts. If you did not, you move to Free: 2 screens, with 100 MB for your content. Nothing is deleted, and we charge nothing.</p>
+        </details>
+        <details>
+          <summary>Can I use a menu that I have already?</summary>
+          <p>Yes. Upload a picture, a PDF file or a presentation. You can change to a typed price list later.</p>
+        </details>
+        <details>
+          <summary>What if the internet stops?</summary>
+          <p>Each screen continues to show its content, for weeks. It gets your changes when the connection is back.</p>
+        </details>
+        <details>
+          <summary>Who helps me?</summary>
+          <p>The <a href="get-started.html">Get started</a> page shows each step in short animations, and the Console has a guide. Support by email comes with a paid plan.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p class="made">PleatView is made by Hustlesman.</p>
+      <p>Latest release <span data-release="version">v1.0.18</span>, <time data-release="date" datetime="2026-11-12">12 November 2026</time>.</p>
+      <p class="legal">Google Play and the Google Play logo are trademarks of Google LLC. Amazon, Amazon Appstore and their logos are trademarks of Amazon.com, Inc. or its affiliates.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/#pricing">Pricing</a>
+      <a href="console.html">For business</a>
+      <a href="technical.html">Technical</a>
+      <a href="security.html">Security</a>
+      <a href="menu-screens.html">Menu screens</a>
+      <a href="get-started.html">Get started</a>
+      <a href="switching.html">Switching</a>
+      <a href="technical.html#compare">Compare</a>
+      <a href="technical.html#install">Install</a>
+      <a href="technical.html#ideas">Ideas</a>
+      <a href="support.html">Support</a>
+      <a href="https://stats.uptimerobot.com/aONgSuysJG">Service status</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://github.com/Hustlesman/pleatview/blob/main/ROADMAP.md">Roadmap</a>
+      <a href="https://github.com/Hustlesman/pleatview">GitHub</a>
+    </nav>
+    <p class="fine">© 2026 Hustlesman. PleatView is not affiliated with Home Assistant, Nabu Casa, Google, Amazon, Raspberry Pi, Canonical, LG or Samsung. Their names and logos are trademarks of their owners, shown only to say what PleatView runs on. Linux® is the registered trademark of Linus Torvalds. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. The videos in the screenshots are Blender Foundation open movies: <a href="https://caminandes.com">Caminandes: Gran Dillama</a> (© 2013), Big Buck Bunny (© 2008) and Sintel (© 2010), CC BY 3.0, and Spring (© 2019), CC BY 4.0.</p>
+  </div>
+</footer>
+</body>
+</html>
