@@ -3,4 +3,4 @@ pytest-homeassistant-custom-component
 PyTurboJPEG
 # Home Assistant's own version (homeassistant/package_constraints.txt): habluetooth 10.0 (20 Dec 2026)
 # dropped util.recover_adapter, which the test plugin patches, and every test errored at setup.
-habluetooth==7.1.2
+habluetooth==10.0.1
