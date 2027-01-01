@@ -47,6 +47,9 @@ updates:
     groups:
       python-tests:
         patterns: ["*"]
+    ignore:
+      # Home Assistant's own version, which the test plugin is made for: moved by hand with it.
+      - dependency-name: habluetooth
 
   # The image people run: the renderer.
   - package-ecosystem: docker
