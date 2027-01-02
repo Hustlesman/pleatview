@@ -1,7 +1,7 @@
 [versions]
 agp = "9.5.3"
 # AGP brings Kotlin 2.2.10; 2.4.20 fixes CVE-2026-53914 (build cache deserialization).
-kotlin = "2.5.0"
+kotlin = "2.4.21"
 core = "1.20.0"
 webkit = "1.18.0"
 media3 = "1.11.1"

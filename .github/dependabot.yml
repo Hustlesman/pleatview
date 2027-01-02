@@ -27,6 +27,10 @@ updates:
     groups:
       android:
         patterns: ["*"]
+    ignore:
+      # CodeQL reads Kotlin below 2.4.30 only, and its scan of the app is required. Raise this when it reads newer.
+      - dependency-name: "org.jetbrains.kotlin*"
+        versions: [">= 2.4.30"]
 
   - package-ecosystem: npm
     directory: /linux
